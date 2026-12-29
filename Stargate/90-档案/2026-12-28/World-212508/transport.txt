@@ -1,0 +1,8 @@
+cost 200n
+cost 200n
+{ reverse: false, tick: 1, counts: [ 0n, 0n, 10n ] }
+{ reverse: false, tick: 2, counts: [ 0n, 0n, 10n ] }
+cost 200n
+cost 200n
+{ reverse: true, tick: 1, counts: [ 0n, 10n, 0n ] }
+{ reverse: true, tick: 2, counts: [ 0n, 0n, 10n ] }

@@ -1,0 +1,61 @@
+Compiled from "SimpleGeneratorMachineMixin.java"
+public abstract class org.gtlcore.gtlcore.mixin.gtm.machine.SimpleGeneratorMachineMixin {
+  public org.gtlcore.gtlcore.mixin.gtm.machine.SimpleGeneratorMachineMixin();
+    Code:
+       0: aload_0
+       1: invokespecial #12                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static void recipeModifier(com.gregtechceu.gtceu.api.machine.MetaMachine, com.gregtechceu.gtceu.api.recipe.GTRecipe, com.gregtechceu.gtceu.api.recipe.logic.OCParams, com.gregtechceu.gtceu.api.recipe.logic.OCResult, org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<com.gregtechceu.gtceu.api.recipe.GTRecipe>);
+    Code:
+       0: aload_0
+       1: instanceof    #33                 // class com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine
+       4: ifeq          102
+       7: aload_0
+       8: checkcast     #33                 // class com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine
+      11: astore        5
+      13: aload_1
+      14: invokestatic  #39                 // Method com/gregtechceu/gtceu/api/recipe/RecipeHelper.getOutputEUt:(Lcom/gregtechceu/gtceu/api/recipe/GTRecipe;)J
+      17: lstore        6
+      19: lload         6
+      21: lconst_0
+      22: lcmp
+      23: ifle          102
+      26: getstatic     #45                 // Field com/gregtechceu/gtceu/api/GTValues.V:[J
+      29: aload         5
+      31: invokevirtual #49                 // Method com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine.getTier:()I
+      34: laload
+      35: aload         5
+      37: invokevirtual #49                 // Method com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine.getTier:()I
+      40: invokestatic  #55                 // Method org/gtlcore/gtlcore/common/machine/multiblock/generator/GeneratorArrayMachine.getAmperage:(I)I
+      43: i2l
+      44: lmul
+      45: lload         6
+      47: ldiv
+      48: l2i
+      49: istore        8
+      51: aload         5
+      53: aload_1
+      54: iload         8
+      56: iconst_0
+      57: invokestatic  #61                 // Method com/gregtechceu/gtceu/common/data/GTRecipeModifiers.fastParallel:(Lcom/gregtechceu/gtceu/api/machine/MetaMachine;Lcom/gregtechceu/gtceu/api/recipe/GTRecipe;IZ)Lcom/mojang/datafixers/util/Pair;
+      60: invokevirtual #67                 // Method com/mojang/datafixers/util/Pair.getFirst:()Ljava/lang/Object;
+      63: checkcast     #69                 // class com/gregtechceu/gtceu/api/recipe/GTRecipe
+      66: astore        9
+      68: aload         9
+      70: aload         9
+      72: getfield      #73                 // Field com/gregtechceu/gtceu/api/recipe/GTRecipe.duration:I
+      75: aload         5
+      77: invokevirtual #77                 // Method com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine.getRecipeType:()Lcom/gregtechceu/gtceu/api/recipe/GTRecipeType;
+      80: aload         5
+      82: invokevirtual #49                 // Method com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine.getTier:()I
+      85: invokestatic  #81                 // Method org/gtlcore/gtlcore/common/machine/multiblock/generator/GeneratorArrayMachine.getEfficiency:(Lcom/gregtechceu/gtceu/api/recipe/GTRecipeType;I)I
+      88: imul
+      89: bipush        100
+      91: idiv
+      92: putfield      #73                 // Field com/gregtechceu/gtceu/api/recipe/GTRecipe.duration:I
+      95: aload         4
+      97: aload         9
+      99: invokevirtual #87                 // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable.setReturnValue:(Ljava/lang/Object;)V
+     102: return
+}

@@ -1,0 +1,110 @@
+avaritia:implosion_compressor/diamond_lattice_dynamite {'item': [{'value': {'type': 'gtceu:sized', 'count': 4, 'ingredient': {'item': 'gtceu:exquisite_diamond_gem'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 1, 'ingredient': {'item': 'minecraft:netherite_scrap'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 2, 'ingredient': {'item': 'gtceu:dynamite'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}]}
+avaritia:implosion_compressor/diamond_lattice_itnt {'item': [{'value': {'type': 'gtceu:sized', 'count': 4, 'ingredient': {'item': 'gtceu:exquisite_diamond_gem'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 1, 'ingredient': {'item': 'minecraft:netherite_scrap'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 1, 'ingredient': {'item': 'gtceu:industrial_tnt'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}]}
+avaritia:implosion_compressor/diamond_lattice_powderbarrel {'item': [{'value': {'type': 'gtceu:sized', 'count': 4, 'ingredient': {'item': 'gtceu:exquisite_diamond_gem'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 1, 'ingredient': {'item': 'minecraft:netherite_scrap'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 8, 'ingredient': {'item': 'gtceu:powderbarrel'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}]}
+avaritia:implosion_compressor/diamond_lattice_tnt {'item': [{'value': {'type': 'gtceu:sized', 'count': 4, 'ingredient': {'item': 'gtceu:exquisite_diamond_gem'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 1, 'ingredient': {'item': 'minecraft:netherite_scrap'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 4, 'ingredient': {'item': 'minecraft:tnt'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}]}
+eavaritia:electric_implosion_compressor/diamond_lattice {'item': [{'value': {'type': 'gtceu:sized', 'count': 4, 'ingredient': {'item': 'gtceu:exquisite_diamond_gem'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}, {'value': {'type': 'gtceu:sized', 'count': 1, 'ingredient': {'item': 'minecraft:netherite_scrap'}}, 'chance': 10000, 'maxChance': 10000, 'tierChanceBoost': 0}]}
+recipes cond.cleanroom 708 gtceu:assembler/computation_receiver_hatch
+recipes cond.dimension 21 gtceu:chemical_bath/damascus_steel_dust
+recipes cond.environmental_hazard 1 gtceu:air_scrubber/carbon_monoxide_poisoning
+recipes cond.gravity 20 gtceu:autoclave/gravi_star
+recipes cond.research 317 ad_astra_rocketed:assembly_line/tier_7_rocket
+recipes cond.rock_breaker 11 gtceu:rock_breaker/andesite
+recipes cwu 309 gtceu:create_aggregation/1
+recipes euOut 82 gtceu:advanced_hyper_reactor/concentration_mixing_hyper_fuel_1
+recipes exactCircuit 11794 ad_astra:fuel_refining/cryo_fuel
+recipes falseFuelEU 82 gtceu:advanced_hyper_reactor/concentration_mixing_hyper_fuel_1
+recipes gt 43064 ad_astra:alloy_smelter/calorite_ingot
+recipes inputStringTag 31345 ad_astra:assembler/calorite_engine
+recipes inputs.'tag': 31345 ad_astra:assembler/calorite_engine
+recipes inputs.actualAmount 36902 ad_astra:disassembly/calorite_engine
+recipes inputs.boost 3 gtceu:distort/stem_cells
+recipes inputs.circuit 12470 ad_astra:assembler/calorite_engine
+recipes inputs.random 73 gtceu:bedrock_drilling_rig/bedrock_dust_1
+recipes inputs.zero 16697 ad_astra:fuel_refining/cryo_fuel
+recipes other 14373 ad_astra:aeronos_door
+recipes otherTickInputs 309 gtceu:create_aggregation/1
+recipes outputs.'tag': 440 gtceu:disassembly/active_transformer
+recipes outputs.actualAmount 33386 ad_astra:disassembly/calorite_engine
+recipes outputs.boost 1833 gtceu:autoclave/autoclave_dust_apatite__water
+recipes outputs.circuit 171 gtceu:assembler/basic_circuit_board
+recipes outputs.random 3130 ad_astra:electric_blast_furnace/iron_plate
+recipes smithing 38 ae2:tools/fluix_axe
+recipes special 373 ad_astra:kjs/5hcfkzdcz1wept8k78bjzjh2k
+recipes tickOutputs 82 gtceu:advanced_hyper_reactor/concentration_mixing_hyper_fuel_1
+recipes total 57437 ad_astra:aeronos_door
+proxy_recipes gt 658 ad_astra:smelting/cheese_from_smelting_moon_cheese_ore
+proxy_recipes inputStringTag 552 ae2:smelting/silicon_from_certus_quartz_dust
+proxy_recipes inputs.'tag': 552 ae2:smelting/silicon_from_certus_quartz_dust
+proxy_recipes outputs.actualAmount 658 ad_astra:smelting/cheese_from_smelting_moon_cheese_ore
+proxy_recipes total 658 ad_astra:smelting/cheese_from_smelting_moon_cheese_ore
+structures 250
+machines 2106
+items 18459
+fluids 2157
+bedrock_ores 0
+bedrock_fluids 38
+ore_veins 64
+gtceu-1.20.1-1.4.4.jar e7b5239e1fedd1096f55e9408cf673b01ddbed14c806f0368f02386137289f12
+com/gregtechceu/gtceu/api/capability/IElectricItem.class
+com/gregtechceu/gtceu/api/data/chemical/material/properties/FluidPipeProperties.class
+com/gregtechceu/gtceu/api/data/chemical/material/properties/ItemPipeProperties.class
+com/gregtechceu/gtceu/api/item/capability/ElectricItem.class
+com/gregtechceu/gtceu/api/machine/SimpleGeneratorMachine.class
+com/gregtechceu/gtceu/api/machine/feature/IRecipeLogicMachine.class
+com/gregtechceu/gtceu/api/machine/trait/RecipeLogic.class
+com/gregtechceu/gtceu/api/recipe/ingredient/IntCircuitIngredient.class
+com/gregtechceu/gtceu/client/renderer/machine/BatteryBufferRenderer.class
+com/gregtechceu/gtceu/client/renderer/machine/MaintenanceHatchPartRenderer.class
+com/gregtechceu/gtceu/client/renderer/machine/QuantumChestRenderer.class
+com/gregtechceu/gtceu/client/renderer/machine/QuantumTankRenderer.class
+com/gregtechceu/gtceu/client/renderer/machine/SimpleGeneratorMachineRenderer.class
+com/gregtechceu/gtceu/common/blockentity/FluidPipeBlockEntity.class
+com/gregtechceu/gtceu/common/data/GTRecipeModifiers.class
+com/gregtechceu/gtceu/common/machine/electric/BatteryBufferMachine.class
+com/gregtechceu/gtceu/common/machine/multiblock/part/AutoMaintenanceHatchPartMachine.class
+com/gregtechceu/gtceu/common/machine/multiblock/part/CleaningMaintenanceHatchPartMachine.class
+com/gregtechceu/gtceu/common/machine/multiblock/part/MaintenanceHatchPartMachine.class
+com/gregtechceu/gtceu/common/machine/storage/QuantumChestMachine.class
+com/gregtechceu/gtceu/common/machine/storage/QuantumTankMachine.class
+com/gregtechceu/gtceu/common/pipelike/duct/DuctPipeProperties.class
+com/gregtechceu/gtceu/common/pipelike/item/ItemPipeNet.class
+com/gregtechceu/gtceu/common/pipelike/item/LevelItemPipeNet.class
+com/gregtechceu/gtceu/common/pipelike/laser/LaserPipeProperties.class
+com/gregtechceu/gtceu/common/pipelike/optical/OpticalPipeProperties.class
+com/gregtechceu/gtceu/common/recipe/condition/CleanroomCondition.class
+com/gregtechceu/gtceu/integration/jade/provider/RecipeLogicProvider.class
+com/gregtechceu/gtceu/integration/top/provider/RecipeLogicInfoProvider.class
+com/gregtechceu/gtceu/test/api/machine/trait/RecipeLogicTest.class
+com/gregtechceu/gtceu/utils/DummyRecipeLogicMachine.class
+gtladditions-3.3-fix16-me-count.jar a0248c18d58780621d035ed14764173539467786464bb3bb4edf058821ef329b
+com/gtladd/gtladditions/engine/MultiModeRecipeLogic.class
+com/gtladd/gtladditions/mixin/gtceu/api/recipe/ingredient/IntCircuitIngredientAccessor.class
+com/gtladd/gtladditions/mixin/gtceu/api/recipe/ingredient/IntCircuitIngredientMixin.class
+com/gtladd/gtladditions/mixin/gtceu/common/machine/ResearchStationRecipeLogicMixin.class
+com/gtladd/gtladditions/mixin/gtceu/integration/jade/RecipeLogicProviderMixin.class
+com/gtladd/gtladditions/mixin/gtlcore/machine/part/AutoConfigurationMaintenanceHatchPartMachineMixin.class
+gtlcore-1.2.3.4.jar 2ec9eda8cb0b54637c0a68d485cb1d3173bfe68358ddf74f5315cb16cadf62dd
+org/gtlcore/gtlcore/common/data/GTLRecipeModifiers.class
+org/gtlcore/gtlcore/common/data/machines/GeneratorMachine.class
+org/gtlcore/gtlcore/common/data/machines/structure/GeneratorMachineStructure.class
+org/gtlcore/gtlcore/common/machine/multiblock/electric/AnnihilateGeneratorMachine.class
+org/gtlcore/gtlcore/common/machine/multiblock/part/maintenance/AutoConfigurationMaintenanceHatchPartMachine.class
+org/gtlcore/gtlcore/common/machine/multiblock/part/maintenance/CleaningConfigurationMaintenanceHatchPartMachine.class
+org/gtlcore/gtlcore/common/machine/multiblock/part/maintenance/GTLCleaningMaintenanceHatchPartMachine.class
+org/gtlcore/gtlcore/common/machine/multiblock/part/maintenance/IAutoConfigurationMaintenanceHatch.class
+org/gtlcore/gtlcore/common/machine/trait/FixedQuantumChestHandler.class
+org/gtlcore/gtlcore/common/machine/trait/GeneratorArrayRecipeLogic.class
+org/gtlcore/gtlcore/common/machine/trait/QuantumChestLongStorage.class
+org/gtlcore/gtlcore/common/recipe/condition/GravityCondition.class
+org/gtlcore/gtlcore/integration/jade/provider/QuantumChestItemStorageProvider.class
+org/gtlcore/gtlcore/mixin/gtm/RecipeLogicProviderMixin.class
+org/gtlcore/gtlcore/mixin/gtm/api/machine/RecipeLogicMixin.class
+org/gtlcore/gtlcore/mixin/gtm/api/recipe/RecipeLogicAccessor.class
+org/gtlcore/gtlcore/mixin/gtm/api/recipe/condition/CleanroomConditionMixin.class
+org/gtlcore/gtlcore/mixin/gtm/client/QuantumTankRendererMixin.class
+org/gtlcore/gtlcore/mixin/gtm/computation/ComputationRecipeLogicMixin.class
+org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor.class
+org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineMixin.class
+org/gtlcore/gtlcore/mixin/gtm/machine/QuantumTankMachineMixin.class
+org/gtlcore/gtlcore/mixin/gtm/machine/SimpleGeneratorMachineMixin.class
+org/gtlcore/gtlcore/mixin/gtm/registry/GTRecipeModifiersMixin.class

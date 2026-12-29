@@ -1,0 +1,2107 @@
+﻿ID,名称,机器登记,结构登记,多方块,配方类型,关联主表行数,关联代理行数
+gtceu:a_mass_fabricator,进阶质量发生器,1,1,True,gtceu:mass_fabricator,3,0
+gtceu:active_transformer,有源变压器,1,1,True,gtceu:dummy,0,0
+gtceu:advanced_assembly_line,进阶装配线,1,1,True,gtceu:assembly_line,356,0
+gtceu:advanced_data_access_hatch,高级数据访问仓,1,0,False,,0,0
+gtceu:advanced_hyper_reactor,进阶超能反应堆,1,1,True,gtceu:advanced_hyper_reactor,2,0
+gtceu:advanced_infinite_driller,进阶无尽钻机,1,1,True,gtceu:dummy,0,0
+gtceu:advanced_integrated_ore_processor,进阶集成矿石处理厂,1,1,True,gtceu:integrated_ore_processor,1000,0
+gtceu:advanced_multi_smelter,进阶熔炉,1,1,True,gtceu:electric_furnace,0,658
+gtceu:advanced_neutron_activator,中子漩涡,1,1,True,gtceu:neutron_activator,6,0
+gtceu:advanced_rare_earth_centrifugal,进阶稀土离心机,1,1,True,gtceu:rare_earth_centrifugal,6,0
+gtceu:advanced_sps_crafting,进阶超临界合成机,1,1,True,gtceu:sps_crafting,25,0
+gtceu:advanced_vacuum_drying_furnace,进阶真空干燥炉,1,1,True,gtceu:vacuum_drying|gtceu:dehydrator,32,0
+gtceu:aggregation_device,聚合装置,1,1,True,gtceu:aggregation_device,4,0
+gtceu:alloy_blast_smelter,合金冶炼炉,1,1,True,gtceu:alloy_blast_smelter,205,0
+gtceu:aluminium_crate,铝板条箱,1,0,False,,0,0
+gtceu:aluminium_drum,铝桶,1,0,False,,0,0
+gtceu:annihilate_generator,人造恒星,1,1,True,gtceu:annihilate_generator,4,0
+gtceu:assemble_plant,通用组装厂,1,1,True,gtceu:assembler|gtceu:circuit_assembler,2528,0
+gtceu:assembler_module,太空电梯组装模块,1,1,True,gtceu:assembler_module,17,0
+gtceu:assembly_line,装配线,1,1,True,gtceu:assembly_line,356,0
+gtceu:atomic_energy_excitation_plant,原子能激发工厂,1,1,True,gtceu:fuel_refining|gtceu:atomic_energy_excitation,18,0
+gtceu:auto_configuration_maintenance_hatch,可配置自动维护仓,1,0,False,,0,0
+gtceu:auto_maintenance_hatch,自动维护仓,1,0,False,,0,0
+gtceu:bedrock_drilling_rig,基岩钻机,1,1,True,gtceu:bedrock_drilling_rig,4,0
+gtceu:blaze_blast_furnace,烈焰高炉,1,1,True,gtceu:electric_blast_furnace,405,0
+gtceu:block_bus,方块总线,1,0,False,,0,0
+gtceu:block_conversion_room,方块转换室,1,1,True,gtceu:block_conversion,1,0
+gtceu:bronze_crate,青铜板条箱,1,0,False,,0,0
+gtceu:bronze_drum,青铜桶,1,0,False,,0,0
+gtceu:bronze_large_boiler,大型青铜锅炉,1,1,True,gtceu:large_boiler,86,0
+gtceu:charcoal_pile_igniter,木炭堆点火器,1,1,True,gtceu:dummy,0,0
+gtceu:chemical_distort,深度化学扭曲仪,1,1,True,gtceu:distort,41,0
+gtceu:chemical_energy_devourer,化学能吞噬者,1,1,True,gtceu:combustion_generator|gtceu:semi_fluid_generator|gtceu:gas_turbine|gtceu:rocket_engine,53,0
+gtceu:chemical_plant,化工厂,1,1,True,gtceu:large_chemical_reactor,688,0
+gtceu:circuit_assembly_line,电路装配线,1,1,True,gtceu:circuit_assembly_line,45,0
+gtceu:cleaning_configuration_maintenance_hatch,超净可配置维护仓,1,0,False,,0,0
+gtceu:cleaning_gravity_configuration_maintenance_hatch,可配置重力超净维护仓,1,0,False,,0,0
+gtceu:cleaning_maintenance_hatch,超净维护仓,1,0,False,,0,0
+gtceu:cleanroom,超净间,1,1,True,gtceu:dummy,0,0
+gtceu:coke_oven,焦炉,1,1,True,gtceu:coke_oven,3,0
+gtceu:coke_oven_hatch,焦炉仓,1,0,False,,0,0
+gtceu:cold_ice_freezer,寒冰冷冻机,1,1,True,gtceu:vacuum_freezer,221,0
+gtceu:component_assembly_line,部件装配线,1,1,True,gtceu:component_assembly_line,134,0
+gtceu:computation_receiver_hatch,算力数据靶仓,1,0,False,,0,0
+gtceu:computation_transmitter_hatch,算力数据源仓,1,0,False,,0,0
+gtceu:configurable_maintenance_hatch,可配置维护仓,1,0,False,,0,0
+gtceu:cooling_tower,冷却塔,1,1,True,gtceu:vacuum_freezer|gtceu:plasma_condenser,267,0
+gtceu:cracker,裂化机,1,1,True,gtceu:cracker,38,0
+gtceu:create_aggregation,创造聚合仪,1,1,True,gtceu:create_aggregation,1,0
+gtceu:create_computation,创造计算机,1,1,True,gtceu:dummy,0,0
+gtceu:creative_chest,创造模式箱子,1,0,False,,0,0
+gtceu:creative_computation_provider,创造模式计算机,1,0,False,,0,0
+gtceu:creative_data_access_hatch,创造模式数据访问仓,1,0,False,,0,0
+gtceu:creative_energy,创造模式能量单元,1,0,False,,0,0
+gtceu:creative_tank,创造模式储罐,1,0,False,,0,0
+gtceu:crystalline_infinity,无限晶胞,1,1,True,gtceu:autoclave|gtceu:chemical_bath|gtceu:ore_washer,1024,0
+gtceu:data_access_hatch,数据访问仓,1,0,False,,0,0
+gtceu:data_bank,数据库,1,1,True,gtceu:dummy,0,0
+gtceu:data_receiver_hatch,光学数据靶仓,1,0,False,,0,0
+gtceu:data_transmitter_hatch,光学数据源仓,1,0,False,,0,0
+gtceu:decay_hastener,衰变加速器,1,1,True,gtceu:decay_hastener,9,0
+gtceu:desulfurizer,脱硫机,1,1,True,gtceu:desulfurizer,4,0
+gtceu:digestion_tank,煮解池,1,1,True,gtceu:digestion_treatment,8,0
+gtceu:dimensional_focus_engraving_array,维度聚焦激光蚀刻阵列,1,1,True,gtceu:dimensional_focus_engraving_array,272,0
+gtceu:dimensionally_transcendent_dirt_forge,超维度等泥土锻炉,1,1,True,gtceu:primitive_blast_furnace,18,0
+gtceu:dimensionally_transcendent_mixer,超维度搅拌机,1,1,True,gtceu:dimensionally_transcendent_mixer|gtceu:mixer,213,0
+gtceu:dimensionally_transcendent_plasma_forge,超维度等离子锻炉,1,1,True,gtceu:dimensionally_transcendent_plasma_forge|gtceu:stellar_forge,50,0
+gtceu:dimensionally_transcendent_steam_boiler,超维度等蒸汽锅炉,1,1,True,gtceu:large_boiler,86,0
+gtceu:dimensionally_transcendent_steam_oven,超维度蒸汽熔炉,1,1,True,gtceu:electric_furnace,0,658
+gtceu:disassembly,拆解机,1,1,True,gtceu:disassembly,1446,0
+gtceu:dissolving_tank,溶解罐,1,1,True,gtceu:dissolution_treatment,8,0
+gtceu:distillation_tower,蒸馏塔,1,1,True,gtceu:distillation_tower,71,0
+gtceu:door_of_create,创造之门,1,1,True,gtceu:door_of_create,1,0
+gtceu:dragon_egg_copier,龙蛋复制机,1,1,True,gtceu:dragon_egg_copier,1,0
+gtceu:dyson_sphere,戴森球控制系统,1,1,True,gtceu:dyson_sphere,2,0
+gtceu:electric_blast_furnace,电力高炉,1,1,True,gtceu:electric_blast_furnace,405,0
+gtceu:electric_implosion_compressor,电力聚爆压缩机,1,1,True,gtceu:electric_implosion_compressor,56,0
+gtceu:element_copying,元素复制机,1,1,True,gtceu:element_copying,140,0
+gtceu:engraving_laser_plant,激光蚀刻工厂,1,1,True,gtceu:precision_laser_engraver|gtceu:laser_engraver,284,0
+gtceu:ev_16a_energy_converter,16安§5EV§r能量转换器,1,0,False,,0,0
+gtceu:ev_1a_energy_converter,1安§5EV§r能量转换器,1,0,False,,0,0
+gtceu:ev_4a_energy_converter,4安§5EV§r能量转换器,1,0,False,,0,0
+gtceu:ev_8a_energy_converter,8安§5EV§r能量转换器,1,0,False,,0,0
+gtceu:ev_air_scrubber,§5进阶空气净化器 III§r,1,0,False,gtceu:air_scrubber,1,0
+gtceu:ev_alloy_smelter,§5进阶合金炉 III§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:ev_arc_furnace,§5进阶电弧炉 III§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:ev_assembler,§5进阶组装机 III§r,1,0,False,gtceu:assembler,2387,0
+gtceu:ev_autoclave,§5进阶高压釜 III§r,1,0,False,gtceu:autoclave,53,0
+gtceu:ev_battery_buffer_16x,16x超高压电池箱（§5EV§r）,1,0,False,,0,0
+gtceu:ev_battery_buffer_4x,4x超高压电池箱（§5EV§r）,1,0,False,,0,0
+gtceu:ev_battery_buffer_8x,8x超高压电池箱（§5EV§r）,1,0,False,,0,0
+gtceu:ev_bender,§5进阶卷板机 III§r,1,0,False,gtceu:bender,799,0
+gtceu:ev_block_breaker,§5进阶方块破坏器 III§r,1,0,False,,0,0
+gtceu:ev_brewery,§5进阶酿造室 III§r,1,0,False,gtceu:brewery,24,0
+gtceu:ev_buffer,§5进阶缓存器 III§r,1,0,False,,0,0
+gtceu:ev_canner,§5进阶装罐机 III§r,1,0,False,gtceu:canner,56,0
+gtceu:ev_centrifuge,§5进阶离心机 III§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:ev_charger_4x,4x超高压闪聚充电箱（§5EV§r）,1,0,False,,0,0
+gtceu:ev_chemical_bath,§5进阶化学浸洗机 III§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:ev_chemical_reactor,§5进阶化学反应釜 III§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:ev_circuit_assembler,§5进阶电路组装机 III§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:ev_compressor,§5进阶压缩机 III§r,1,0,False,gtceu:compressor,751,0
+gtceu:ev_cutter,§5进阶切割机 III§r,1,0,False,gtceu:cutter,3329,0
+gtceu:ev_dehydrator,§5高级脱水机 III§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:ev_diode,§5EV§r二极管,1,0,False,,0,0
+gtceu:ev_distillery,§5进阶蒸馏室 III§r,1,0,False,gtceu:distillery,281,0
+gtceu:ev_dual_input_hatch,§5EV§r输入总成,1,0,False,,0,0
+gtceu:ev_dual_output_hatch,§5EV§r输出总成,1,0,False,,0,0
+gtceu:ev_electric_furnace,§5进阶电炉 III§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:ev_electrolyzer,§5进阶电解机 III§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:ev_electromagnetic_separator,§5进阶电磁选矿机 III§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:ev_energy_input_hatch,§5EV§r能源仓,1,0,False,,0,0
+gtceu:ev_energy_input_hatch_16a,16安§5EV§r能源仓,1,0,False,,0,0
+gtceu:ev_energy_input_hatch_4a,4安§5EV§r能源仓 ,1,0,False,,0,0
+gtceu:ev_energy_output_hatch,§5EV§r动力仓,1,0,False,,0,0
+gtceu:ev_energy_output_hatch_16a,16安§5EV§r动力仓,1,0,False,,0,0
+gtceu:ev_energy_output_hatch_4a,4安§5EV§r动力仓,1,0,False,,0,0
+gtceu:ev_extractor,§5进阶提取机 III§r,1,0,False,gtceu:extractor,2997,0
+gtceu:ev_extruder,§5进阶压模器 III§r,1,0,False,gtceu:extruder,1247,0
+gtceu:ev_fermenter,§5进阶发酵槽 III§r,1,0,False,gtceu:fermenter,4,0
+gtceu:ev_fisher,§5进阶捕鱼机 III§r,1,0,False,,0,0
+gtceu:ev_fluid_drilling_rig,§5进阶流体钻机 III§r,1,1,True,gtceu:dummy,0,0
+gtceu:ev_fluid_heater,§5进阶流体加热器 III§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:ev_fluid_passthrough_hatch,§5EV§r流体通行仓,1,0,False,,0,0
+gtceu:ev_fluid_solidifier,§5进阶流体固化器 III§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:ev_forge_hammer,§5进阶锻造锤 III§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:ev_forming_press,§5进阶冲压机床 III§r,1,0,False,gtceu:forming_press,92,0
+gtceu:ev_gas_collector,§5进阶集气室 III§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:ev_huge_input_hatch,§5EV§r巨型输入仓,1,0,False,,0,0
+gtceu:ev_huge_output_hatch,§5EV§r巨型输出仓,1,0,False,,0,0
+gtceu:ev_input_bus,§5EV§r输入总线,1,0,False,,0,0
+gtceu:ev_input_hatch,§5EV§r输入仓,1,0,False,,0,0
+gtceu:ev_input_hatch_4x,§5EV§r四重输入仓,1,0,False,,0,0
+gtceu:ev_input_hatch_9x,§5EV§r九重输入仓,1,0,False,,0,0
+gtceu:ev_item_collector,§5进阶物品收集器 III§r,1,0,False,gtceu:dummy,0,0
+gtceu:ev_item_passthrough_hatch,§5EV§r物品通行仓,1,0,False,,0,0
+gtceu:ev_large_miner,§5进阶大型采矿机 III§r,1,1,True,gtceu:macerator,5297,0
+gtceu:ev_laser_engraver,§5进阶激光蚀刻机 III§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:ev_lathe,§5进阶车床 III§r,1,0,False,gtceu:lathe,274,0
+gtceu:ev_lightning_processor,§5高级闪电处理机 III§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:ev_lightning_rod,§5基础避雷针§r,1,0,False,,0,0
+gtceu:ev_macerator,§5进阶研磨机 III§r,1,0,False,gtceu:macerator,5297,0
+gtceu:ev_machine_hull,§5EV§r机器外壳,1,0,False,,0,0
+gtceu:ev_mixer,§5进阶搅拌机 III§r,1,0,False,gtceu:mixer,191,0
+gtceu:ev_muffler_hatch,§5EV§r消声仓,1,0,False,,0,0
+gtceu:ev_neutron_accelerator,§5EV 中子加速器§r,1,0,False,,0,0
+gtceu:ev_ore_washer,§5进阶洗矿厂 III§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:ev_output_bus,§5EV§r输出总线,1,0,False,,0,0
+gtceu:ev_output_hatch,§5EV§r输出仓,1,0,False,,0,0
+gtceu:ev_output_hatch_4x,§5EV§r四重输出仓,1,0,False,,0,0
+gtceu:ev_output_hatch_9x,§5EV§r九重输出仓,1,0,False,,0,0
+gtceu:ev_packer,§5进阶打包机 III§r,1,0,False,gtceu:packer,4394,0
+gtceu:ev_polarizer,§5进阶两极磁化机 III§r,1,0,False,gtceu:polarizer,18,0
+gtceu:ev_pump,§5进阶泵 III§r,1,0,False,,0,0
+gtceu:ev_rock_crusher,§5进阶碎岩机 III§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:ev_rocket_engine,§5基础火箭引擎§r,1,0,False,gtceu:rocket_engine,8,0
+gtceu:ev_rotor_holder,§5EV§r转子支架,1,0,False,,0,0
+gtceu:ev_scanner,§5进阶扫描仪 III§r,1,0,False,gtceu:scanner,33,0
+gtceu:ev_sifter,§5进阶筛选机 III§r,1,0,False,gtceu:sifter,40,0
+gtceu:ev_substation_input_hatch_64a,64安§5EV§r变电能源仓,1,0,False,,0,0
+gtceu:ev_substation_output_hatch_64a,64安§5EV§r变电动力仓,1,0,False,,0,0
+gtceu:ev_super_chest,超级箱 IV,1,0,False,,0,0
+gtceu:ev_super_tank,超级缸 IV,1,0,False,,0,0
+gtceu:ev_thermal_centrifuge,§5进阶热力离心机 III§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:ev_transformer_16a,超高压高能变压器（§5EV§r）,1,0,False,,0,0
+gtceu:ev_transformer_1a,超高压变压器（§5EV§r）,1,0,False,,0,0
+gtceu:ev_transformer_2a,超高压进阶变压器（§5EV§r）,1,0,False,,0,0
+gtceu:ev_transformer_4a,超高压高流变压器（§5EV§r）,1,0,False,,0,0
+gtceu:ev_wiremill,§5进阶线材轧机 III§r,1,0,False,gtceu:wiremill,421,0
+gtceu:ev_world_accelerator,§5进阶世界加速器 III§r,1,0,False,gtceu:dummy,0,0
+gtceu:ev_world_data_scanner,§5进阶世界信息扫描仪 III§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:evaporation_plant,蒸发塔,1,1,True,gtceu:evaporation,4,0
+gtceu:extreme_combustion_engine,极限内燃引擎,1,1,True,gtceu:combustion_generator,15,0
+gtceu:eye_of_harmony,鸿蒙之眼,1,1,True,gtceu:cosmos_simulation,1,0
+gtceu:field_extruder_factory,力场压模工厂,1,1,True,gtceu:extruder|gtceu:compressor,1998,0
+gtceu:fishing_ground,渔场,1,1,True,gtceu:fishing_ground,8,0
+gtceu:fission_reactor,裂变反应堆,1,1,True,gtceu:fission_reactor,12,0
+gtceu:flotation_cell_regulator,工业浮选机,1,1,True,gtceu:flotating_beneficiation,12,0
+gtceu:gas_large_turbine,大型燃气涡轮,1,1,True,gtceu:gas_turbine,18,0
+gtceu:gas_mega_turbine,特大燃气涡轮,1,1,True,gtceu:gas_turbine,18,0
+gtceu:generator_array,发电阵列,1,1,True,gtceu:dummy,0,0
+gtceu:gold_drum,金桶,1,0,False,,0,0
+gtceu:gravitation_shockburst,引力震爆器,1,1,True,gtceu:gravitation_shockburst|gtceu:electric_implosion_compressor,61,0
+gtceu:gravity_configuration_hatch,可配置重力控制仓,1,0,False,,0,0
+gtceu:gravity_hatch,重力控制仓,1,0,False,,0,0
+gtceu:greenhouse,温室,1,1,True,gtceu:greenhouse,58,0
+gtceu:heat_exchanger,热交换机,1,1,True,gtceu:heat_exchanger,10,0
+gtceu:heat_sensor,温度传感器,1,0,False,,0,0
+gtceu:high_performance_computation_array,高性能计算阵列（HPCA）,1,1,True,gtceu:dummy,0,0
+gtceu:holy_separator,神圣分离者,1,1,True,gtceu:cutter|gtceu:lathe|gtceu:macerator|gtceu:centrifuge,9375,0
+gtceu:hp_steam_alloy_smelter,高压蒸汽合金炉,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:hp_steam_compressor,高压蒸汽压缩机,1,0,False,gtceu:compressor,751,0
+gtceu:hp_steam_extractor,高压蒸汽提取机,1,0,False,gtceu:extractor,2997,0
+gtceu:hp_steam_forge_hammer,高压蒸汽锻造锤,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:hp_steam_furnace,高压蒸汽熔炉,1,0,False,gtceu:electric_furnace,0,658
+gtceu:hp_steam_liquid_boiler,高压蒸汽液体燃料锅炉,1,0,False,gtceu:steam_boiler,89,0
+gtceu:hp_steam_macerator,高压蒸汽研磨机,1,0,False,gtceu:macerator,5297,0
+gtceu:hp_steam_rock_crusher,高压蒸汽碎岩机,1,0,False,gtceu:rock_breaker,11,0
+gtceu:hp_steam_solar_boiler,高压蒸汽太阳能锅炉,1,0,False,gtceu:steam_boiler,89,0
+gtceu:hp_steam_solid_boiler,高压蒸汽固体燃料锅炉,1,0,False,gtceu:steam_boiler,89,0
+gtceu:hpca_active_cooler_component,HPCA主动冷却组件,1,0,False,,0,0
+gtceu:hpca_advanced_computation_component,HPCA高级计算组件,1,0,False,,0,0
+gtceu:hpca_bridge_component,HPCA桥接组件,1,0,False,,0,0
+gtceu:hpca_computation_component,HPCA计算组件,1,0,False,,0,0
+gtceu:hpca_empty_component,空HPCA组件,1,0,False,,0,0
+gtceu:hpca_heat_sink_component,HPCA散热组件,1,0,False,,0,0
+gtceu:huge_incubator,微生物支配者,1,1,True,gtceu:incubator|gtceu:brewery|gtceu:fermenter,110,0
+gtceu:hv_16a_energy_converter,16安§6HV§r能量转换器,1,0,False,,0,0
+gtceu:hv_1a_energy_converter,1安§6HV§r能量转换器,1,0,False,,0,0
+gtceu:hv_4a_energy_converter,4安§6HV§r能量转换器,1,0,False,,0,0
+gtceu:hv_8a_energy_converter,8安§6HV§r能量转换器,1,0,False,,0,0
+gtceu:hv_air_scrubber,§6进阶空气净化器 II§r,1,0,False,gtceu:air_scrubber,1,0
+gtceu:hv_alloy_smelter,§6进阶合金炉 II§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:hv_arc_furnace,§6进阶电弧炉 II§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:hv_assembler,§6进阶组装机 II§r,1,0,False,gtceu:assembler,2387,0
+gtceu:hv_autoclave,§6进阶高压釜 II§r,1,0,False,gtceu:autoclave,53,0
+gtceu:hv_battery_buffer_16x,16x高压电池箱（§6HV§r）,1,0,False,,0,0
+gtceu:hv_battery_buffer_4x,4x高压电池箱（§6HV§r）,1,0,False,,0,0
+gtceu:hv_battery_buffer_8x,8x高压电池箱（§6HV§r）,1,0,False,,0,0
+gtceu:hv_bender,§6进阶卷板机 II§r,1,0,False,gtceu:bender,799,0
+gtceu:hv_block_breaker,§6进阶方块破坏机 II§r,1,0,False,,0,0
+gtceu:hv_brewery,§6进阶酿造室 II§r,1,0,False,gtceu:brewery,24,0
+gtceu:hv_buffer,§6进阶缓存器 II§r,1,0,False,,0,0
+gtceu:hv_canner,§6进阶装罐机 II§r,1,0,False,gtceu:canner,56,0
+gtceu:hv_centrifuge,§6进阶离心机 II§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:hv_charger_4x,4x高压闪聚充电箱（§6HV§r）,1,0,False,,0,0
+gtceu:hv_chemical_bath,§6进阶化学浸洗机 II§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:hv_chemical_reactor,§6进阶化学反应釜 II§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:hv_circuit_assembler,§6进阶电路组装机 II§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:hv_combustion,§6进阶内燃发电机 II§r,1,0,False,gtceu:combustion_generator,15,0
+gtceu:hv_compressor,§6进阶压缩机 II§r,1,0,False,gtceu:compressor,751,0
+gtceu:hv_cutter,§6进阶切割机 II§r,1,0,False,gtceu:cutter,3329,0
+gtceu:hv_dehydrator,§6高级脱水机 II§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:hv_diode,§6HV§r二极管,1,0,False,,0,0
+gtceu:hv_distillery,§6进阶蒸馏室 II§r,1,0,False,gtceu:distillery,281,0
+gtceu:hv_dual_input_hatch,§6HV§r输入总成,1,0,False,,0,0
+gtceu:hv_dual_output_hatch,§6HV§r输出总成,1,0,False,,0,0
+gtceu:hv_electric_furnace,§6进阶电炉 II§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:hv_electrolyzer,§6进阶电解机 II§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:hv_electromagnetic_separator,§6进阶电磁选矿机 II§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:hv_energy_input_hatch,§6HV§r能源仓,1,0,False,,0,0
+gtceu:hv_energy_input_hatch_16a,16安§4HV§r能源仓,1,0,False,,0,0
+gtceu:hv_energy_input_hatch_4a,4安§4HV§r能源仓 ,1,0,False,,0,0
+gtceu:hv_energy_output_hatch,§6HV§r动力仓,1,0,False,,0,0
+gtceu:hv_energy_output_hatch_16a,16安§4HV§r动力仓,1,0,False,,0,0
+gtceu:hv_energy_output_hatch_4a,4安§4HV§r动力仓,1,0,False,,0,0
+gtceu:hv_extractor,§6进阶提取机 II§r,1,0,False,gtceu:extractor,2997,0
+gtceu:hv_extruder,§6进阶压模器 II§r,1,0,False,gtceu:extruder,1247,0
+gtceu:hv_fermenter,§6进阶发酵槽 II§r,1,0,False,gtceu:fermenter,4,0
+gtceu:hv_fisher,§6进阶捕鱼机 II§r,1,0,False,,0,0
+gtceu:hv_fluid_drilling_rig,§6进阶流体钻机 II§r,1,1,True,gtceu:dummy,0,0
+gtceu:hv_fluid_heater,§6进阶流体加热器 II§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:hv_fluid_passthrough_hatch,§6HV§r流体通行仓,1,0,False,,0,0
+gtceu:hv_fluid_solidifier,§6进阶流体固化器 II§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:hv_forge_hammer,§6进阶锻造锤 II§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:hv_forming_press,§6进阶冲压机床 II§r,1,0,False,gtceu:forming_press,92,0
+gtceu:hv_gas_collector,§6进阶集气室 II§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:hv_gas_turbine,§6进阶燃气轮机 II§r,1,0,False,gtceu:gas_turbine,18,0
+gtceu:hv_huge_input_hatch,§6HV§r巨型输入仓,1,0,False,,0,0
+gtceu:hv_huge_output_hatch,§6HV§r巨型输出仓,1,0,False,,0,0
+gtceu:hv_input_bus,§6HV§r输入总线,1,0,False,,0,0
+gtceu:hv_input_hatch,§6HV§r输入仓,1,0,False,,0,0
+gtceu:hv_item_collector,§6进阶物品收集器 II§r,1,0,False,gtceu:dummy,0,0
+gtceu:hv_item_passthrough_hatch,§6HV§r物品通行仓,1,0,False,,0,0
+gtceu:hv_laser_engraver,§6进阶激光蚀刻机 II§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:hv_lathe,§6进阶车床 II§r,1,0,False,gtceu:lathe,274,0
+gtceu:hv_lightning_processor,§6高级闪电处理机 II§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:hv_macerator,§6进阶研磨机 II§r,1,0,False,gtceu:macerator,5297,0
+gtceu:hv_machine_hull,§6HV§r机器外壳,1,0,False,,0,0
+gtceu:hv_miner,§6进阶采矿机 II§r,1,0,False,gtceu:dummy,0,0
+gtceu:hv_mixer,§6进阶搅拌机 II§r,1,0,False,gtceu:mixer,191,0
+gtceu:hv_muffler_hatch,§6HV§r消声仓,1,0,False,,0,0
+gtceu:hv_neutron_accelerator,§6HV 中子加速器§r,1,0,False,,0,0
+gtceu:hv_ore_washer,§6进阶洗矿厂 II§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:hv_output_bus,§6HV§r输出总线,1,0,False,,0,0
+gtceu:hv_output_hatch,§6HV§r输出仓,1,0,False,,0,0
+gtceu:hv_packer,§6进阶打包机 II§r,1,0,False,gtceu:packer,4394,0
+gtceu:hv_polarizer,§6进阶两极磁化机 II§r,1,0,False,gtceu:polarizer,18,0
+gtceu:hv_pump,§6进阶泵 II§r,1,0,False,,0,0
+gtceu:hv_rock_crusher,§6进阶碎岩机 II§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:hv_rotor_holder,§6HV§r转子支架,1,0,False,,0,0
+gtceu:hv_scanner,§6进阶扫描仪 II§r,1,0,False,gtceu:scanner,33,0
+gtceu:hv_semi_fluid,§6进阶半流质发电机 II§r,1,0,False,gtceu:semi_fluid_generator,12,0
+gtceu:hv_sifter,§6进阶筛选机 II§r,1,0,False,gtceu:sifter,40,0
+gtceu:hv_steam_turbine,§6进阶蒸汽轮机 II§r,1,0,False,gtceu:steam_turbine,1,0
+gtceu:hv_super_chest,超级箱 III,1,0,False,,0,0
+gtceu:hv_super_tank,超级缸 III,1,0,False,,0,0
+gtceu:hv_thermal_centrifuge,§6进阶热力离心机 II§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:hv_transformer_16a,高压高能变压器（§6HV§r）,1,0,False,,0,0
+gtceu:hv_transformer_1a,高压变压器（§6HV§r）,1,0,False,,0,0
+gtceu:hv_transformer_2a,高压进阶变压器（§6HV§r）,1,0,False,,0,0
+gtceu:hv_transformer_4a,高压高流变压器（§6HV§r）,1,0,False,,0,0
+gtceu:hv_wiremill,§6进阶线材轧机 II§r,1,0,False,gtceu:wiremill,421,0
+gtceu:hv_world_accelerator,§6进阶世界加速器 II§r,1,0,False,gtceu:dummy,0,0
+gtceu:hv_world_data_scanner,§6进阶世界信息扫描仪 II§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:hyper_reactor,超能反应堆,1,1,True,gtceu:hyper_reactor,4,0
+gtceu:implosion_compressor,聚爆压缩机,1,1,True,gtceu:implosion_compressor,212,0
+gtceu:incubator,培养缸,1,1,True,gtceu:incubator,82,0
+gtceu:integrated_ore_processor,集成矿石处理厂,1,1,True,gtceu:integrated_ore_processor,1000,0
+gtceu:isa_mill,艾萨研磨机,1,1,True,gtceu:isa_mill,48,0
+gtceu:iv_1024a_laser_source_hatch,1024安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_1024a_laser_target_hatch,1024安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_1048576a_laser_source_hatch,1048576安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_1048576a_laser_target_hatch,1048576安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_16384a_laser_source_hatch,16384安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_16384a_laser_target_hatch,16384安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_16777216a_laser_source_hatch,16777216安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_16777216a_laser_target_hatch,16777216安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_16a_energy_converter,16安§9IV§r能量转换器,1,0,False,,0,0
+gtceu:iv_1a_energy_converter,1安§9IV§r能量转换器,1,0,False,,0,0
+gtceu:iv_256a_laser_source_hatch,256安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_256a_laser_target_hatch,256安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_262144a_laser_source_hatch,262144安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_262144a_laser_target_hatch,262144安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_4096a_laser_source_hatch,4096安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_4096a_laser_target_hatch,4096安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_4194304a_laser_source_hatch,4194304安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_4194304a_laser_target_hatch,4194304安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_4a_energy_converter,4安§9IV§r能量转换器,1,0,False,,0,0
+gtceu:iv_65536a_laser_source_hatch,65536安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_65536a_laser_target_hatch,65536安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_67108863a_laser_source_hatch,67108863安§9IV§r激光源仓,1,0,False,,0,0
+gtceu:iv_67108863a_laser_target_hatch,67108863安§9IV§r激光靶仓,1,0,False,,0,0
+gtceu:iv_8a_energy_converter,8安§9IV§r能量转换器,1,0,False,,0,0
+gtceu:iv_alloy_smelter,§9精英合金炉§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:iv_arc_furnace,§9精英电弧炉§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:iv_assembler,§9精英组装机§r,1,0,False,gtceu:assembler,2387,0
+gtceu:iv_autoclave,§9精英高压釜§r,1,0,False,gtceu:autoclave,53,0
+gtceu:iv_battery_buffer_16x,16x强导压电池箱（§9IV§r）,1,0,False,,0,0
+gtceu:iv_battery_buffer_4x,4x强导压电池箱（§9IV§r）,1,0,False,,0,0
+gtceu:iv_battery_buffer_8x,8x强导压电池箱（§9IV§r）,1,0,False,,0,0
+gtceu:iv_bender,§9精英卷板机§r,1,0,False,gtceu:bender,799,0
+gtceu:iv_brewery,§9精英酿造室§r,1,0,False,gtceu:brewery,24,0
+gtceu:iv_buffer,§9精英缓存器§r,1,0,False,,0,0
+gtceu:iv_canner,§9精英装罐机§r,1,0,False,gtceu:canner,56,0
+gtceu:iv_centrifuge,§9精英离心机§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:iv_charger_4x,4x强导压闪聚充电箱（§9IV§r）,1,0,False,,0,0
+gtceu:iv_chemical_bath,§9精英化学浸洗机§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:iv_chemical_reactor,§9精英化学反应釜§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:iv_circuit_assembler,§9精英电路组装机§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:iv_compressor,§9精英压缩机§r,1,0,False,gtceu:compressor,751,0
+gtceu:iv_cutter,§9精英切割机§r,1,0,False,gtceu:cutter,3329,0
+gtceu:iv_dehydrator,§9精英脱水机§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:iv_diode,§9IV§r二极管,1,0,False,,0,0
+gtceu:iv_distillery,§9精英蒸馏室§r,1,0,False,gtceu:distillery,281,0
+gtceu:iv_dual_input_hatch,§9IV§r输入总成,1,0,False,,0,0
+gtceu:iv_dual_output_hatch,§9IV§r输出总成,1,0,False,,0,0
+gtceu:iv_electric_furnace,§9精英电炉§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:iv_electrolyzer,§9精英电解机§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:iv_electromagnetic_separator,§9精英电磁选矿机§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:iv_energy_input_hatch,§9IV§r能源仓,1,0,False,,0,0
+gtceu:iv_energy_input_hatch_16a,16安§9IV§r能源仓,1,0,False,,0,0
+gtceu:iv_energy_input_hatch_4a,4安§9IV§r能源仓,1,0,False,,0,0
+gtceu:iv_energy_output_hatch,§9IV§r动力仓,1,0,False,,0,0
+gtceu:iv_energy_output_hatch_16a,16安§9IV§r动力仓,1,0,False,,0,0
+gtceu:iv_energy_output_hatch_4a,4安§9IV§r动力仓,1,0,False,,0,0
+gtceu:iv_extractor,§9精英提取机§r,1,0,False,gtceu:extractor,2997,0
+gtceu:iv_extruder,§9精英压模器§r,1,0,False,gtceu:extruder,1247,0
+gtceu:iv_fermenter,§9精英发酵槽§r,1,0,False,gtceu:fermenter,4,0
+gtceu:iv_fluid_heater,§9精英流体加热器§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:iv_fluid_passthrough_hatch,§9IV§r流体通行仓,1,0,False,,0,0
+gtceu:iv_fluid_solidifier,§9精英流体固化器§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:iv_forge_hammer,§9精英锻造锤§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:iv_forming_press,§9精英冲压机床§r,1,0,False,gtceu:forming_press,92,0
+gtceu:iv_gas_collector,§9精英集气室§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:iv_huge_input_hatch,§9IV§r巨型输入仓,1,0,False,,0,0
+gtceu:iv_huge_output_hatch,§9IV§r巨型输出仓,1,0,False,,0,0
+gtceu:iv_input_bus,§9IV§r输入总线,1,0,False,,0,0
+gtceu:iv_input_hatch,§9IV§r输入仓,1,0,False,,0,0
+gtceu:iv_input_hatch_4x,§9IV§r四重输入仓,1,0,False,,0,0
+gtceu:iv_input_hatch_9x,§9IV§r九重输入仓,1,0,False,,0,0
+gtceu:iv_item_passthrough_hatch,§9IV§r物品通行仓,1,0,False,,0,0
+gtceu:iv_large_miner,§9精英大型采矿机§r,1,1,True,gtceu:macerator,5297,0
+gtceu:iv_laser_engraver,§9精英激光蚀刻机§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:iv_lathe,§9精英车床§r,1,0,False,gtceu:lathe,274,0
+gtceu:iv_lightning_processor,§9精英闪电处理机§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:iv_lightning_rod,§9进阶避雷针§r,1,0,False,,0,0
+gtceu:iv_macerator,§9精英研磨机§r,1,0,False,gtceu:macerator,5297,0
+gtceu:iv_machine_hull,§9IV§r机器外壳,1,0,False,,0,0
+gtceu:iv_mixer,§9精英搅拌机§r,1,0,False,gtceu:mixer,191,0
+gtceu:iv_muffler_hatch,§9IV§r消声仓,1,0,False,,0,0
+gtceu:iv_naquadah_reactor,§9基础硅岩反应堆§r,1,0,False,gtceu:naquadah_reactor,4,0
+gtceu:iv_neutron_accelerator,§9IV 中子加速器§r,1,0,False,,0,0
+gtceu:iv_ore_washer,§9精英洗矿厂§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:iv_output_bus,§9IV§r输出总线,1,0,False,,0,0
+gtceu:iv_output_hatch,§9IV§r输出仓,1,0,False,,0,0
+gtceu:iv_output_hatch_4x,§9IV§r四重输出仓,1,0,False,,0,0
+gtceu:iv_output_hatch_9x,§9IV§r九重输出仓,1,0,False,,0,0
+gtceu:iv_packer,§9精英打包机§r,1,0,False,gtceu:packer,4394,0
+gtceu:iv_parallel_hatch,§9IV§r并行控制仓,1,0,False,,0,0
+gtceu:iv_polarizer,§9精英两极磁化机§r,1,0,False,gtceu:polarizer,18,0
+gtceu:iv_quantum_chest,量子箱 V,1,0,False,,0,0
+gtceu:iv_quantum_tank,量子缸 V,1,0,False,,0,0
+gtceu:iv_rock_crusher,§9精英碎岩机§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:iv_rocket_engine,§9进阶火箭引擎§r,1,0,False,gtceu:rocket_engine,8,0
+gtceu:iv_rotor_holder,§9IV§r转子支架,1,0,False,,0,0
+gtceu:iv_scanner,§9精英扫描仪§r,1,0,False,gtceu:scanner,33,0
+gtceu:iv_sifter,§9精英筛选机§r,1,0,False,gtceu:sifter,40,0
+gtceu:iv_substation_input_hatch_64a,64安§9IV§r变电能源仓,1,0,False,,0,0
+gtceu:iv_substation_output_hatch_64a,64安§9IV§r变电动力仓,1,0,False,,0,0
+gtceu:iv_thermal_centrifuge,§9精英热力离心机§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:iv_transformer_16a,强导压高能变压器（§9IV§r）,1,0,False,,0,0
+gtceu:iv_transformer_1a,强导压变压器（§9IV§r）,1,0,False,,0,0
+gtceu:iv_transformer_2a,强导压进阶变压器（§9IV§r）,1,0,False,,0,0
+gtceu:iv_transformer_4a,强导压高流变压器（§9IV§r）,1,0,False,,0,0
+gtceu:iv_wiremill,§9精英线材轧机§r,1,0,False,gtceu:wiremill,421,0
+gtceu:iv_world_accelerator,§9精英世界加速器§r,1,0,False,gtceu:dummy,0,0
+gtceu:iv_world_data_scanner,§9精英世界信息扫描仪§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:large_arc_smelter,大型电弧炉,1,1,True,gtceu:arc_furnace|gtceu:lightning_processor,3762,0
+gtceu:large_assembler,大型组装厂,1,1,True,gtceu:assembler,2387,0
+gtceu:large_autoclave,大型高压结晶室,1,1,True,gtceu:autoclave,53,0
+gtceu:large_block_conversion_room,大型方块转换室,1,1,True,gtceu:block_conversion,1,0
+gtceu:large_brewer,大型酿造厂,1,1,True,gtceu:brewery|gtceu:fermenter|gtceu:fluid_heater,41,0
+gtceu:large_centrifuge,大型离心机组,1,1,True,gtceu:centrifuge|gtceu:thermal_centrifuge,752,0
+gtceu:large_chemical_bath,大型化学浸洗机,1,1,True,gtceu:chemical_bath|gtceu:ore_washer,971,0
+gtceu:large_chemical_plant,大型化工厂,1,1,True,gtceu:large_chemical_reactor,688,0
+gtceu:large_chemical_reactor,大型化学反应釜,1,1,True,gtceu:large_chemical_reactor,688,0
+gtceu:large_circuit_assembler,大型电路组装设施,1,1,True,gtceu:circuit_assembler,141,0
+gtceu:large_combustion_engine,大型内燃引擎,1,1,True,gtceu:combustion_generator,15,0
+gtceu:large_cracker,大型裂化机,1,1,True,gtceu:cracker,38,0
+gtceu:large_cutter,大型切割机,1,1,True,gtceu:cutter|gtceu:lathe,3603,0
+gtceu:large_distillery,大型分馏蒸馏厂,1,1,True,gtceu:distillation_tower|gtceu:distillery,352,0
+gtceu:large_electrolyzer,大型电解槽,1,1,True,gtceu:electrolyzer,460,0
+gtceu:large_electromagnet,大型电磁工厂,1,1,True,gtceu:electromagnetic_separator|gtceu:polarizer,39,0
+gtceu:large_engraving_laser,大型激光蚀刻机,1,1,True,gtceu:laser_engraver,278,0
+gtceu:large_extractor,大型提取机,1,1,True,gtceu:extractor|gtceu:canner,3053,0
+gtceu:large_extruder,大型压模机,1,1,True,gtceu:extruder,1247,0
+gtceu:large_gas_collector,大型集气室,1,1,True,gtceu:large_gas_collector,6,0
+gtceu:large_greenhouse,大型温室,1,1,True,gtceu:greenhouse,58,0
+gtceu:large_incubator,大型培养缸,1,1,True,gtceu:incubator,82,0
+gtceu:large_maceration_tower,大型研磨塔,1,1,True,gtceu:macerator,5297,0
+gtceu:large_material_press,大型挤压机,1,1,True,gtceu:bender|gtceu:compressor|gtceu:forge_hammer|gtceu:forming_press,2785,0
+gtceu:large_mixer,大型搅拌罐,1,1,True,gtceu:mixer,191,0
+gtceu:large_naquadah_reactor,大型硅岩反应堆,1,1,True,gtceu:large_naquadah_reactor,4,0
+gtceu:large_packer,大型打包机,1,1,True,gtceu:packer,4394,0
+gtceu:large_pyrolyse_oven,大型热解炉,1,1,True,gtceu:pyrolyse_oven,28,0
+gtceu:large_recycler,回收机,1,1,True,gtceu:large_recycler,8,0
+gtceu:large_rock_crusher,大型碎岩机,1,1,True,gtceu:rock_breaker,11,0
+gtceu:large_semi_fluid_generator,大型半流质发电机,1,1,True,gtceu:semi_fluid_generator,12,0
+gtceu:large_sifting_funnel,大型筛选漏斗,1,1,True,gtceu:sifter,40,0
+gtceu:large_solidifier,大型固化阵列,1,1,True,gtceu:fluid_solidifier,1068,0
+gtceu:large_steam_bath,大型蒸汽浸洗机,1,1,True,gtceu:chemical_bath,279,0
+gtceu:large_steam_centrifuge,大型蒸汽离心机,1,1,True,gtceu:centrifuge,475,0
+gtceu:large_steam_circuit_assembler,大型蒸汽电路组装机,1,1,True,gtceu:circuit_assembler,141,0
+gtceu:large_steam_input_hatch,大型蒸汽输入仓,1,0,False,,0,0
+gtceu:large_steam_macerator,大型蒸汽研磨机,1,1,True,gtceu:macerator,5297,0
+gtceu:large_steam_mixer,大型蒸汽搅拌机,1,1,True,gtceu:mixer,191,0
+gtceu:large_steam_ore_washer,大型蒸汽洗矿机,1,1,True,gtceu:ore_washer,692,0
+gtceu:large_steam_thermal_centrifuge,大型蒸汽热力离心机,1,1,True,gtceu:thermal_centrifuge,277,0
+gtceu:large_void_miner,大型虚空采矿厂,1,1,True,gtceu:large_void_miner|gtceu:random_ore,41,0
+gtceu:large_wiremill,大型线材工厂,1,1,True,gtceu:wiremill,421,0
+gtceu:lava_furnace,熔岩炉,1,1,True,gtceu:lava_furnace,2,0
+gtceu:law_cleaning_gravity_configuration_maintenance_hatch,可配置重力绝对洁净维护仓,1,0,False,,0,0
+gtceu:law_cleaning_maintenance_hatch,绝对洁净维护仓,1,0,False,,0,0
+gtceu:law_configuration_cleaning_maintenance_hatch,绝对洁净可配置维护仓,1,0,False,,0,0
+gtceu:long_distance_fluid_pipeline_endpoint,长距离流体管道接口,1,0,False,,0,0
+gtceu:long_distance_item_pipeline_endpoint,长距离物品管道接口,1,0,False,,0,0
+gtceu:lp_steam_alloy_smelter,低压蒸汽合金炉,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:lp_steam_compressor,低压蒸汽压缩机,1,0,False,gtceu:compressor,751,0
+gtceu:lp_steam_extractor,低压蒸汽提取机,1,0,False,gtceu:extractor,2997,0
+gtceu:lp_steam_forge_hammer,低压蒸汽锻造锤,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:lp_steam_furnace,低压蒸汽熔炉,1,0,False,gtceu:electric_furnace,0,658
+gtceu:lp_steam_liquid_boiler,低压蒸汽液体燃料锅炉,1,0,False,gtceu:steam_boiler,89,0
+gtceu:lp_steam_macerator,低压蒸汽研磨机,1,0,False,gtceu:macerator,5297,0
+gtceu:lp_steam_rock_crusher,低压蒸汽碎岩机,1,0,False,gtceu:rock_breaker,11,0
+gtceu:lp_steam_solar_boiler,低压蒸汽太阳能锅炉,1,0,False,gtceu:steam_boiler,89,0
+gtceu:lp_steam_solid_boiler,低压蒸汽固体燃料锅炉,1,0,False,gtceu:steam_boiler,89,0
+gtceu:luv_1024a_laser_source_hatch,1024安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_1024a_laser_target_hatch,1024安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_1048576a_laser_source_hatch,1048576安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_1048576a_laser_target_hatch,1048576安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_16384a_laser_source_hatch,16384安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_16384a_laser_target_hatch,16384安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_16777216a_laser_source_hatch,16777216安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_16777216a_laser_target_hatch,16777216安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_16a_energy_converter,16安§dLuV§r能量转换器,1,0,False,,0,0
+gtceu:luv_1a_energy_converter,1安§dLuV§r能量转换器,1,0,False,,0,0
+gtceu:luv_256a_laser_source_hatch,256安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_256a_laser_target_hatch,256安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_262144a_laser_source_hatch,262144安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_262144a_laser_target_hatch,262144安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_4096a_laser_source_hatch,4096安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_4096a_laser_target_hatch,4096安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_4194304a_laser_source_hatch,4194304安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_4194304a_laser_target_hatch,4194304安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_4a_energy_converter,4安§dLuV§r能量转换器,1,0,False,,0,0
+gtceu:luv_65536a_laser_source_hatch,65536安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_65536a_laser_target_hatch,65536安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_67108863a_laser_source_hatch,67108863安§dLuV§r激光源仓,1,0,False,,0,0
+gtceu:luv_67108863a_laser_target_hatch,67108863安§dLuV§r激光靶仓,1,0,False,,0,0
+gtceu:luv_8a_energy_converter,8安§dLuV§r能量转换器,1,0,False,,0,0
+gtceu:luv_alloy_smelter,§d精英合金炉 II§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:luv_arc_furnace,§d精英电弧炉 II§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:luv_assembler,§d精英组装机 II§r,1,0,False,gtceu:assembler,2387,0
+gtceu:luv_autoclave,§d精英高压釜 II§r,1,0,False,gtceu:autoclave,53,0
+gtceu:luv_battery_buffer_16x,16x剧差压电池箱（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_battery_buffer_4x,4x剧差压电池箱（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_battery_buffer_8x,8x剧差压电池箱（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_bender,§d精英卷板机 II§r,1,0,False,gtceu:bender,799,0
+gtceu:luv_brewery,§d精英酿造室 II§r,1,0,False,gtceu:brewery,24,0
+gtceu:luv_buffer,§d精英缓存器 II§r,1,0,False,,0,0
+gtceu:luv_canner,§d精英装罐机 II§r,1,0,False,gtceu:canner,56,0
+gtceu:luv_centrifuge,§d精英离心机 II§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:luv_charger_4x,4x剧差压闪聚充电箱（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_chemical_bath,§d精英化学浸洗机 II§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:luv_chemical_reactor,§d精英化学反应釜 II§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:luv_circuit_assembler,§d精英电路组装机 II§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:luv_compressed_fusion_reactor,压缩核聚变反应堆控制电脑 MK-I,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:luv_compressor,§d精英压缩机 II§r,1,0,False,gtceu:compressor,751,0
+gtceu:luv_cutter,§d精英切割机 II§r,1,0,False,gtceu:cutter,3329,0
+gtceu:luv_dehydrator,§d精英脱水机 II§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:luv_diode,§dLuV§r二极管,1,0,False,,0,0
+gtceu:luv_distillery,§d精英蒸馏室 II§r,1,0,False,gtceu:distillery,281,0
+gtceu:luv_dual_input_hatch,§dLuV§r输入总成,1,0,False,,0,0
+gtceu:luv_dual_output_hatch,§dLuV§r输出总成,1,0,False,,0,0
+gtceu:luv_electric_furnace,§d精英电炉 II§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:luv_electrolyzer,§d精英电解机 II§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:luv_electromagnetic_separator,§d精英电磁选矿机 II§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:luv_energy_input_hatch,§dLuV§r能源仓,1,0,False,,0,0
+gtceu:luv_energy_input_hatch_16a,16安§dLuV§r能源仓,1,0,False,,0,0
+gtceu:luv_energy_input_hatch_4a,4安§dLuV§r能源仓,1,0,False,,0,0
+gtceu:luv_energy_output_hatch,§dLuV§r动力仓,1,0,False,,0,0
+gtceu:luv_energy_output_hatch_16a,16安§dLuV§r动力仓,1,0,False,,0,0
+gtceu:luv_energy_output_hatch_4a,4安§dLuV§r动力仓,1,0,False,,0,0
+gtceu:luv_extractor,§d精英提取机 II§r,1,0,False,gtceu:extractor,2997,0
+gtceu:luv_extruder,§d精英压模器 II§r,1,0,False,gtceu:extruder,1247,0
+gtceu:luv_fermenter,§d精英发酵槽 II§r,1,0,False,gtceu:fermenter,4,0
+gtceu:luv_fluid_heater,§d精英流体加热器 II§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:luv_fluid_passthrough_hatch,§dLuV§r流体通行仓,1,0,False,,0,0
+gtceu:luv_fluid_solidifier,§d精英流体固化器 II§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:luv_forge_hammer,§d精英锻造锤 II§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:luv_forming_press,§d精英冲压机床 II§r,1,0,False,gtceu:forming_press,92,0
+gtceu:luv_fusion_reactor,核聚变反应堆控制电脑 MK-I,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:luv_gas_collector,§d精英集气室 II§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:luv_huge_input_hatch,§dLuV§r巨型输入仓,1,0,False,,0,0
+gtceu:luv_huge_output_hatch,§dLuV§r巨型输出仓,1,0,False,,0,0
+gtceu:luv_input_bus,§dLuV§r输入总线,1,0,False,,0,0
+gtceu:luv_input_hatch,§dLuV§r输入仓,1,0,False,,0,0
+gtceu:luv_input_hatch_4x,§dLuV§r四重输入仓,1,0,False,,0,0
+gtceu:luv_input_hatch_9x,§dLuV§r九重输入仓,1,0,False,,0,0
+gtceu:luv_item_passthrough_hatch,§dLuV§r物品通行仓,1,0,False,,0,0
+gtceu:luv_large_miner,§d精英大型采矿机 II§r,1,1,True,gtceu:macerator,5297,0
+gtceu:luv_laser_engraver,§d精英激光蚀刻机 II§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:luv_lathe,§d精英车床 II§r,1,0,False,gtceu:lathe,274,0
+gtceu:luv_lightning_processor,§d精英闪电处理机 II§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:luv_lightning_rod,§d精英避雷针§r,1,0,False,,0,0
+gtceu:luv_macerator,§d精英研磨机 II§r,1,0,False,gtceu:macerator,5297,0
+gtceu:luv_machine_hull,§dLuV§r机器外壳,1,0,False,,0,0
+gtceu:luv_mixer,§d精英搅拌机 II§r,1,0,False,gtceu:mixer,191,0
+gtceu:luv_muffler_hatch,§dLuV§r消声仓,1,0,False,,0,0
+gtceu:luv_naquadah_reactor,§d进阶硅岩反应堆§r,1,0,False,gtceu:naquadah_reactor,4,0
+gtceu:luv_neutron_accelerator,§dLuV 中子加速器§r,1,0,False,,0,0
+gtceu:luv_ore_washer,§d精英洗矿厂 II§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:luv_output_bus,§dLuV§r输出总线,1,0,False,,0,0
+gtceu:luv_output_hatch,§dLuV§r输出仓,1,0,False,,0,0
+gtceu:luv_output_hatch_4x,§dLuV§r四重输出仓,1,0,False,,0,0
+gtceu:luv_output_hatch_9x,§dLuV§r九重输出仓,1,0,False,,0,0
+gtceu:luv_packer,§d精英打包机 II§r,1,0,False,gtceu:packer,4394,0
+gtceu:luv_parallel_hatch,§dLuV§r并行控制仓,1,0,False,,0,0
+gtceu:luv_polarizer,§d精英两极磁化机 II§r,1,0,False,gtceu:polarizer,18,0
+gtceu:luv_quantum_chest,量子箱 VI,1,0,False,,0,0
+gtceu:luv_quantum_tank,量子缸 VI,1,0,False,,0,0
+gtceu:luv_rock_crusher,§d精英碎岩机 II§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:luv_rocket_engine,§d精英火箭引擎§r,1,0,False,gtceu:rocket_engine,8,0
+gtceu:luv_rotor_holder,§dLuV§r转子支架,1,0,False,,0,0
+gtceu:luv_scanner,§d精英扫描仪 II§r,1,0,False,gtceu:scanner,33,0
+gtceu:luv_sifter,§d精英筛选机 II§r,1,0,False,gtceu:sifter,40,0
+gtceu:luv_substation_input_hatch_64a,64安§dLuV§r变电能源仓,1,0,False,,0,0
+gtceu:luv_substation_output_hatch_64a,64安§dLuV§r变电动力仓,1,0,False,,0,0
+gtceu:luv_thermal_centrifuge,§d精英热力离心机 II§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:luv_transformer_16a,剧差压高能变压器（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_transformer_1a,剧差压变压器（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_transformer_2a,剧差压进阶变压器（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_transformer_4a,剧差压高流变压器（§dLuV§r）,1,0,False,,0,0
+gtceu:luv_wiremill,§d精英线材轧机 II§r,1,0,False,gtceu:wiremill,421,0
+gtceu:luv_world_accelerator,§d精英世界加速器 II§r,1,0,False,gtceu:dummy,0,0
+gtceu:luv_world_data_scanner,§d精英世界信息扫描仪 II§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:lv_16a_energy_converter,16安§7LV§r能量转换器,1,0,False,,0,0
+gtceu:lv_1a_energy_converter,1安§7LV§r能量转换器,1,0,False,,0,0
+gtceu:lv_4a_energy_converter,4安§7LV§r能量转换器,1,0,False,,0,0
+gtceu:lv_8a_energy_converter,8安§7LV§r能量转换器,1,0,False,,0,0
+gtceu:lv_air_scrubber,基础空气净化器§r,1,0,False,gtceu:air_scrubber,1,0
+gtceu:lv_alloy_smelter,基础合金炉§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:lv_arc_furnace,基础电弧炉§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:lv_assembler,基础组装机§r,1,0,False,gtceu:assembler,2387,0
+gtceu:lv_autoclave,基础高压釜§r,1,0,False,gtceu:autoclave,53,0
+gtceu:lv_battery_buffer_16x,16x低压电池箱（§7LV§r）,1,0,False,,0,0
+gtceu:lv_battery_buffer_4x,4x低压电池箱（§7LV§r）,1,0,False,,0,0
+gtceu:lv_battery_buffer_8x,8x低压电池箱（§7LV§r）,1,0,False,,0,0
+gtceu:lv_bender,基础卷板机§r,1,0,False,gtceu:bender,799,0
+gtceu:lv_block_breaker,基础方块破坏器§r,1,0,False,,0,0
+gtceu:lv_brewery,基础酿造室§r,1,0,False,gtceu:brewery,24,0
+gtceu:lv_buffer,基础缓存器§r,1,0,False,,0,0
+gtceu:lv_canner,基础装罐机§r,1,0,False,gtceu:canner,56,0
+gtceu:lv_centrifuge,基础离心机§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:lv_charger_4x,4x低压闪聚充电箱（§7LV§r）,1,0,False,,0,0
+gtceu:lv_chemical_bath,基础化学浸洗机§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:lv_chemical_reactor,基础化学反应釜§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:lv_circuit_assembler,基础电路组装机§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:lv_combustion,基础内燃发电机§r,1,0,False,gtceu:combustion_generator,15,0
+gtceu:lv_compressor,基础压缩机§r,1,0,False,gtceu:compressor,751,0
+gtceu:lv_cutter,基础切割机§r,1,0,False,gtceu:cutter,3329,0
+gtceu:lv_dehydrator,基础脱水机,1,0,False,gtceu:dehydrator,20,0
+gtceu:lv_diode,§7LV§r二极管,1,0,False,,0,0
+gtceu:lv_distillery,基础蒸馏室§r,1,0,False,gtceu:distillery,281,0
+gtceu:lv_dual_input_hatch,§7LV§r输入总成,1,0,False,,0,0
+gtceu:lv_dual_output_hatch,§7LV§r输出总成,1,0,False,,0,0
+gtceu:lv_electric_furnace,基础电炉§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:lv_electrolyzer,基础电解机§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:lv_electromagnetic_separator,基础电磁选矿机§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:lv_energy_input_hatch,§7LV§r能源仓,1,0,False,,0,0
+gtceu:lv_energy_input_hatch_16a,16安§7LV§r能源仓,1,0,False,,0,0
+gtceu:lv_energy_input_hatch_4a,4安§7LV§r能源仓 ,1,0,False,,0,0
+gtceu:lv_energy_output_hatch,§7LV§r动力仓,1,0,False,,0,0
+gtceu:lv_energy_output_hatch_16a,16安§7LV§r动力仓,1,0,False,,0,0
+gtceu:lv_energy_output_hatch_4a,4安§7LV§r动力仓,1,0,False,,0,0
+gtceu:lv_extractor,基础提取机§r,1,0,False,gtceu:extractor,2997,0
+gtceu:lv_extruder,基础压模器§r,1,0,False,gtceu:extruder,1247,0
+gtceu:lv_fermenter,基础发酵槽§r,1,0,False,gtceu:fermenter,4,0
+gtceu:lv_fisher,基础捕鱼机§r,1,0,False,,0,0
+gtceu:lv_fluid_heater,基础流体加热器§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:lv_fluid_passthrough_hatch,§7LV§r流体通行仓,1,0,False,,0,0
+gtceu:lv_fluid_solidifier,基础流体固化器§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:lv_forge_hammer,基础锻造锤§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:lv_forming_press,基础冲压机床§r,1,0,False,gtceu:forming_press,92,0
+gtceu:lv_gas_collector,基础集气室§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:lv_gas_turbine,基础燃气轮机§r,1,0,False,gtceu:gas_turbine,18,0
+gtceu:lv_huge_input_hatch,§7LV§r巨型输入仓,1,0,False,,0,0
+gtceu:lv_huge_output_hatch,§7LV§r巨型输出仓,1,0,False,,0,0
+gtceu:lv_input_bus,§7LV§r输入总线,1,0,False,,0,0
+gtceu:lv_input_hatch,§7LV§r输入仓,1,0,False,,0,0
+gtceu:lv_item_collector,基础物品收集器§r,1,0,False,gtceu:dummy,0,0
+gtceu:lv_item_passthrough_hatch,§7LV§r物品通行仓,1,0,False,,0,0
+gtceu:lv_laser_engraver,基础激光蚀刻机§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:lv_lathe,基础车床§r,1,0,False,gtceu:lathe,274,0
+gtceu:lv_lightning_processor,基础闪电处理机,1,0,False,gtceu:lightning_processor,22,0
+gtceu:lv_macerator,基础研磨机§r,1,0,False,gtceu:macerator,5297,0
+gtceu:lv_machine_hull,§7LV§r机器外壳,1,0,False,,0,0
+gtceu:lv_miner,基础采矿机§r,1,0,False,gtceu:dummy,0,0
+gtceu:lv_mixer,基础搅拌机§r,1,0,False,gtceu:mixer,191,0
+gtceu:lv_muffler_hatch,§7LV§r消声仓,1,0,False,,0,0
+gtceu:lv_neutron_accelerator,§7LV 中子加速器§r,1,0,False,,0,0
+gtceu:lv_ore_washer,基础洗矿厂§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:lv_output_bus,§7LV§r输出总线,1,0,False,,0,0
+gtceu:lv_output_hatch,§7LV§r输出仓,1,0,False,,0,0
+gtceu:lv_packer,基础打包机§r,1,0,False,gtceu:packer,4394,0
+gtceu:lv_polarizer,基础两极磁化机§r,1,0,False,gtceu:polarizer,18,0
+gtceu:lv_primitive_magic_energy,低压原始魔法能源吸收器,1,0,False,,0,0
+gtceu:lv_pump,基础泵§r,1,0,False,,0,0
+gtceu:lv_rock_crusher,基础碎岩机§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:lv_scanner,基础扫描仪§r,1,0,False,gtceu:scanner,33,0
+gtceu:lv_semi_fluid,基础半流质发电机§r,1,0,False,gtceu:semi_fluid_generator,12,0
+gtceu:lv_sifter,基础筛选机§r,1,0,False,gtceu:sifter,40,0
+gtceu:lv_steam_turbine,基础蒸汽轮机§r,1,0,False,gtceu:steam_turbine,1,0
+gtceu:lv_super_chest,超级箱 I,1,0,False,,0,0
+gtceu:lv_super_tank,超级缸 I,1,0,False,,0,0
+gtceu:lv_thermal_centrifuge,基础热力离心机§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:lv_transformer_16a,低压高能变压器（§7LV§r）,1,0,False,,0,0
+gtceu:lv_transformer_1a,低压变压器（§7LV§r）,1,0,False,,0,0
+gtceu:lv_transformer_2a,低压进阶变压器（§7LV§r）,1,0,False,,0,0
+gtceu:lv_transformer_4a,低压高流变压器（§7LV§r）,1,0,False,,0,0
+gtceu:lv_wiremill,基础线材轧机§r,1,0,False,gtceu:wiremill,421,0
+gtceu:lv_world_accelerator,基础世界加速器§r,1,0,False,gtceu:dummy,0,0
+gtceu:lv_world_data_scanner,基础世界信息扫描仪,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:mage_assembler,巨型组装厂,1,1,True,gtceu:assembler|gtceu:precision_assembler|gtceu:circuit_assembler,2566,0
+gtceu:magic_manufacturer,魔法制造机,1,1,True,gtceu:magic_manufacturer,20,0
+gtceu:maintenance_hatch,维护仓,1,0,False,,0,0
+gtceu:mass_fabricator,质量发生器,1,1,True,gtceu:mass_fabricator,3,0
+gtceu:matter_fabricator,物质生成机,1,1,True,gtceu:matter_fabricator,6,0
+gtceu:max_1024a_laser_source_hatch,1024安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_1024a_laser_target_hatch,1024安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_1048576a_laser_source_hatch,1048576安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_1048576a_laser_target_hatch,1048576安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_16384a_laser_source_hatch,16384安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_16384a_laser_target_hatch,16384安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_16777216a_laser_source_hatch,16777216安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_16777216a_laser_target_hatch,16777216安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_16a_energy_converter,16安§c§lMAX§r能量转换器,1,0,False,,0,0
+gtceu:max_1a_energy_converter,1安§c§lMAX§r能量转换器,1,0,False,,0,0
+gtceu:max_256a_laser_source_hatch,256安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_256a_laser_target_hatch,256安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_262144a_laser_source_hatch,262144安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_262144a_laser_target_hatch,262144安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_4096a_laser_source_hatch,4096安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_4096a_laser_target_hatch,4096安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_4194304a_laser_source_hatch,4194304安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_4194304a_laser_target_hatch,4194304安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_4a_energy_converter,4安§c§lMAX§r能量转换器,1,0,False,,0,0
+gtceu:max_65536a_laser_source_hatch,65536安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_65536a_laser_target_hatch,65536安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_67108863a_laser_source_hatch,67108863安§c§lMAX§r激光源仓,1,0,False,,0,0
+gtceu:max_67108863a_laser_target_hatch,67108863安§c§lMAX§r激光靶仓,1,0,False,,0,0
+gtceu:max_8a_energy_converter,8安§c§lMAX§r能量转换器,1,0,False,,0,0
+gtceu:max_battery_buffer_16x,16x上限压电池箱（§c§lMAX§r）,1,0,False,,0,0
+gtceu:max_battery_buffer_4x,4x上限压电池箱（§c§lMAX§r）,1,0,False,,0,0
+gtceu:max_battery_buffer_8x,8x上限压电池箱（§c§lMAX§r）,1,0,False,,0,0
+gtceu:max_buffer,§c§l终焉缓存器§r,1,0,False,,0,0
+gtceu:max_charger_4x,4x上限压闪聚充电箱（§c§lMAX§r）,1,0,False,,0,0
+gtceu:max_dual_input_hatch,§c§lMAX§r输入总成,1,0,False,,0,0
+gtceu:max_dual_output_hatch,§c§lMAX§r输出总成,1,0,False,,0,0
+gtceu:max_energy_input_hatch,§c§lMAX§r能源仓,1,0,False,,0,0
+gtceu:max_energy_input_hatch_16a,16安§c§lMAX§r能源仓,1,0,False,,0,0
+gtceu:max_energy_input_hatch_4a,4安§c§lMAX§r能源仓,1,0,False,,0,0
+gtceu:max_energy_output_hatch,§c§lMAX§r动力仓,1,0,False,,0,0
+gtceu:max_energy_output_hatch_16a,16安§c§lMAX§r动力仓,1,0,False,,0,0
+gtceu:max_energy_output_hatch_4a,4安§c§lMAX§r动力仓,1,0,False,,0,0
+gtceu:max_input_bus,§c§lMAX§r输入总线,1,0,False,,0,0
+gtceu:max_input_hatch,§c§lMAX§r输入仓,1,0,False,,0,0
+gtceu:max_input_hatch_4x,§c§lMAX§r四重输入仓,1,0,False,,0,0
+gtceu:max_input_hatch_9x,§c§lMAX§r九重输入仓,1,0,False,,0,0
+gtceu:max_machine_hull,§c§lMAX§r机器外壳,1,0,False,,0,0
+gtceu:max_neutron_accelerator,§c§lMAX 中子加速器§r,1,0,False,,0,0
+gtceu:max_neutron_compressor,中子态素压缩机,1,0,False,gtceu:neutron_compressor,16,0
+gtceu:max_output_bus,§c§lMAX§r输出总线,1,0,False,,0,0
+gtceu:max_output_hatch,§c§lMAX§r输出仓,1,0,False,,0,0
+gtceu:max_output_hatch_4x,§c§lMAX§r四重输出仓,1,0,False,,0,0
+gtceu:max_output_hatch_9x,§c§lMAX§r九重输出仓,1,0,False,,0,0
+gtceu:max_parallel_hatch,§c§lMAX§r并行控制仓,1,0,False,,0,0
+gtceu:max_substation_input_hatch_64a,64安§c§lMAX§r变电能源仓,1,0,False,,0,0
+gtceu:max_substation_output_hatch_64a,64安§c§lMAX§r变电动力仓,1,0,False,,0,0
+gtceu:me_craft_parallel_core,§3ME合成核心§r,1,0,False,,0,0
+gtceu:me_craft_pattern_container,§3ME样板核心§r,1,0,False,,0,0
+gtceu:me_craft_speed_core,§3ME速度核心§r,1,0,False,,0,0
+gtceu:me_crafting_cpu_interface,ME合成CPU接口,1,0,False,,0,0
+gtceu:me_dual_hatch_stock_part_machine,ME库存输入总成,1,0,False,,0,0
+gtceu:me_extend_pattern_buffer,扩展ME样板总成,1,0,False,,0,0
+gtceu:me_extended_async_export_buffer,增广ME异步输出总成,1,0,False,,0,0
+gtceu:me_extended_export_buffer,增广ME输出总成,1,0,False,,0,0
+gtceu:me_final_pattern_buffer,终极ME样板总成,1,0,False,,0,0
+gtceu:me_input_assembly,ME输入总成,1,0,False,,0,0
+gtceu:me_input_bus,ME输入总线,1,0,False,,0,0
+gtceu:me_input_hatch,ME输入仓,1,0,False,,0,0
+gtceu:me_mini_pattern_buffer,小型ME样板总成,1,0,False,,0,0
+gtceu:me_molecular_assembler_io,分子操纵者端口,1,0,False,,0,0
+gtceu:me_output_bus,ME输出总线,1,0,False,,0,0
+gtceu:me_output_hatch,ME输出仓,1,0,False,,0,0
+gtceu:me_pattern_buffer_proxy,ME样板总成镜像,1,0,False,,0,0
+gtceu:me_recipe_pattern_buffer,ME配方类型统合样板总成,1,0,False,,0,0
+gtceu:me_stocking_input_bus,ME库存输入总线,1,0,False,,0,0
+gtceu:me_stocking_input_hatch,ME库存输入仓,1,0,False,,0,0
+gtceu:me_stocking_pattern_buffer,库存ME样板总成,1,0,False,,0,0
+gtceu:me_stocking_wildcard_pattern_buffer,库存通配符ME样板总成,1,0,False,,0,0
+gtceu:me_wildcard_pattern_buffer,通配符ME样板总成,1,0,False,,0,0
+gtceu:mega_alloy_blast_smelter,巨型合金冶炼炉,1,1,True,gtceu:alloy_blast_smelter|gtceu:alloy_smelter,1369,0
+gtceu:mega_blast_furnace,转底炉,1,1,True,gtceu:electric_blast_furnace,405,0
+gtceu:mega_canner,特大装罐机,1,1,True,gtceu:canner,56,0
+gtceu:mega_distillery,超级蒸馏塔,1,1,True,gtceu:distillery|gtceu:distillation_tower|gtceu:evaporation,356,0
+gtceu:mega_extractor,特大相变仪,1,1,True,gtceu:extractor|gtceu:fluid_solidifier,4065,0
+gtceu:mega_fluid_heater,超级流体加热器,1,1,True,gtceu:fluid_heater,13,0
+gtceu:mega_presser,特大机床,1,1,True,gtceu:bender|gtceu:forge_hammer|gtceu:forming_press,2034,0
+gtceu:mega_vacuum_freezer,巨型真空冷冻机,1,1,True,gtceu:vacuum_freezer,221,0
+gtceu:mega_wiremill,特大线材轧机,1,1,True,gtceu:wiremill,421,0
+gtceu:mixed_plant,通用混合厂,1,1,True,gtceu:chemical_reactor|gtceu:mixer|gtceu:chemical_bath|gtceu:ore_washer,1656,0
+gtceu:molecular_assembler_matrix,分子操纵者,1,1,True,gtceu:molecular_assembler,0,0
+gtceu:multi_smelter,工业熔炉,1,1,True,gtceu:electric_furnace|gtceu:alloy_smelter,1164,658
+gtceu:mv_16a_energy_converter,16安§bMV§r能量转换器,1,0,False,,0,0
+gtceu:mv_1a_energy_converter,1安§bMV§r能量转换器,1,0,False,,0,0
+gtceu:mv_4a_energy_converter,4安§bMV§r能量转换器,1,0,False,,0,0
+gtceu:mv_8a_energy_converter,8安§bMV§r能量转换器,1,0,False,,0,0
+gtceu:mv_air_scrubber,§b进阶空气净化器§r,1,0,False,gtceu:air_scrubber,1,0
+gtceu:mv_alloy_smelter,§b进阶合金炉§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:mv_arc_furnace,§b进阶电弧炉§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:mv_assembler,§b进阶组装机§r,1,0,False,gtceu:assembler,2387,0
+gtceu:mv_autoclave,§b进阶高压釜§r,1,0,False,gtceu:autoclave,53,0
+gtceu:mv_battery_buffer_16x,16x中压电池箱（§bMV§r）,1,0,False,,0,0
+gtceu:mv_battery_buffer_4x,4x中压电池箱（§bMV§r）,1,0,False,,0,0
+gtceu:mv_battery_buffer_8x,8x中压电池箱（§bMV§r）,1,0,False,,0,0
+gtceu:mv_bender,§b进阶卷板机§r,1,0,False,gtceu:bender,799,0
+gtceu:mv_block_breaker,§b进阶方块破坏器§r,1,0,False,,0,0
+gtceu:mv_brewery,§b进阶酿造室§r,1,0,False,gtceu:brewery,24,0
+gtceu:mv_buffer,§b进阶缓存器§r,1,0,False,,0,0
+gtceu:mv_canner,§b进阶装罐机§r,1,0,False,gtceu:canner,56,0
+gtceu:mv_centrifuge,§b进阶离心机§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:mv_charger_4x,4x中压闪聚充电箱（§bMV§r）,1,0,False,,0,0
+gtceu:mv_chemical_bath,§b进阶化学浸洗机§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:mv_chemical_reactor,§b进阶化学反应釜§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:mv_circuit_assembler,§b进阶电路组装机§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:mv_combustion,§b进阶内燃发电机§r,1,0,False,gtceu:combustion_generator,15,0
+gtceu:mv_compressor,§b进阶压缩机§r,1,0,False,gtceu:compressor,751,0
+gtceu:mv_cutter,§b进阶切割机§r,1,0,False,gtceu:cutter,3329,0
+gtceu:mv_dehydrator,§b高级脱水机 §r,1,0,False,gtceu:dehydrator,20,0
+gtceu:mv_diode,§bMV§r二极管,1,0,False,,0,0
+gtceu:mv_distillery,§b进阶蒸馏室§r,1,0,False,gtceu:distillery,281,0
+gtceu:mv_dual_input_hatch,§bMV§r输入总成,1,0,False,,0,0
+gtceu:mv_dual_output_hatch,§bMV§r输出总成,1,0,False,,0,0
+gtceu:mv_electric_furnace,§b进阶电炉§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:mv_electrolyzer,§b进阶电解机§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:mv_electromagnetic_separator,§b进阶电磁选矿机§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:mv_energy_input_hatch,§bMV§r能源仓,1,0,False,,0,0
+gtceu:mv_energy_input_hatch_16a,16安§bMV§r能源仓,1,0,False,,0,0
+gtceu:mv_energy_input_hatch_4a,4安§bMV§r能源仓 ,1,0,False,,0,0
+gtceu:mv_energy_output_hatch,§bMV§r动力仓,1,0,False,,0,0
+gtceu:mv_energy_output_hatch_16a,16安§bMV§r动力仓,1,0,False,,0,0
+gtceu:mv_energy_output_hatch_4a,4安§bMV§r动力仓,1,0,False,,0,0
+gtceu:mv_extractor,§b进阶提取机§r,1,0,False,gtceu:extractor,2997,0
+gtceu:mv_extruder,§b进阶压模器§r,1,0,False,gtceu:extruder,1247,0
+gtceu:mv_fermenter,§b进阶发酵槽§r,1,0,False,gtceu:fermenter,4,0
+gtceu:mv_fisher,§b进阶捕鱼机§r,1,0,False,,0,0
+gtceu:mv_fluid_drilling_rig,§b进阶流体钻机 §r,1,1,True,gtceu:dummy,0,0
+gtceu:mv_fluid_heater,§b进阶流体加热器§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:mv_fluid_passthrough_hatch,§bMV§r流体通行仓,1,0,False,,0,0
+gtceu:mv_fluid_solidifier,§b进阶流体固化器§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:mv_forge_hammer,§b进阶锻造锤§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:mv_forming_press,§b进阶冲压机床§r,1,0,False,gtceu:forming_press,92,0
+gtceu:mv_gas_collector,§b进阶集气室§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:mv_gas_turbine,§b进阶燃气轮机§r,1,0,False,gtceu:gas_turbine,18,0
+gtceu:mv_huge_input_hatch,§bMV§r巨型输入仓,1,0,False,,0,0
+gtceu:mv_huge_output_hatch,§bMV§r巨型输出仓,1,0,False,,0,0
+gtceu:mv_input_bus,§bMV§r输入总线,1,0,False,,0,0
+gtceu:mv_input_hatch,§bMV§r输入仓,1,0,False,,0,0
+gtceu:mv_item_collector,§b进阶物品收集器§r,1,0,False,gtceu:dummy,0,0
+gtceu:mv_item_passthrough_hatch,§bMV§r物品通行仓,1,0,False,,0,0
+gtceu:mv_laser_engraver,§b进阶激光蚀刻机§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:mv_lathe,§b进阶车床§r,1,0,False,gtceu:lathe,274,0
+gtceu:mv_lightning_processor,§b高级闪电处理机 §r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:mv_macerator,§b进阶研磨机§r,1,0,False,gtceu:macerator,5297,0
+gtceu:mv_machine_hull,§bMV§r机器外壳,1,0,False,,0,0
+gtceu:mv_miner,§b进阶采矿机§r,1,0,False,gtceu:dummy,0,0
+gtceu:mv_mixer,§b进阶搅拌机§r,1,0,False,gtceu:mixer,191,0
+gtceu:mv_muffler_hatch,§bMV§r消声仓,1,0,False,,0,0
+gtceu:mv_neutron_accelerator,§bMV 中子加速器§r,1,0,False,,0,0
+gtceu:mv_ore_washer,§b进阶洗矿厂§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:mv_output_bus,§bMV§r输出总线,1,0,False,,0,0
+gtceu:mv_output_hatch,§bMV§r输出仓,1,0,False,,0,0
+gtceu:mv_packer,§b进阶打包机§r,1,0,False,gtceu:packer,4394,0
+gtceu:mv_polarizer,§b进阶两极磁化机§r,1,0,False,gtceu:polarizer,18,0
+gtceu:mv_pump,§b进阶泵§r,1,0,False,,0,0
+gtceu:mv_rock_crusher,§b进阶碎岩机§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:mv_scanner,§b进阶扫描仪§r,1,0,False,gtceu:scanner,33,0
+gtceu:mv_semi_fluid,§b进阶半流质发电机§r,1,0,False,gtceu:semi_fluid_generator,12,0
+gtceu:mv_sifter,§b进阶筛选机§r,1,0,False,gtceu:sifter,40,0
+gtceu:mv_steam_turbine,§b进阶蒸汽轮机§r,1,0,False,gtceu:steam_turbine,1,0
+gtceu:mv_super_chest,超级箱 II,1,0,False,,0,0
+gtceu:mv_super_tank,超级缸 II,1,0,False,,0,0
+gtceu:mv_thermal_centrifuge,§b进阶热力离心机§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:mv_transformer_16a,中压高能变压器（§bMV§r）,1,0,False,,0,0
+gtceu:mv_transformer_1a,中压变压器（§bMV§r）,1,0,False,,0,0
+gtceu:mv_transformer_2a,中压进阶变压器（§bMV§r）,1,0,False,,0,0
+gtceu:mv_transformer_4a,中压高流变压器（§bMV§r）,1,0,False,,0,0
+gtceu:mv_wiremill,§b进阶线材轧机§r,1,0,False,gtceu:wiremill,421,0
+gtceu:mv_world_accelerator,§b进阶世界加速器§r,1,0,False,gtceu:dummy,0,0
+gtceu:mv_world_data_scanner,§b进阶世界信息扫描仪§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:nano_core,纳米核心,1,1,True,gtceu:nano_forge,24,0
+gtceu:nano_forge_1,1阶纳米锻炉,1,1,True,gtceu:nano_forge,24,0
+gtceu:nano_forge_2,2阶纳米锻炉,1,1,True,gtceu:nano_forge,24,0
+gtceu:nano_forge_3,3阶纳米锻炉,1,1,True,gtceu:nano_forge,24,0
+gtceu:network_switch,网络交换机,1,1,True,gtceu:dummy,0,0
+gtceu:neutron_activator,中子活化器,1,1,True,gtceu:neutron_activator,6,0
+gtceu:neutron_sensor,中子传感器,1,0,False,,0,0
+gtceu:object_holder,物品支架,1,0,False,,0,0
+gtceu:opv_1024a_laser_source_hatch,1024安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_1024a_laser_target_hatch,1024安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_1048576a_laser_source_hatch,1048576安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_1048576a_laser_target_hatch,1048576安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_16384a_laser_source_hatch,16384安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_16384a_laser_target_hatch,16384安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_16777216a_laser_source_hatch,16777216安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_16777216a_laser_target_hatch,16777216安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_16a_energy_converter,16安§9§lOpV§r能量转换器,1,0,False,,0,0
+gtceu:opv_1a_energy_converter,1安§9§lOpV§r能量转换器,1,0,False,,0,0
+gtceu:opv_256a_laser_source_hatch,256安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_256a_laser_target_hatch,256安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_262144a_laser_source_hatch,262144安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_262144a_laser_target_hatch,262144安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_4096a_laser_source_hatch,4096安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_4096a_laser_target_hatch,4096安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_4194304a_laser_source_hatch,4194304安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_4194304a_laser_target_hatch,4194304安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_4a_energy_converter,4安§9§lOpV§r能量转换器,1,0,False,,0,0
+gtceu:opv_65536a_laser_source_hatch,65536安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_65536a_laser_target_hatch,65536安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_67108863a_laser_source_hatch,67108863安§9§lOpV§r激光源仓,1,0,False,,0,0
+gtceu:opv_67108863a_laser_target_hatch,67108863安§9§lOpV§r激光靶仓,1,0,False,,0,0
+gtceu:opv_8a_energy_converter,8安§9§lOpV§r能量转换器,1,0,False,,0,0
+gtceu:opv_alloy_smelter,§9§l传奇合金炉§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:opv_arc_furnace,§9§l传奇电弧炉§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:opv_assembler,§9§l传奇组装机§r,1,0,False,gtceu:assembler,2387,0
+gtceu:opv_autoclave,§9§l传奇高压釜§r,1,0,False,gtceu:autoclave,53,0
+gtceu:opv_battery_buffer_16x,16x过载压电池箱（§9§lOpV§r）,1,0,False,,0,0
+gtceu:opv_battery_buffer_4x,4x过载压电池箱（§9§lOpV§r）,1,0,False,,0,0
+gtceu:opv_battery_buffer_8x,8x过载压电池箱（§9§lOpV§r）,1,0,False,,0,0
+gtceu:opv_bender,§9§l传奇卷板机§r,1,0,False,gtceu:bender,799,0
+gtceu:opv_brewery,§9§l传奇酿造室§r,1,0,False,gtceu:brewery,24,0
+gtceu:opv_buffer,§9§l传奇缓存器§r,1,0,False,,0,0
+gtceu:opv_canner,§9§l传奇装罐机§r,1,0,False,gtceu:canner,56,0
+gtceu:opv_centrifuge,§9§l传奇离心机§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:opv_charger_4x,4x过载压闪聚充电箱（§9§lOpV§r）,1,0,False,,0,0
+gtceu:opv_chemical_bath,§9§l传奇化学浸洗机§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:opv_chemical_reactor,§9§l传奇化学反应釜§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:opv_circuit_assembler,§9§l传奇电路组装机§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:opv_compressor,§9§l传奇压缩机§r,1,0,False,gtceu:compressor,751,0
+gtceu:opv_cutter,§9§l传奇切割机§r,1,0,False,gtceu:cutter,3329,0
+gtceu:opv_dehydrator,§9§l传奇脱水机§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:opv_diode,§9§lOpV§r二极管,1,0,False,,0,0
+gtceu:opv_distillery,§9§l传奇蒸馏室§r,1,0,False,gtceu:distillery,281,0
+gtceu:opv_dual_input_hatch,§9§lOpV§r输入总成,1,0,False,,0,0
+gtceu:opv_dual_output_hatch,§9§lOpV§r输出总成,1,0,False,,0,0
+gtceu:opv_electric_furnace,§9§l传奇电炉§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:opv_electrolyzer,§9§l传奇电解机§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:opv_electromagnetic_separator,§9§l传奇电磁选矿机§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:opv_energy_input_hatch,§9§lOpV§r能源仓,1,0,False,,0,0
+gtceu:opv_energy_input_hatch_16a,16安§9§lOpV§r能源仓,1,0,False,,0,0
+gtceu:opv_energy_input_hatch_4a,4安§9§lOpV§r能源仓,1,0,False,,0,0
+gtceu:opv_energy_output_hatch,§9§lOpV§r动力仓,1,0,False,,0,0
+gtceu:opv_energy_output_hatch_16a,16安§9§lOpV§r动力仓,1,0,False,,0,0
+gtceu:opv_energy_output_hatch_4a,4安§9§lOpV§r动力仓,1,0,False,,0,0
+gtceu:opv_extractor,§9§l传奇提取机§r,1,0,False,gtceu:extractor,2997,0
+gtceu:opv_extruder,§9§l传奇压模器§r,1,0,False,gtceu:extruder,1247,0
+gtceu:opv_fermenter,§9§l传奇发酵槽§r,1,0,False,gtceu:fermenter,4,0
+gtceu:opv_fluid_heater,§9§l传奇流体加热器§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:opv_fluid_passthrough_hatch,§9§lOpV§r流体通行仓,1,0,False,,0,0
+gtceu:opv_fluid_solidifier,§9§l传奇流体固化器§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:opv_forge_hammer,§9§l传奇锻造锤§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:opv_forming_press,§9§l传奇冲压机床§r,1,0,False,gtceu:forming_press,92,0
+gtceu:opv_gas_collector,§9§l传奇集气室§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:opv_huge_input_hatch,§9§lOpV§r巨型输入仓,1,0,False,,0,0
+gtceu:opv_huge_output_hatch,§9§lOpV§r巨型输出仓,1,0,False,,0,0
+gtceu:opv_input_bus,§9§lOpV§r输入总线,1,0,False,,0,0
+gtceu:opv_input_hatch,§9§lOpV§r输入仓,1,0,False,,0,0
+gtceu:opv_input_hatch_4x,§9§lOpV§r四重输入仓,1,0,False,,0,0
+gtceu:opv_input_hatch_9x,§9§lOpV§r九重输入仓,1,0,False,,0,0
+gtceu:opv_item_passthrough_hatch,§9§lOpV§r物品通行仓,1,0,False,,0,0
+gtceu:opv_laser_engraver,§9§l传奇激光蚀刻机§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:opv_lathe,§9§l传奇车床§r,1,0,False,gtceu:lathe,274,0
+gtceu:opv_lightning_processor,§9§l传奇闪电处理机§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:opv_macerator,§9§l传奇研磨机§r,1,0,False,gtceu:macerator,5297,0
+gtceu:opv_machine_hull,§9§lOpV§r机器外壳,1,0,False,,0,0
+gtceu:opv_mixer,§9§l传奇搅拌机§r,1,0,False,gtceu:mixer,191,0
+gtceu:opv_muffler_hatch,§9§lOpV§r消声仓,1,0,False,,0,0
+gtceu:opv_neutron_accelerator,§9§lOpV 中子加速器§r,1,0,False,,0,0
+gtceu:opv_ore_washer,§9§l传奇洗矿厂§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:opv_output_bus,§9§lOpV§r输出总线,1,0,False,,0,0
+gtceu:opv_output_hatch,§9§lOpV§r输出仓,1,0,False,,0,0
+gtceu:opv_output_hatch_4x,§9§lOpV§r四重输出仓,1,0,False,,0,0
+gtceu:opv_output_hatch_9x,§9§lOpV§r九重输出仓,1,0,False,,0,0
+gtceu:opv_packer,§9§l传奇打包机§r,1,0,False,gtceu:packer,4394,0
+gtceu:opv_parallel_hatch,§9§lOpV§r并行控制仓,1,0,False,,0,0
+gtceu:opv_polarizer,§9§l传奇两极磁化机§r,1,0,False,gtceu:polarizer,18,0
+gtceu:opv_quantum_chest,量子箱 XIII,1,0,False,,0,0
+gtceu:opv_quantum_tank,量子缸 XIII,1,0,False,,0,0
+gtceu:opv_rock_crusher,§9§l传奇碎岩机§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:opv_scanner,§9§l传奇扫描仪§r,1,0,False,gtceu:scanner,33,0
+gtceu:opv_sifter,§9§l传奇筛选机§r,1,0,False,gtceu:sifter,40,0
+gtceu:opv_substation_input_hatch_64a,64安§9§lOpV§r变电能源仓,1,0,False,,0,0
+gtceu:opv_substation_output_hatch_64a,64安§9§lOpV§r变电动力仓,1,0,False,,0,0
+gtceu:opv_thermal_centrifuge,§9§l传奇热力离心机§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:opv_transformer_16a,过载压高能变压器（§9OpV§r）,1,0,False,,0,0
+gtceu:opv_transformer_1a,过载压变压器（§9OpV§r）,1,0,False,,0,0
+gtceu:opv_transformer_2a,过载压进阶变压器（§9OpV§r）,1,0,False,,0,0
+gtceu:opv_transformer_4a,过载压高流变压器（§9OpV§r）,1,0,False,,0,0
+gtceu:opv_wiremill,§9§l传奇线材轧机§r,1,0,False,gtceu:wiremill,421,0
+gtceu:opv_world_data_scanner,§9§l传奇世界信息扫描仪§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:pcb_factory,PCB工厂,1,1,True,gtceu:pcb_factory,24,0
+gtceu:performance_monitor,性能监控器,1,0,False,,0,0
+gtceu:petrochemical_plant,石化工厂,1,1,True,gtceu:petrochemical_plant,4,0
+gtceu:plasma_condenser,等离子冷凝器,1,1,True,gtceu:plasma_condenser,46,0
+gtceu:plasma_large_turbine,大型等离子涡轮,1,1,True,gtceu:plasma_generator,8,0
+gtceu:plasma_mega_turbine,特大等离子涡轮,1,1,True,gtceu:plasma_generator,8,0
+gtceu:power_substation,蓄能变电站,1,1,True,gtceu:dummy,0,0
+gtceu:precision_assembler,精密组装机,1,1,True,gtceu:precision_assembler|gtceu:assembler,2425,0
+gtceu:primitive_blast_furnace,土高炉,1,1,True,gtceu:primitive_blast_furnace,18,0
+gtceu:primitive_pump,原始水泵,1,1,True,,0,0
+gtceu:processing_plant,通用加工厂,1,1,True,gtceu:bender|gtceu:compressor|gtceu:forge_hammer|gtceu:cutter|gtceu:extruder|gtceu:lathe|gtceu:wiremill|gtceu:forming_press|gtceu:polarizer|gtceu:laser_engraver|gtceu:fluid_solidifier,9420,0
+gtceu:pump_hatch,水泵仓,1,0,False,,0,0
+gtceu:pyrolyse_oven,热解炉,1,1,True,gtceu:pyrolyse_oven,28,0
+gtceu:qft,量子操纵者,1,1,True,gtceu:qft,27,0
+gtceu:rare_earth_centrifugal,稀土离心机,1,1,True,gtceu:rare_earth_centrifugal,6,0
+gtceu:research_station,研究站,1,1,True,gtceu:research_station,284,0
+gtceu:reservoir_hatch,水库仓,1,0,False,,0,0
+gtceu:resource_collection,太空电梯资源采集模块,1,1,True,gtceu:miner_module|gtceu:drilling_module,2191,0
+gtceu:rocket_large_turbine,大型火箭引擎涡轮,1,1,True,gtceu:rocket_engine,8,0
+gtceu:rocket_mega_turbine,特大火箭引擎涡轮,1,1,True,gtceu:rocket_engine,8,0
+gtceu:rotor_hatch,转子仓,1,0,False,,0,0
+gtceu:separated_plant,通用分离厂,1,1,True,gtceu:centrifuge|gtceu:thermal_centrifuge|gtceu:electrolyzer|gtceu:sifter|gtceu:macerator|gtceu:extractor|gtceu:dehydrator,9566,0
+gtceu:simulation_machine,多方块模拟机,1,1,True,gtceu:dummy,0,0
+gtceu:slaughterhouse,工业屠宰场,1,1,True,gtceu:slaughterhouse,2,0
+gtceu:space_cosmic_probe_receivers,天基宇宙探测器接收器,1,1,True,gtceu:space_cosmic_probe_receivers,3,0
+gtceu:space_elevator,太空电梯,1,1,True,gtceu:space_elevator,1,0
+gtceu:space_probe_surface_reception,宇宙探测器地面接收单元,1,1,True,gtceu:space_probe_surface_reception,6,0
+gtceu:sps_crafting,超临界合成机,1,1,True,gtceu:sps_crafting,25,0
+gtceu:stainless_steel_crate,不锈钢板条箱,1,0,False,,0,0
+gtceu:stainless_steel_drum,不锈钢桶,1,0,False,,0,0
+gtceu:star_ultimate_material_forge_factory,恒星终极物质锻造工厂,1,1,True,gtceu:ultimate_material_forge,10,0
+gtceu:steam_bath,蒸汽浸洗机,1,1,True,gtceu:chemical_bath,279,0
+gtceu:steam_foundry,蒸汽铸造炉,1,1,True,gtceu:alloy_smelter,1164,0
+gtceu:steam_grinder,蒸汽碾磨机,1,1,True,gtceu:macerator,5297,0
+gtceu:steam_input_bus,输入总线（蒸汽）,1,0,False,,0,0
+gtceu:steam_input_hatch,蒸汽输入仓,1,0,False,,0,0
+gtceu:steam_large_turbine,大型蒸汽涡轮,1,1,True,gtceu:steam_turbine,1,0
+gtceu:steam_mega_turbine,特大蒸汽涡轮,1,1,True,gtceu:steam_turbine,1,0
+gtceu:steam_miner,蒸汽采矿机,1,0,False,gtceu:dummy,0,0
+gtceu:steam_mixer,蒸汽搅拌机,1,1,True,gtceu:mixer,191,0
+gtceu:steam_ore_washer,蒸汽洗矿机,1,1,True,gtceu:ore_washer,692,0
+gtceu:steam_output_bus,输出总线（蒸汽）,1,0,False,,0,0
+gtceu:steam_oven,蒸汽熔炼炉,1,1,True,gtceu:electric_furnace,0,658
+gtceu:steam_piston_hammer,蒸汽活塞锤,1,1,True,gtceu:forge_hammer,1143,0
+gtceu:steam_pressor,蒸汽挤压机,1,1,True,gtceu:compressor,751,0
+gtceu:steel_crate,钢板条箱,1,0,False,,0,0
+gtceu:steel_drum,钢桶,1,0,False,,0,0
+gtceu:steel_large_boiler,大型钢锅炉,1,1,True,gtceu:large_boiler,86,0
+gtceu:steel_multiblock_tank,钢制多方块储罐,1,1,True,gtceu:dummy,0,0
+gtceu:steel_tank_valve,钢制储罐阀门,1,0,False,,0,0
+gtceu:stellar_forge,恒星炎炀锻炉,1,1,True,gtceu:stellar_forge,32,0
+gtceu:sterile_cleaning_gravity_configuration_maintenance_hatch,可配置重力无菌维护仓,1,0,False,,0,0
+gtceu:sterile_cleaning_maintenance_hatch,无菌维护仓,1,0,False,,0,0
+gtceu:sterile_configuration_cleaning_maintenance_hatch,无菌可配置维护仓,1,0,False,,0,0
+gtceu:super_blast_smelter,超级冶炼炉,1,1,True,gtceu:electric_blast_furnace|gtceu:alloy_smelter|gtceu:alloy_blast_smelter,1774,0
+gtceu:super_computation,超级计算机,1,1,True,gtceu:dummy,0,0
+gtceu:super_particle_collider,超级粒子对撞机,1,1,True,gtceu:super_particle_collider,20,0
+gtceu:superconducting_electromagnetism,超导电磁工厂,1,1,True,gtceu:polarizer|gtceu:electromagnetic_separator|gtceu:electrolyzer|gtceu:lightning_processor|gtceu:arc_furnace,4261,0
+gtceu:supercritical_mega_steam_turbine,特大超临界蒸汽涡轮,1,1,True,gtceu:supercritical_steam_turbine,1,0
+gtceu:supercritical_steam_turbine,超临界蒸汽涡轮,1,1,True,gtceu:supercritical_steam_turbine,1,0
+gtceu:suprachronal_assembly_line,超时空装配线,1,1,True,gtceu:suprachronal_assembly_line|gtceu:assembly_line|gtceu:circuit_assembly_line,438,0
+gtceu:suprachronal_assembly_line_module,超时空装配线拓展模块,1,1,True,gtceu:assembly_line|gtceu:circuit_assembly_line,401,0
+gtceu:tag_filter_me_stock_bus_part_machine,标签过滤ME库存输入总线,1,0,False,,0,0
+gtceu:tag_filter_me_stock_hatch_part_machine,标签过滤ME库存输入仓,1,0,False,,0,0
+gtceu:titanium_crate,钛板条箱,1,0,False,,0,0
+gtceu:titanium_drum,钛桶,1,0,False,,0,0
+gtceu:titanium_large_boiler,大型钛锅炉,1,1,True,gtceu:large_boiler,86,0
+gtceu:transfinite_computation_array,超限演算阵列,1,1,True,,0,0
+gtceu:tungsten_steel_crate,钨钢板条箱,1,0,False,,0,0
+gtceu:tungsten_steel_drum,钨钢桶,1,0,False,,0,0
+gtceu:tungstensteel_large_boiler,大型钨钢锅炉,1,1,True,gtceu:large_boiler,86,0
+gtceu:uev_1024a_laser_source_hatch,1024安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_1024a_laser_target_hatch,1024安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_1048576a_laser_source_hatch,1048576安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_1048576a_laser_target_hatch,1048576安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_16384a_laser_source_hatch,16384安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_16384a_laser_target_hatch,16384安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_16777216a_laser_source_hatch,16777216安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_16777216a_laser_target_hatch,16777216安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_16a_energy_converter,16安§aUEV§r能量转换器,1,0,False,,0,0
+gtceu:uev_1a_energy_converter,1安§aUEV§r能量转换器,1,0,False,,0,0
+gtceu:uev_256a_laser_source_hatch,256安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_256a_laser_target_hatch,256安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_262144a_laser_source_hatch,262144安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_262144a_laser_target_hatch,262144安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_4096a_laser_source_hatch,4096安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_4096a_laser_target_hatch,4096安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_4194304a_laser_source_hatch,4194304安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_4194304a_laser_target_hatch,4194304安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_4a_energy_converter,4安§aUEV§r能量转换器,1,0,False,,0,0
+gtceu:uev_65536a_laser_source_hatch,65536安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_65536a_laser_target_hatch,65536安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_67108863a_laser_source_hatch,67108863安§aUEV§r激光源仓,1,0,False,,0,0
+gtceu:uev_67108863a_laser_target_hatch,67108863安§aUEV§r激光靶仓,1,0,False,,0,0
+gtceu:uev_8a_energy_converter,8安§aUEV§r能量转换器,1,0,False,,0,0
+gtceu:uev_alloy_smelter,§a史诗合金炉 II§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:uev_arc_furnace,§a史诗电弧炉 II§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:uev_assembler,§a史诗组装机 II§r,1,0,False,gtceu:assembler,2387,0
+gtceu:uev_autoclave,§a史诗高压釜 II§r,1,0,False,gtceu:autoclave,53,0
+gtceu:uev_battery_buffer_16x,16x极超压电池箱（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_battery_buffer_4x,4x极超压电池箱（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_battery_buffer_8x,8x极超压电池箱（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_bender,§a史诗卷板机 II§r,1,0,False,gtceu:bender,799,0
+gtceu:uev_brewery,§a史诗酿造室 II§r,1,0,False,gtceu:brewery,24,0
+gtceu:uev_buffer,§a史诗缓存器 II§r,1,0,False,,0,0
+gtceu:uev_canner,§a史诗装罐机 II§r,1,0,False,gtceu:canner,56,0
+gtceu:uev_centrifuge,§a史诗离心机 II§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:uev_charger_4x,4x极超压闪聚充电箱（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_chemical_bath,§a史诗化学浸洗机 II§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:uev_chemical_reactor,§a史诗化学反应釜 II§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:uev_circuit_assembler,§a史诗电路组装机 II§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:uev_compressed_fusion_reactor,压缩核聚变反应堆控制电脑 MK-V,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:uev_compressor,§a史诗压缩机 II§r,1,0,False,gtceu:compressor,751,0
+gtceu:uev_cutter,§a史诗切割机 II§r,1,0,False,gtceu:cutter,3329,0
+gtceu:uev_dehydrator,§a史诗脱水机 II§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:uev_diode,§aUEV§r二极管,1,0,False,,0,0
+gtceu:uev_distillery,§a史诗蒸馏室 II§r,1,0,False,gtceu:distillery,281,0
+gtceu:uev_dual_input_hatch,§aUEV§r输入总成,1,0,False,,0,0
+gtceu:uev_dual_output_hatch,§aUEV§r输出总成,1,0,False,,0,0
+gtceu:uev_electric_furnace,§a史诗电炉 II§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:uev_electrolyzer,§a史诗电解机 II§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:uev_electromagnetic_separator,§a史诗电磁选矿机 II§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:uev_energy_input_hatch,§aUEV§r能源仓,1,0,False,,0,0
+gtceu:uev_energy_input_hatch_16a,16安§aUEV§r能源仓,1,0,False,,0,0
+gtceu:uev_energy_input_hatch_4a,4安§aUEV§r能源仓,1,0,False,,0,0
+gtceu:uev_energy_output_hatch,§aUEV§r动力仓,1,0,False,,0,0
+gtceu:uev_energy_output_hatch_16a,16安§aUEV§r动力仓,1,0,False,,0,0
+gtceu:uev_energy_output_hatch_4a,4安§aUEV§r动力仓,1,0,False,,0,0
+gtceu:uev_extractor,§a史诗提取机 II§r,1,0,False,gtceu:extractor,2997,0
+gtceu:uev_extruder,§a史诗压模器 II§r,1,0,False,gtceu:extruder,1247,0
+gtceu:uev_fermenter,§a史诗发酵槽 II§r,1,0,False,gtceu:fermenter,4,0
+gtceu:uev_fluid_heater,§a史诗流体加热器 II§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:uev_fluid_passthrough_hatch,§aUEV§r流体通行仓,1,0,False,,0,0
+gtceu:uev_fluid_solidifier,§a史诗流体固化器 II§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:uev_forge_hammer,§a史诗锻造锤 II§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:uev_forming_press,§a史诗冲压机床 II§r,1,0,False,gtceu:forming_press,92,0
+gtceu:uev_fusion_reactor,核聚变反应堆控制电脑 MK-V,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:uev_gas_collector,§a史诗集气室 II§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:uev_huge_input_hatch,§aUEV§r巨型输入仓,1,0,False,,0,0
+gtceu:uev_huge_output_hatch,§aUEV§r巨型输出仓,1,0,False,,0,0
+gtceu:uev_input_bus,§aUEV§r输入总线,1,0,False,,0,0
+gtceu:uev_input_hatch,§aUEV§r输入仓,1,0,False,,0,0
+gtceu:uev_input_hatch_4x,§aUEV§r四重输入仓,1,0,False,,0,0
+gtceu:uev_input_hatch_9x,§aUEV§r九重输入仓,1,0,False,,0,0
+gtceu:uev_item_passthrough_hatch,§aUEV§r物品通行仓,1,0,False,,0,0
+gtceu:uev_laser_engraver,§a史诗激光蚀刻机 II§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:uev_lathe,§a史诗车床 II§r,1,0,False,gtceu:lathe,274,0
+gtceu:uev_lightning_processor,§a史诗闪电处理机 II§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:uev_macerator,§a史诗研磨机 II§r,1,0,False,gtceu:macerator,5297,0
+gtceu:uev_machine_hull,§aUEV§r机器外壳,1,0,False,,0,0
+gtceu:uev_mixer,§a史诗搅拌机 II§r,1,0,False,gtceu:mixer,191,0
+gtceu:uev_muffler_hatch,§aUEV§r消声仓,1,0,False,,0,0
+gtceu:uev_neutron_accelerator,§aUEV 中子加速器§r,1,0,False,,0,0
+gtceu:uev_ore_washer,§a史诗洗矿厂 II§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:uev_output_bus,§aUEV§r输出总线,1,0,False,,0,0
+gtceu:uev_output_hatch,§aUEV§r输出仓,1,0,False,,0,0
+gtceu:uev_output_hatch_4x,§aUEV§r四重输出仓,1,0,False,,0,0
+gtceu:uev_output_hatch_9x,§aUEV§r九重输出仓,1,0,False,,0,0
+gtceu:uev_packer,§a史诗打包机 II§r,1,0,False,gtceu:packer,4394,0
+gtceu:uev_parallel_hatch,§aUEV§r并行控制仓,1,0,False,,0,0
+gtceu:uev_polarizer,§a史诗两极磁化机 II§r,1,0,False,gtceu:polarizer,18,0
+gtceu:uev_quantum_chest,量子箱 X,1,0,False,,0,0
+gtceu:uev_quantum_tank,量子缸 X,1,0,False,,0,0
+gtceu:uev_rock_crusher,§a史诗碎岩机 II§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:uev_rotor_holder,§aUEV§r转子支架,1,0,False,,0,0
+gtceu:uev_scanner,§a史诗扫描仪 II§r,1,0,False,gtceu:scanner,33,0
+gtceu:uev_sifter,§a史诗筛选机 II§r,1,0,False,gtceu:sifter,40,0
+gtceu:uev_substation_input_hatch_64a,64安§aUEV§r变电能源仓,1,0,False,,0,0
+gtceu:uev_substation_output_hatch_64a,64安§aUEV§r变电动力仓,1,0,False,,0,0
+gtceu:uev_thermal_centrifuge,§a史诗热力离心机 II§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:uev_transformer_16a,极超压高能变压器（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_transformer_1a,极超压变压器（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_transformer_2a,极超压进阶变压器（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_transformer_4a,极超压高流变压器（§aUEV§r）,1,0,False,,0,0
+gtceu:uev_wiremill,§a史诗线材轧机 II§r,1,0,False,gtceu:wiremill,421,0
+gtceu:uev_world_data_scanner,§a史诗世界信息扫描仪II§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:uhv_1024a_laser_source_hatch,1024安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_1024a_laser_target_hatch,1024安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_1048576a_laser_source_hatch,1048576安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_1048576a_laser_target_hatch,1048576安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_16384a_laser_source_hatch,16384安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_16384a_laser_target_hatch,16384安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_16777216a_laser_source_hatch,16777216安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_16777216a_laser_target_hatch,16777216安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_16a_energy_converter,16安§4UHV§r能量转换器,1,0,False,,0,0
+gtceu:uhv_1a_energy_converter,1安§4UHV§r能量转换器,1,0,False,,0,0
+gtceu:uhv_256a_laser_source_hatch,256安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_256a_laser_target_hatch,256安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_262144a_laser_source_hatch,262144安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_262144a_laser_target_hatch,262144安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_4096a_laser_source_hatch,4096安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_4096a_laser_target_hatch,4096安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_4194304a_laser_source_hatch,4194304安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_4194304a_laser_target_hatch,4194304安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_4a_energy_converter,4安§4UHV§r能量转换器,1,0,False,,0,0
+gtceu:uhv_65536a_laser_source_hatch,65536安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_65536a_laser_target_hatch,65536安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_67108863a_laser_source_hatch,67108863安§4UHV§r激光源仓,1,0,False,,0,0
+gtceu:uhv_67108863a_laser_target_hatch,67108863安§4UHV§r激光靶仓,1,0,False,,0,0
+gtceu:uhv_8a_energy_converter,8安§4UHV§r能量转换器,1,0,False,,0,0
+gtceu:uhv_alloy_smelter,§4史诗合金炉§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:uhv_arc_furnace,§4史诗电弧炉§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:uhv_assembler,§4史诗组装机§r,1,0,False,gtceu:assembler,2387,0
+gtceu:uhv_autoclave,§4史诗高压釜§r,1,0,False,gtceu:autoclave,53,0
+gtceu:uhv_battery_buffer_16x,16x极高压电池箱（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_battery_buffer_4x,4x极高压电池箱（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_battery_buffer_8x,8x极高压电池箱（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_bender,§4史诗卷板机§r,1,0,False,gtceu:bender,799,0
+gtceu:uhv_brewery,§4史诗酿造室§r,1,0,False,gtceu:brewery,24,0
+gtceu:uhv_buffer,§4史诗缓存器§r,1,0,False,,0,0
+gtceu:uhv_canner,§4史诗装罐机§r,1,0,False,gtceu:canner,56,0
+gtceu:uhv_centrifuge,§4史诗离心机§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:uhv_charger_4x,4x极高压闪聚充电箱（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_chemical_bath,§4史诗化学浸洗机§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:uhv_chemical_reactor,§4史诗化学反应釜§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:uhv_circuit_assembler,§4史诗电路组装机§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:uhv_compressed_fusion_reactor,压缩核聚变反应堆控制电脑 MK-IV,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:uhv_compressor,§4史诗压缩机§r,1,0,False,gtceu:compressor,751,0
+gtceu:uhv_cutter,§4史诗切割机§r,1,0,False,gtceu:cutter,3329,0
+gtceu:uhv_dehydrator,§4史诗脱水机§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:uhv_diode,§4UHV§r二极管,1,0,False,,0,0
+gtceu:uhv_distillery,§4史诗蒸馏室§r,1,0,False,gtceu:distillery,281,0
+gtceu:uhv_dual_input_hatch,§4UHV§r输入总成,1,0,False,,0,0
+gtceu:uhv_dual_output_hatch,§4UHV§r输出总成,1,0,False,,0,0
+gtceu:uhv_electric_furnace,§4史诗电炉§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:uhv_electrolyzer,§4史诗电解机§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:uhv_electromagnetic_separator,§4史诗电磁选矿机§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:uhv_energy_input_hatch,§4UHV§r能源仓,1,0,False,,0,0
+gtceu:uhv_energy_input_hatch_16a,16安§4UHV§r能源仓,1,0,False,,0,0
+gtceu:uhv_energy_input_hatch_4a,4安§4UHV§r能源仓,1,0,False,,0,0
+gtceu:uhv_energy_output_hatch,§4UHV§r动力仓,1,0,False,,0,0
+gtceu:uhv_energy_output_hatch_16a,16安§4UHV§r动力仓,1,0,False,,0,0
+gtceu:uhv_energy_output_hatch_4a,4安§4UHV§r动力仓,1,0,False,,0,0
+gtceu:uhv_extractor,§4史诗提取机§r,1,0,False,gtceu:extractor,2997,0
+gtceu:uhv_extruder,§4史诗压模器§r,1,0,False,gtceu:extruder,1247,0
+gtceu:uhv_fermenter,§4史诗发酵槽§r,1,0,False,gtceu:fermenter,4,0
+gtceu:uhv_fluid_heater,§4史诗流体加热器§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:uhv_fluid_passthrough_hatch,§4UHV§r流体通行仓,1,0,False,,0,0
+gtceu:uhv_fluid_solidifier,§4史诗流体固化器§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:uhv_forge_hammer,§4史诗锻造锤§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:uhv_forming_press,§4史诗冲压机床§r,1,0,False,gtceu:forming_press,92,0
+gtceu:uhv_fusion_reactor,核聚变反应堆控制电脑 MK-IV,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:uhv_gas_collector,§4史诗集气室§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:uhv_huge_input_hatch,§4UHV§r巨型输入仓,1,0,False,,0,0
+gtceu:uhv_huge_output_hatch,§4UHV§r巨型输出仓,1,0,False,,0,0
+gtceu:uhv_input_bus,§4UHV§r输入总线,1,0,False,,0,0
+gtceu:uhv_input_hatch,§4UHV§r输入仓,1,0,False,,0,0
+gtceu:uhv_input_hatch_4x,§4UHV§r四重输入仓,1,0,False,,0,0
+gtceu:uhv_input_hatch_9x,§4UHV§r九重输入仓,1,0,False,,0,0
+gtceu:uhv_item_passthrough_hatch,§4UHV§r物品通行仓,1,0,False,,0,0
+gtceu:uhv_laser_engraver,§4史诗激光蚀刻机§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:uhv_lathe,§4史诗车床§r,1,0,False,gtceu:lathe,274,0
+gtceu:uhv_lightning_processor,§4史诗闪电处理机§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:uhv_macerator,§4史诗研磨机§r,1,0,False,gtceu:macerator,5297,0
+gtceu:uhv_machine_hull,§4UHV§r机器外壳,1,0,False,,0,0
+gtceu:uhv_mixer,§4史诗搅拌机§r,1,0,False,gtceu:mixer,191,0
+gtceu:uhv_muffler_hatch,§4UHV§r消声仓,1,0,False,,0,0
+gtceu:uhv_neutron_accelerator,§4UHV 中子加速器§r,1,0,False,,0,0
+gtceu:uhv_ore_washer,§4史诗洗矿厂§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:uhv_output_bus,§4UHV§r输出总线,1,0,False,,0,0
+gtceu:uhv_output_hatch,§4UHV§r输出仓,1,0,False,,0,0
+gtceu:uhv_output_hatch_4x,§4UHV§r四重输出仓,1,0,False,,0,0
+gtceu:uhv_output_hatch_9x,§4UHV§r九重输出仓,1,0,False,,0,0
+gtceu:uhv_packer,§4史诗打包机§r,1,0,False,gtceu:packer,4394,0
+gtceu:uhv_parallel_hatch,§4UHV§r并行控制仓,1,0,False,,0,0
+gtceu:uhv_polarizer,§4史诗两极磁化机§r,1,0,False,gtceu:polarizer,18,0
+gtceu:uhv_quantum_chest,量子箱 IX,1,0,False,,0,0
+gtceu:uhv_quantum_tank,量子缸 IX,1,0,False,,0,0
+gtceu:uhv_rock_crusher,§4史诗碎岩机§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:uhv_rotor_holder,§4UHV§r转子支架,1,0,False,,0,0
+gtceu:uhv_scanner,§4史诗扫描仪 §r,1,0,False,gtceu:scanner,33,0
+gtceu:uhv_sifter,§4史诗筛选机§r,1,0,False,gtceu:sifter,40,0
+gtceu:uhv_substation_input_hatch_64a,64安§4UHV§r变电能源仓,1,0,False,,0,0
+gtceu:uhv_substation_output_hatch_64a,64安§4UHV§r变电动力仓,1,0,False,,0,0
+gtceu:uhv_thermal_centrifuge,§4史诗热力离心机§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:uhv_transformer_16a,极高压高能变压器（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_transformer_1a,极高压变压器（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_transformer_2a,极高压进阶变压器（§4UHV§r） ,1,0,False,,0,0
+gtceu:uhv_transformer_4a,极高压高流变压器（§4UHV§r）,1,0,False,,0,0
+gtceu:uhv_wiremill,§4史诗线材轧机§r,1,0,False,gtceu:wiremill,421,0
+gtceu:uhv_world_data_scanner,§4史诗世界信息扫描仪§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:uiv_1024a_laser_source_hatch,1024安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_1024a_laser_target_hatch,1024安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_1048576a_laser_source_hatch,1048576安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_1048576a_laser_target_hatch,1048576安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_16384a_laser_source_hatch,16384安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_16384a_laser_target_hatch,16384安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_16777216a_laser_source_hatch,16777216安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_16777216a_laser_target_hatch,16777216安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_16a_energy_converter,16安§2UIV§r能量转换器,1,0,False,,0,0
+gtceu:uiv_1a_energy_converter,1安§2UIV§r能量转换器,1,0,False,,0,0
+gtceu:uiv_256a_laser_source_hatch,256安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_256a_laser_target_hatch,256安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_262144a_laser_source_hatch,262144安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_262144a_laser_target_hatch,262144安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_4096a_laser_source_hatch,4096安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_4096a_laser_target_hatch,4096安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_4194304a_laser_source_hatch,4194304安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_4194304a_laser_target_hatch,4194304安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_4a_energy_converter,4安§2UIV§r能量转换器,1,0,False,,0,0
+gtceu:uiv_65536a_laser_source_hatch,65536安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_65536a_laser_target_hatch,65536安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_67108863a_laser_source_hatch,67108863安§2UIV§r激光源仓,1,0,False,,0,0
+gtceu:uiv_67108863a_laser_target_hatch,67108863安§2UIV§r激光靶仓,1,0,False,,0,0
+gtceu:uiv_8a_energy_converter,8安§2UIV§r能量转换器,1,0,False,,0,0
+gtceu:uiv_alloy_smelter,§2史诗合金炉 III§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:uiv_arc_furnace,§2史诗电弧炉 III§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:uiv_assembler,§2史诗组装机 III§r,1,0,False,gtceu:assembler,2387,0
+gtceu:uiv_autoclave,§2史诗高压釜 III§r,1,0,False,gtceu:autoclave,53,0
+gtceu:uiv_battery_buffer_16x,16x极巨压电池箱（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_battery_buffer_4x,4x极巨压电池箱（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_battery_buffer_8x,8x极巨压电池箱（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_bender,§2史诗卷板机 III§r,1,0,False,gtceu:bender,799,0
+gtceu:uiv_brewery,§2史诗酿造室 III§r,1,0,False,gtceu:brewery,24,0
+gtceu:uiv_buffer,§2史诗缓存器 III§r,1,0,False,,0,0
+gtceu:uiv_canner,§2史诗装罐机 III§r,1,0,False,gtceu:canner,56,0
+gtceu:uiv_centrifuge,§2史诗离心机 III§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:uiv_charger_4x,4x极巨压闪聚充电箱（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_chemical_bath,§2史诗化学浸洗机 III§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:uiv_chemical_reactor,§2史诗化学反应釜 III§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:uiv_circuit_assembler,§2史诗电路组装机 III§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:uiv_compressor,§2史诗压缩机 III§r,1,0,False,gtceu:compressor,751,0
+gtceu:uiv_cutter,§2史诗切割机 III§r,1,0,False,gtceu:cutter,3329,0
+gtceu:uiv_dehydrator,§2史诗脱水机 III§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:uiv_diode,§2UIV§r二极管,1,0,False,,0,0
+gtceu:uiv_distillery,§2史诗蒸馏室 III§r,1,0,False,gtceu:distillery,281,0
+gtceu:uiv_dual_input_hatch,§2UIV§r输入总成,1,0,False,,0,0
+gtceu:uiv_dual_output_hatch,§2UIV§r输出总成,1,0,False,,0,0
+gtceu:uiv_electric_furnace,§2史诗电炉 III§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:uiv_electrolyzer,§2史诗电解机 III§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:uiv_electromagnetic_separator,§2史诗电磁选矿机 III§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:uiv_energy_input_hatch,§2UIV§r能源仓,1,0,False,,0,0
+gtceu:uiv_energy_input_hatch_16a,16安§2UIV§r能源仓,1,0,False,,0,0
+gtceu:uiv_energy_input_hatch_4a,4安§2UIV§r能源仓,1,0,False,,0,0
+gtceu:uiv_energy_output_hatch,§2UIV§r动力仓,1,0,False,,0,0
+gtceu:uiv_energy_output_hatch_16a,16安§2UIV§r动力仓,1,0,False,,0,0
+gtceu:uiv_energy_output_hatch_4a,4安§2UIV§r动力仓,1,0,False,,0,0
+gtceu:uiv_extractor,§2史诗提取机 III§r,1,0,False,gtceu:extractor,2997,0
+gtceu:uiv_extruder,§2史诗压模器 III§r,1,0,False,gtceu:extruder,1247,0
+gtceu:uiv_fermenter,§2史诗发酵槽 III§r,1,0,False,gtceu:fermenter,4,0
+gtceu:uiv_fluid_heater,§2史诗流体加热器 III§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:uiv_fluid_passthrough_hatch,§2UIV§r流体通行仓,1,0,False,,0,0
+gtceu:uiv_fluid_solidifier,§2史诗流体固化器 III§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:uiv_forge_hammer,§2史诗锻造锤 III§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:uiv_forming_press,§2史诗冲压机床 III§r,1,0,False,gtceu:forming_press,92,0
+gtceu:uiv_gas_collector,§2史诗集气室 III§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:uiv_huge_input_hatch,§2UIV§r巨型输入仓,1,0,False,,0,0
+gtceu:uiv_huge_output_hatch,§2UIV§r巨型输出仓,1,0,False,,0,0
+gtceu:uiv_input_bus,§2UIV§r输入总线,1,0,False,,0,0
+gtceu:uiv_input_hatch,§2UIV§r输入仓,1,0,False,,0,0
+gtceu:uiv_input_hatch_4x,§2UIV§r四重输入仓,1,0,False,,0,0
+gtceu:uiv_input_hatch_9x,§2UIV§r九重输入仓,1,0,False,,0,0
+gtceu:uiv_item_passthrough_hatch,§2UIV§r物品通行仓,1,0,False,,0,0
+gtceu:uiv_laser_engraver,§2史诗激光蚀刻机 III§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:uiv_lathe,§2史诗车床 III§r,1,0,False,gtceu:lathe,274,0
+gtceu:uiv_lightning_processor,§2史诗闪电处理机 III§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:uiv_macerator,§2史诗研磨机 III§r,1,0,False,gtceu:macerator,5297,0
+gtceu:uiv_machine_hull,§2UIV§r机器外壳,1,0,False,,0,0
+gtceu:uiv_mixer,§2史诗搅拌机 III§r,1,0,False,gtceu:mixer,191,0
+gtceu:uiv_muffler_hatch,§2UIV§r消声仓,1,0,False,,0,0
+gtceu:uiv_neutron_accelerator,§2UIV 中子加速器§r,1,0,False,,0,0
+gtceu:uiv_ore_washer,§2史诗洗矿厂 III§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:uiv_output_bus,§2UIV§r输出总线,1,0,False,,0,0
+gtceu:uiv_output_hatch,§2UIV§r输出仓,1,0,False,,0,0
+gtceu:uiv_output_hatch_4x,§2UIV§r四重输出仓,1,0,False,,0,0
+gtceu:uiv_output_hatch_9x,§2UIV§r九重输出仓,1,0,False,,0,0
+gtceu:uiv_packer,§2史诗打包机 III§r,1,0,False,gtceu:packer,4394,0
+gtceu:uiv_parallel_hatch,§2UIV§r并行控制仓,1,0,False,,0,0
+gtceu:uiv_polarizer,§2史诗两极磁化机 III§r,1,0,False,gtceu:polarizer,18,0
+gtceu:uiv_quantum_chest,量子箱 XI,1,0,False,,0,0
+gtceu:uiv_quantum_tank,量子缸 XI,1,0,False,,0,0
+gtceu:uiv_rock_crusher,§2史诗碎岩机 III§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:uiv_scanner,§2史诗扫描仪 III§r,1,0,False,gtceu:scanner,33,0
+gtceu:uiv_sifter,§2史诗筛选机 III§r,1,0,False,gtceu:sifter,40,0
+gtceu:uiv_substation_input_hatch_64a,64安§2UIV§r变电能源仓,1,0,False,,0,0
+gtceu:uiv_substation_output_hatch_64a,64安§2UIV§r变电动力仓,1,0,False,,0,0
+gtceu:uiv_thermal_centrifuge,§2史诗热力离心机 III§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:uiv_transformer_16a,极巨压高能变压器（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_transformer_1a,极巨压变压器（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_transformer_2a,极巨压进阶变压器（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_transformer_4a,极巨压高流变压器（§2UIV§r）,1,0,False,,0,0
+gtceu:uiv_wiremill,§2史诗线材轧机 III§r,1,0,False,gtceu:wiremill,421,0
+gtceu:uiv_world_data_scanner,§2史诗世界信息扫描仪 III§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:ulv_16a_energy_converter,16安§8ULV§r能量转换器,1,0,False,,0,0
+gtceu:ulv_1a_energy_converter,1安§8ULV§r能量转换器,1,0,False,,0,0
+gtceu:ulv_4a_energy_converter,4安§8ULV§r能量转换器,1,0,False,,0,0
+gtceu:ulv_8a_energy_converter,8安§8ULV§r能量转换器,1,0,False,,0,0
+gtceu:ulv_battery_buffer_16x,16x超低压电池箱（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_battery_buffer_4x,4x超低压电池箱（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_battery_buffer_8x,8x超低压电池箱（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_charger_4x,4x超低压闪聚充电箱（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_energy_input_hatch,§8ULV§r能源仓,1,0,False,,0,0
+gtceu:ulv_energy_output_hatch,§8ULV§r动力仓,1,0,False,,0,0
+gtceu:ulv_fragment_world_collection_machine,碎片世界采集器,1,0,False,gtceu:fragment_world_collection,15,0
+gtceu:ulv_input_bus,§8ULV§r输入总线,1,0,False,,0,0
+gtceu:ulv_input_hatch,§8ULV§r输入仓,1,0,False,,0,0
+gtceu:ulv_machine_hull,§8ULV§r机器外壳,1,0,False,,0,0
+gtceu:ulv_neutron_accelerator,§8ULV 中子加速器§r,1,0,False,,0,0
+gtceu:ulv_output_bus,§8ULV§r输出总线,1,0,False,,0,0
+gtceu:ulv_output_hatch,§8ULV§r输出仓,1,0,False,,0,0
+gtceu:ulv_primitive_magic_energy,超低压原始魔法能源吸收器,1,0,False,,0,0
+gtceu:ulv_transformer_16a,超低压高能变压器（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_transformer_1a,超低压变压器（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_transformer_2a,超低压进阶变压器（§8ULV§r）,1,0,False,,0,0
+gtceu:ulv_transformer_4a,超低压高流变压器（§8ULV§r）,1,0,False,,0,0
+gtceu:uv_1024a_laser_source_hatch,1024安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_1024a_laser_target_hatch,1024安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_1048576a_laser_source_hatch,1048576安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_1048576a_laser_target_hatch,1048576安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_16384a_laser_source_hatch,16384安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_16384a_laser_target_hatch,16384安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_16777216a_laser_source_hatch,16777216安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_16777216a_laser_target_hatch,16777216安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_16a_energy_converter,16安§3UV§r能量转换器,1,0,False,,0,0
+gtceu:uv_1a_energy_converter,1安§3UV§r能量转换器,1,0,False,,0,0
+gtceu:uv_256a_laser_source_hatch,256安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_256a_laser_target_hatch,256安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_262144a_laser_source_hatch,262144安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_262144a_laser_target_hatch,262144安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_4096a_laser_source_hatch,4096安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_4096a_laser_target_hatch,4096安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_4194304a_laser_source_hatch,4194304安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_4194304a_laser_target_hatch,4194304安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_4a_energy_converter,4安§3UV§r能量转换器,1,0,False,,0,0
+gtceu:uv_65536a_laser_source_hatch,65536安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_65536a_laser_target_hatch,65536安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_67108863a_laser_source_hatch,67108863安§3UV§r激光源仓,1,0,False,,0,0
+gtceu:uv_67108863a_laser_target_hatch,67108863安§3UV§r激光靶仓,1,0,False,,0,0
+gtceu:uv_8a_energy_converter,8安§3UV§r能量转换器,1,0,False,,0,0
+gtceu:uv_alloy_smelter,§3终极合金炉§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:uv_arc_furnace,§3终极电弧炉§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:uv_assembler,§3终极组装机§r,1,0,False,gtceu:assembler,2387,0
+gtceu:uv_autoclave,§3终极高压釜§r,1,0,False,gtceu:autoclave,53,0
+gtceu:uv_battery_buffer_16x,16x极限压电池箱（§3UV§r）,1,0,False,,0,0
+gtceu:uv_battery_buffer_4x,4x极限压电池箱（§3UV§r）,1,0,False,,0,0
+gtceu:uv_battery_buffer_8x,8x极限压电池箱（§3UV§r）,1,0,False,,0,0
+gtceu:uv_bender,§3终极卷板机§r,1,0,False,gtceu:bender,799,0
+gtceu:uv_brewery,§3终极酿造室§r,1,0,False,gtceu:brewery,24,0
+gtceu:uv_buffer,§3终极缓存器§r,1,0,False,,0,0
+gtceu:uv_canner,§3终极装罐机§r,1,0,False,gtceu:canner,56,0
+gtceu:uv_centrifuge,§3终极离心机§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:uv_charger_4x,4x极限压闪聚充电箱（§3UV§r）,1,0,False,,0,0
+gtceu:uv_chemical_bath,§3终极化学浸洗机§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:uv_chemical_reactor,§3终极化学反应釜§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:uv_circuit_assembler,§3终极电路组装机§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:uv_compressed_fusion_reactor,压缩核聚变反应堆控制电脑 MK-III,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:uv_compressor,§3终极压缩机§r,1,0,False,gtceu:compressor,751,0
+gtceu:uv_cutter,§3终极切割机§r,1,0,False,gtceu:cutter,3329,0
+gtceu:uv_dehydrator,§3终极脱水机§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:uv_diode,§3UV§r二极管,1,0,False,,0,0
+gtceu:uv_distillery,§3终极蒸馏室§r,1,0,False,gtceu:distillery,281,0
+gtceu:uv_dual_input_hatch,§3UV§r输入总成,1,0,False,,0,0
+gtceu:uv_dual_output_hatch,§3UV§r输出总成,1,0,False,,0,0
+gtceu:uv_electric_furnace,§3终极电炉§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:uv_electrolyzer,§3终极电解机§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:uv_electromagnetic_separator,§3终极电磁选矿机§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:uv_energy_input_hatch,§3UV§r能源仓,1,0,False,,0,0
+gtceu:uv_energy_input_hatch_16a,16安§3UV§r能源仓,1,0,False,,0,0
+gtceu:uv_energy_input_hatch_4a,4安§3UV§r能源仓,1,0,False,,0,0
+gtceu:uv_energy_output_hatch,§3UV§r动力仓,1,0,False,,0,0
+gtceu:uv_energy_output_hatch_16a,16安§3UV§r动力仓,1,0,False,,0,0
+gtceu:uv_energy_output_hatch_4a,4安§3UV§r动力仓,1,0,False,,0,0
+gtceu:uv_extractor,§3终极提取机§r,1,0,False,gtceu:extractor,2997,0
+gtceu:uv_extruder,§3终极压模器§r,1,0,False,gtceu:extruder,1247,0
+gtceu:uv_fermenter,§3终极发酵槽§r,1,0,False,gtceu:fermenter,4,0
+gtceu:uv_fluid_heater,§3终极流体加热器§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:uv_fluid_passthrough_hatch,§3UV§r流体通行仓,1,0,False,,0,0
+gtceu:uv_fluid_solidifier,§3终极流体固化器§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:uv_forge_hammer,§3终极锻造锤§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:uv_forming_press,§3终极冲压机床§r,1,0,False,gtceu:forming_press,92,0
+gtceu:uv_fusion_reactor,核聚变反应堆控制电脑 MK-III,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:uv_gas_collector,§3终极集气室§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:uv_huge_input_hatch,§3UV§r巨型输入仓,1,0,False,,0,0
+gtceu:uv_huge_output_hatch,§3UV§r巨型输出仓,1,0,False,,0,0
+gtceu:uv_input_bus,§3UV§r输入总线,1,0,False,,0,0
+gtceu:uv_input_hatch,§3UV§r输入仓,1,0,False,,0,0
+gtceu:uv_input_hatch_4x,§3UV§r四重输入仓,1,0,False,,0,0
+gtceu:uv_input_hatch_9x,§3UV§r九重输入仓,1,0,False,,0,0
+gtceu:uv_item_passthrough_hatch,§3UV§r物品通行仓,1,0,False,,0,0
+gtceu:uv_laser_engraver,§3终极激光蚀刻机§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:uv_lathe,§3终极车床§r,1,0,False,gtceu:lathe,274,0
+gtceu:uv_lightning_processor,§3终极闪电处理机§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:uv_macerator,§3终极研磨机§r,1,0,False,gtceu:macerator,5297,0
+gtceu:uv_machine_hull,§3UV§r机器外壳,1,0,False,,0,0
+gtceu:uv_mixer,§3终极搅拌机§r,1,0,False,gtceu:mixer,191,0
+gtceu:uv_muffler_hatch,§3UV§r消声仓,1,0,False,,0,0
+gtceu:uv_neutron_accelerator,§3UV 中子加速器§r,1,0,False,,0,0
+gtceu:uv_ore_washer,§3终极洗矿厂§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:uv_output_bus,§3UV§r输出总线,1,0,False,,0,0
+gtceu:uv_output_hatch,§3UV§r输出仓,1,0,False,,0,0
+gtceu:uv_output_hatch_4x,§3UV§r四重输出仓,1,0,False,,0,0
+gtceu:uv_output_hatch_9x,§3UV§r九重输出仓,1,0,False,,0,0
+gtceu:uv_packer,§3终极打包机§r,1,0,False,gtceu:packer,4394,0
+gtceu:uv_parallel_hatch,§3UV§r并行控制仓,1,0,False,,0,0
+gtceu:uv_polarizer,§3终极两极磁化机§r,1,0,False,gtceu:polarizer,18,0
+gtceu:uv_quantum_chest,量子箱 VIII,1,0,False,,0,0
+gtceu:uv_quantum_tank,量子缸 VIII,1,0,False,,0,0
+gtceu:uv_rock_crusher,§3终极碎岩机§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:uv_rotor_holder,§3UV§r转子支架,1,0,False,,0,0
+gtceu:uv_scanner,§3终极扫描仪§r,1,0,False,gtceu:scanner,33,0
+gtceu:uv_sifter,§3终极筛选机§r,1,0,False,gtceu:sifter,40,0
+gtceu:uv_substation_input_hatch_64a,64安§3UV§r变电能源仓,1,0,False,,0,0
+gtceu:uv_substation_output_hatch_64a,64安§3UV§r变电动力仓,1,0,False,,0,0
+gtceu:uv_thermal_centrifuge,§3终极热力离心机§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:uv_transformer_16a,极限压高能变压器（§3UV§r）,1,0,False,,0,0
+gtceu:uv_transformer_1a,极限压变压器（§3UV§r）,1,0,False,,0,0
+gtceu:uv_transformer_2a,极限压进阶变压器（§3UV§r）,1,0,False,,0,0
+gtceu:uv_transformer_4a,极限压高流变压器（§3UV§r）,1,0,False,,0,0
+gtceu:uv_wiremill,§3终极线材轧机§r,1,0,False,gtceu:wiremill,421,0
+gtceu:uv_world_accelerator,§3终极世界加速器§r,1,0,False,gtceu:dummy,0,0
+gtceu:uv_world_data_scanner,§3终极世界信息扫描仪§r§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:uxv_1024a_laser_source_hatch,1024安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_1024a_laser_target_hatch,1024安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_1048576a_laser_source_hatch,1048576安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_1048576a_laser_target_hatch,1048576安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_16384a_laser_source_hatch,16384安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_16384a_laser_target_hatch,16384安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_16777216a_laser_source_hatch,16777216安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_16777216a_laser_target_hatch,16777216安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_16a_energy_converter,16安§eUXV§r能量转换器,1,0,False,,0,0
+gtceu:uxv_1a_energy_converter,1安§eUXV§r能量转换器,1,0,False,,0,0
+gtceu:uxv_256a_laser_source_hatch,256安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_256a_laser_target_hatch,256安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_262144a_laser_source_hatch,262144安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_262144a_laser_target_hatch,262144安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_4096a_laser_source_hatch,4096安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_4096a_laser_target_hatch,4096安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_4194304a_laser_source_hatch,4194304安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_4194304a_laser_target_hatch,4194304安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_4a_energy_converter,4安§eUXV§r能量转换器,1,0,False,,0,0
+gtceu:uxv_65536a_laser_source_hatch,65536安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_65536a_laser_target_hatch,65536安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_67108863a_laser_source_hatch,67108863安§eUXV§r激光源仓,1,0,False,,0,0
+gtceu:uxv_67108863a_laser_target_hatch,67108863安§eUXV§r激光靶仓,1,0,False,,0,0
+gtceu:uxv_8a_energy_converter,8安§eUXV§r能量转换器,1,0,False,,0,0
+gtceu:uxv_alloy_smelter,§e史诗合金炉 IV§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:uxv_arc_furnace,§e史诗电弧炉 IV§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:uxv_assembler,§e史诗组装机 IV§r,1,0,False,gtceu:assembler,2387,0
+gtceu:uxv_autoclave,§e史诗高压釜 IV§r,1,0,False,gtceu:autoclave,53,0
+gtceu:uxv_battery_buffer_16x,16x极顶压电池箱（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_battery_buffer_4x,4x极顶压电池箱（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_battery_buffer_8x,8x极顶压电池箱（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_bender,§e史诗卷板机 IV§r,1,0,False,gtceu:bender,799,0
+gtceu:uxv_brewery,§e史诗酿造室 IV§r,1,0,False,gtceu:brewery,24,0
+gtceu:uxv_buffer,§e史诗缓存器 IV§r,1,0,False,,0,0
+gtceu:uxv_canner,§e史诗装罐机 IV§r,1,0,False,gtceu:canner,56,0
+gtceu:uxv_centrifuge,§e史诗离心机 IV§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:uxv_charger_4x,4x极顶压闪聚充电箱（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_chemical_bath,§e史诗化学浸洗机 IV§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:uxv_chemical_reactor,§e史诗化学反应釜 IV§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:uxv_circuit_assembler,§e史诗电路组装机 IV§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:uxv_compressor,§e史诗压缩机 IV§r,1,0,False,gtceu:compressor,751,0
+gtceu:uxv_cutter,§e史诗切割机 IV§r,1,0,False,gtceu:cutter,3329,0
+gtceu:uxv_dehydrator,§e史诗脱水机 IV§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:uxv_diode,§eUXV§r二极管,1,0,False,,0,0
+gtceu:uxv_distillery,§e史诗蒸馏室 IV§r,1,0,False,gtceu:distillery,281,0
+gtceu:uxv_dual_input_hatch,§eUXV§r输入总成,1,0,False,,0,0
+gtceu:uxv_dual_output_hatch,§eUXV§r输出总成,1,0,False,,0,0
+gtceu:uxv_electric_furnace,§e史诗电炉 IV§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:uxv_electrolyzer,§e史诗电解机 IV§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:uxv_electromagnetic_separator,§e史诗电磁选矿机 IV§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:uxv_energy_input_hatch,§eUXV§r能源仓,1,0,False,,0,0
+gtceu:uxv_energy_input_hatch_16a,16安§eUXV§r能源仓,1,0,False,,0,0
+gtceu:uxv_energy_input_hatch_4a,4安§eUXV§r能源仓,1,0,False,,0,0
+gtceu:uxv_energy_output_hatch,§eUXV§r动力仓,1,0,False,,0,0
+gtceu:uxv_energy_output_hatch_16a,16安§eUXV§r动力仓,1,0,False,,0,0
+gtceu:uxv_energy_output_hatch_4a,4安§eUXV§r动力仓,1,0,False,,0,0
+gtceu:uxv_extractor,§e史诗提取机 IV§r,1,0,False,gtceu:extractor,2997,0
+gtceu:uxv_extruder,§e史诗压模器 IV§r,1,0,False,gtceu:extruder,1247,0
+gtceu:uxv_fermenter,§e史诗发酵槽 IV§r,1,0,False,gtceu:fermenter,4,0
+gtceu:uxv_fluid_heater,§e史诗流体加热器 IV§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:uxv_fluid_passthrough_hatch,§eUXV§r流体通行仓,1,0,False,,0,0
+gtceu:uxv_fluid_solidifier,§e史诗流体固化器 IV§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:uxv_forge_hammer,§e史诗锻造锤 IV§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:uxv_forming_press,§e史诗冲压机床 IV§r,1,0,False,gtceu:forming_press,92,0
+gtceu:uxv_gas_collector,§e史诗集气室 IV§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:uxv_huge_input_hatch,§eUXV§r巨型输入仓,1,0,False,,0,0
+gtceu:uxv_huge_output_hatch,§eUXV§r巨型输出仓,1,0,False,,0,0
+gtceu:uxv_input_bus,§eUXV§r输入总线,1,0,False,,0,0
+gtceu:uxv_input_hatch,§eUXV§r输入仓,1,0,False,,0,0
+gtceu:uxv_input_hatch_4x,§eUXV§r四重输入仓,1,0,False,,0,0
+gtceu:uxv_input_hatch_9x,§eUXV§r九重输入仓,1,0,False,,0,0
+gtceu:uxv_item_passthrough_hatch,§eUXV§r物品通行仓,1,0,False,,0,0
+gtceu:uxv_laser_engraver,§e史诗激光蚀刻机 IV§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:uxv_lathe,§e史诗车床 IV§r,1,0,False,gtceu:lathe,274,0
+gtceu:uxv_lightning_processor,§e史诗闪电处理机 IV§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:uxv_macerator,§e史诗研磨机 IV§r,1,0,False,gtceu:macerator,5297,0
+gtceu:uxv_machine_hull,§eUXV§r机器外壳,1,0,False,,0,0
+gtceu:uxv_mixer,§e史诗搅拌机 IV§r,1,0,False,gtceu:mixer,191,0
+gtceu:uxv_muffler_hatch,§eUXV§r消声仓,1,0,False,,0,0
+gtceu:uxv_neutron_accelerator,§eUXV 中子加速器§r,1,0,False,,0,0
+gtceu:uxv_ore_washer,§e史诗洗矿厂 IV§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:uxv_output_bus,§eUXV§r输出总线,1,0,False,,0,0
+gtceu:uxv_output_hatch,§eUXV§r输出仓,1,0,False,,0,0
+gtceu:uxv_output_hatch_4x,§eUXV§r四重输出仓,1,0,False,,0,0
+gtceu:uxv_output_hatch_9x,§eUXV§r九重输出仓,1,0,False,,0,0
+gtceu:uxv_packer,§e史诗打包机 IV§r,1,0,False,gtceu:packer,4394,0
+gtceu:uxv_parallel_hatch,§eUXV§r并行控制仓,1,0,False,,0,0
+gtceu:uxv_polarizer,§e史诗两极磁化机 IV§r,1,0,False,gtceu:polarizer,18,0
+gtceu:uxv_quantum_chest,量子箱 XII,1,0,False,,0,0
+gtceu:uxv_quantum_tank,量子缸 XII,1,0,False,,0,0
+gtceu:uxv_rock_crusher,§e史诗碎岩机 IV§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:uxv_scanner,§e史诗扫描仪 IV§r,1,0,False,gtceu:scanner,33,0
+gtceu:uxv_sifter,§e史诗筛选机 IV§r,1,0,False,gtceu:sifter,40,0
+gtceu:uxv_substation_input_hatch_64a,64安§eUXV§r变电能源仓,1,0,False,,0,0
+gtceu:uxv_substation_output_hatch_64a,64安§eUXV§r变电动力仓,1,0,False,,0,0
+gtceu:uxv_thermal_centrifuge,§e史诗热力离心机 IV§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:uxv_transformer_16a,极顶压高能变压器（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_transformer_1a,极顶压变压器（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_transformer_2a,极顶压进阶变压器（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_transformer_4a,极顶压高流变压器（§eUXV§r）,1,0,False,,0,0
+gtceu:uxv_wiremill,§e史诗线材轧机 IV§r,1,0,False,gtceu:wiremill,421,0
+gtceu:uxv_world_data_scanner,§e史诗世界信息扫描仪 IV§r,1,0,False,gtceu:world_data_scanner,5,0
+gtceu:vacuum_drying_furnace,真空干燥炉,1,1,True,gtceu:vacuum_drying|gtceu:dehydrator,32,0
+gtceu:vacuum_freezer,真空冷冻机,1,1,True,gtceu:vacuum_freezer,221,0
+gtceu:virtual_ingredient_supply_machine,虚拟原料供应机,1,0,False,,0,0
+gtceu:void_fluid_drilling_rig,虚空流体钻机,1,1,True,gtceu:void_fluid_drilling_rig,8,0
+gtceu:void_miner,虚空采矿机,1,1,True,gtceu:void_miner,40,0
+gtceu:weather_control,天气控制器,1,1,True,gtceu:weather_control,4,0
+gtceu:wireless_charging_station,无线充能中继器,1,0,False,,0,0
+gtceu:wireless_data_receiver_hatch,无线光学数据靶仓,1,0,False,,0,0
+gtceu:wireless_data_transmitter_hatch,无线光学数据源仓,1,0,False,,0,0
+gtceu:wood_crate,木板条箱,1,0,False,,0,0
+gtceu:wood_distillation,木化工厂,1,1,True,gtceu:wood_distillation,1,0
+gtceu:wood_drum,木桶,1,0,False,,0,0
+gtceu:wooden_multiblock_tank,木制多方块储罐,1,1,True,gtceu:dummy,0,0
+gtceu:wooden_tank_valve,木制储罐阀门,1,0,False,,0,0
+gtceu:zpm_1024a_laser_source_hatch,1024安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_1024a_laser_target_hatch,1024安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_1048576a_laser_source_hatch,1048576安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_1048576a_laser_target_hatch,1048576安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_16384a_laser_source_hatch,16384安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_16384a_laser_target_hatch,16384安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_16777216a_laser_source_hatch,16777216安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_16777216a_laser_target_hatch,16777216安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_16a_energy_converter,16安§cZPM§r能量转换器,1,0,False,,0,0
+gtceu:zpm_1a_energy_converter,1安§cZPM§r能量转换器,1,0,False,,0,0
+gtceu:zpm_256a_laser_source_hatch,256安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_256a_laser_target_hatch,256安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_262144a_laser_source_hatch,262144安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_262144a_laser_target_hatch,262144安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_4096a_laser_source_hatch,4096安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_4096a_laser_target_hatch,4096安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_4194304a_laser_source_hatch,4194304安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_4194304a_laser_target_hatch,4194304安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_4a_energy_converter,4安§cZPM§r能量转换器,1,0,False,,0,0
+gtceu:zpm_65536a_laser_source_hatch,65536安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_65536a_laser_target_hatch,65536安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_67108863a_laser_source_hatch,67108863安§cZPM§r激光源仓,1,0,False,,0,0
+gtceu:zpm_67108863a_laser_target_hatch,67108863安§cZPM§r激光靶仓,1,0,False,,0,0
+gtceu:zpm_8a_energy_converter,8安§cZPM§r能量转换器,1,0,False,,0,0
+gtceu:zpm_alloy_smelter,§c精英合金炉 III§r,1,0,False,gtceu:alloy_smelter,1164,0
+gtceu:zpm_arc_furnace,§c精英电弧炉 III§r,1,0,False,gtceu:arc_furnace,3740,0
+gtceu:zpm_assembler,§c精英组装机 III§r,1,0,False,gtceu:assembler,2387,0
+gtceu:zpm_autoclave,§c精英高压釜 III§r,1,0,False,gtceu:autoclave,53,0
+gtceu:zpm_battery_buffer_16x,16x零点压电池箱（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_battery_buffer_4x,4x零点压电池箱（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_battery_buffer_8x,8x零点压电池箱（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_bender,§c精英卷板机 III§r,1,0,False,gtceu:bender,799,0
+gtceu:zpm_brewery,§c精英酿造室 III§r,1,0,False,gtceu:brewery,24,0
+gtceu:zpm_buffer,§c精英缓存器 III§r,1,0,False,,0,0
+gtceu:zpm_canner,§c精英装罐机 III§r,1,0,False,gtceu:canner,56,0
+gtceu:zpm_centrifuge,§c精英离心机 III§r,1,0,False,gtceu:centrifuge,475,0
+gtceu:zpm_charger_4x,4x零点压闪聚充电箱（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_chemical_bath,§c精英化学浸洗机 III§r,1,0,False,gtceu:chemical_bath,279,0
+gtceu:zpm_chemical_reactor,§c精英化学反应釜 III§r,1,0,False,gtceu:chemical_reactor,494,0
+gtceu:zpm_circuit_assembler,§c精英电路组装机 III§r,1,0,False,gtceu:circuit_assembler,141,0
+gtceu:zpm_compressed_fusion_reactor,压缩核聚变反应堆控制电脑 MK-II,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:zpm_compressor,§c精英压缩机 III§r,1,0,False,gtceu:compressor,751,0
+gtceu:zpm_cutter,§c精英切割机 III§r,1,0,False,gtceu:cutter,3329,0
+gtceu:zpm_dehydrator,§c精英脱水机 III§r,1,0,False,gtceu:dehydrator,20,0
+gtceu:zpm_diode,§cZPM§r二极管,1,0,False,,0,0
+gtceu:zpm_distillery,§c精英蒸馏室 III§r,1,0,False,gtceu:distillery,281,0
+gtceu:zpm_dual_input_hatch,§cZPM§r输入总成,1,0,False,,0,0
+gtceu:zpm_dual_output_hatch,§cZPM§r输出总成,1,0,False,,0,0
+gtceu:zpm_electric_furnace,§c精英电炉 III§r,1,0,False,gtceu:electric_furnace,0,658
+gtceu:zpm_electrolyzer,§c精英电解机 III§r,1,0,False,gtceu:electrolyzer,460,0
+gtceu:zpm_electromagnetic_separator,§c精英电磁选矿机 III§r,1,0,False,gtceu:electromagnetic_separator,21,0
+gtceu:zpm_energy_input_hatch,§cZPM§r能源仓,1,0,False,,0,0
+gtceu:zpm_energy_input_hatch_16a,16安§cZPM§r能源仓,1,0,False,,0,0
+gtceu:zpm_energy_input_hatch_4a,4安§cZPM§r能源仓,1,0,False,,0,0
+gtceu:zpm_energy_output_hatch,§cZPM§r动力仓,1,0,False,,0,0
+gtceu:zpm_energy_output_hatch_16a,16安§cZPM§r动力仓,1,0,False,,0,0
+gtceu:zpm_energy_output_hatch_4a,4安§cZPM§r动力仓,1,0,False,,0,0
+gtceu:zpm_extractor,§c精英提取机 III§r,1,0,False,gtceu:extractor,2997,0
+gtceu:zpm_extruder,§c精英压模器 III§r,1,0,False,gtceu:extruder,1247,0
+gtceu:zpm_fermenter,§c精英发酵槽 III§r,1,0,False,gtceu:fermenter,4,0
+gtceu:zpm_fluid_drilling_rig,§c无尽流体钻机§r,1,1,True,gtceu:dummy,0,0
+gtceu:zpm_fluid_heater,§c精英流体加热器 III§r,1,0,False,gtceu:fluid_heater,13,0
+gtceu:zpm_fluid_passthrough_hatch,§cZPM§r流体通行仓,1,0,False,,0,0
+gtceu:zpm_fluid_solidifier,§c精英流体固化器 III§r,1,0,False,gtceu:fluid_solidifier,1068,0
+gtceu:zpm_forge_hammer,§c精英锻造锤 III§r,1,0,False,gtceu:forge_hammer,1143,0
+gtceu:zpm_forming_press,§c精英冲压机床 III§r,1,0,False,gtceu:forming_press,92,0
+gtceu:zpm_fusion_reactor,核聚变反应堆控制电脑 MK-II,1,1,True,gtceu:fusion_reactor,36,0
+gtceu:zpm_gas_collector,§c精英集气室 III§r,1,0,False,gtceu:gas_collector,6,0
+gtceu:zpm_huge_input_hatch,§cZPM§r巨型输入仓,1,0,False,,0,0
+gtceu:zpm_huge_output_hatch,§cZPM§r巨型输出仓,1,0,False,,0,0
+gtceu:zpm_input_bus,§cZPM§r输入总线,1,0,False,,0,0
+gtceu:zpm_input_hatch,§cZPM§r输入仓,1,0,False,,0,0
+gtceu:zpm_input_hatch_4x,§cZPM§r四重输入仓,1,0,False,,0,0
+gtceu:zpm_input_hatch_9x,§cZPM§r九重输入仓,1,0,False,,0,0
+gtceu:zpm_item_passthrough_hatch,§cZPM§r物品通行仓,1,0,False,,0,0
+gtceu:zpm_laser_engraver,§c精英激光蚀刻机 III§r,1,0,False,gtceu:laser_engraver,278,0
+gtceu:zpm_lathe,§c精英车床 III§r,1,0,False,gtceu:lathe,274,0
+gtceu:zpm_lightning_processor,§c精英闪电处理机 III§r,1,0,False,gtceu:lightning_processor,22,0
+gtceu:zpm_macerator,§c精英研磨机 III§r,1,0,False,gtceu:macerator,5297,0
+gtceu:zpm_machine_hull,§cZPM§r机器外壳,1,0,False,,0,0
+gtceu:zpm_mixer,§c精英搅拌机 III§r,1,0,False,gtceu:mixer,191,0
+gtceu:zpm_muffler_hatch,§cZPM§r消声仓,1,0,False,,0,0
+gtceu:zpm_naquadah_reactor,§c精英硅岩反应堆§r,1,0,False,gtceu:naquadah_reactor,4,0
+gtceu:zpm_neutron_accelerator,§cZPM 中子加速器§r,1,0,False,,0,0
+gtceu:zpm_ore_washer,§c精英洗矿厂 III§r,1,0,False,gtceu:ore_washer,692,0
+gtceu:zpm_output_bus,§cZPM§r输出总线,1,0,False,,0,0
+gtceu:zpm_output_hatch,§cZPM§r输出仓,1,0,False,,0,0
+gtceu:zpm_output_hatch_4x,§cZPM§r四重输出仓,1,0,False,,0,0
+gtceu:zpm_output_hatch_9x,§cZPM§r九重输出仓,1,0,False,,0,0
+gtceu:zpm_packer,§c精英打包机 III§r,1,0,False,gtceu:packer,4394,0
+gtceu:zpm_parallel_hatch,§cZPM§r并行控制仓,1,0,False,,0,0
+gtceu:zpm_polarizer,§c精英两极磁化机 III§r,1,0,False,gtceu:polarizer,18,0
+gtceu:zpm_quantum_chest,量子箱 VII,1,0,False,,0,0
+gtceu:zpm_quantum_tank,量子缸 VII,1,0,False,,0,0
+gtceu:zpm_rock_crusher,§c精英碎岩机 III§r,1,0,False,gtceu:rock_breaker,11,0
+gtceu:zpm_rotor_holder,§cZPM§r转子支架,1,0,False,,0,0
+gtceu:zpm_scanner,§c精英扫描仪III§r,1,0,False,gtceu:scanner,33,0
+gtceu:zpm_sifter,§c精英筛选机 III§r,1,0,False,gtceu:sifter,40,0
+gtceu:zpm_substation_input_hatch_64a,64安§cZPM§r变电能源仓,1,0,False,,0,0
+gtceu:zpm_substation_output_hatch_64a,64安§cZPM§r变电动力仓,1,0,False,,0,0
+gtceu:zpm_thermal_centrifuge,§c精英热力离心机 III§r,1,0,False,gtceu:thermal_centrifuge,277,0
+gtceu:zpm_transformer_16a,零点压高能变压器（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_transformer_1a,零点压变压器（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_transformer_2a,零点压进阶变压器（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_transformer_4a,零点压高流变压器（§cZPM§r）,1,0,False,,0,0
+gtceu:zpm_wiremill,§c精英线材轧机 III§r,1,0,False,gtceu:wiremill,421,0
+gtceu:zpm_world_accelerator,§c精英世界加速器 III§r,1,0,False,gtceu:dummy,0,0
+gtceu:zpm_world_data_scanner,§c精英世界信息扫描仪 III§r,1,0,False,gtceu:world_data_scanner,5,0
+gtladditions:antientropy_condensation_center,反熵冷凝中枢,1,1,True,gtceu:antientropy_condensation,267,0
+gtladditions:arcane_cache_vault,密藏之匣,1,1,True,gtceu:packer,4394,0
+gtladditions:arcanic_astrograph,奥术星图,1,1,True,gtceu:cosmos_simulation,1,0
+gtladditions:astral_convergence_nexus,星穹聚合枢纽,1,1,True,gtceu:assembler_module,17,0
+gtladditions:atomic_transmutation_core,原子置换核心,1,1,True,gtceu:transmutation_block_conversion,11,0
+gtladditions:biological_simulation_laboratory,生物数据模拟室,1,1,True,gtceu:biological_simulation,80,0
+gtladditions:biosphere_iii,生态圈3号,1,1,True,,0,0
+gtladditions:catalytic_cascade_array,催化迭升阵列,1,1,True,,0,0
+gtladditions:cloud_computation_monitor,云端算力监控器,1,0,False,,0,0
+gtladditions:cloud_computation_receiver_hatch,云端算力请求仓,1,0,False,,0,0
+gtladditions:cloud_computation_transmitter_hatch,云端算力供应仓,1,0,False,,0,0
+gtladditions:cloud_data_hatch,云端研究数据请求仓,1,0,False,,0,0
+gtladditions:cloud_data_machine,云端研究数据存储器,1,0,False,,0,0
+gtladditions:dimensionally_transcendent_chemical_plant,超维度化工厂,1,1,True,gtceu:large_chemical_reactor,688,0
+gtladditions:draconic_collapse_core,龙怒坍缩核心,1,1,True,gtceu:aggregation_device,4,0
+gtladditions:floating_light_deep_space_industrial_vessel,浮光号深空工业舰,1,1,True,,0,0
+gtladditions:floating_light_deep_space_industrial_vessel_module_1,星垣重塑核心,1,1,True,gtceu:lathe|gtceu:bender|gtceu:compressor|gtceu:forge_hammer|gtceu:cutter|gtceu:extruder|gtceu:mixer|gtceu:wiremill|gtceu:forming_press|gtceu:polarizer,8265,0
+gtladditions:floating_light_deep_space_industrial_vessel_module_2,凝元剥离核心,1,1,True,gtceu:rock_breaker|gtceu:ore_washer|gtceu:centrifuge|gtceu:electrolyzer|gtceu:sifter|gtceu:macerator|gtceu:dehydrator|gtceu:thermal_centrifuge|gtceu:electromagnetic_separator,7293,0
+gtladditions:floating_light_deep_space_industrial_vessel_module_3,相态衍炼核心,1,1,True,gtceu:evaporation|gtceu:autoclave|gtceu:extractor|gtceu:brewery|gtceu:fermenter|gtceu:distillery|gtceu:distillation_tower|gtceu:fluid_heater|gtceu:fluid_solidifier|gtceu:chemical_bath,4794,0
+gtladditions:floating_light_deep_space_industrial_vessel_module_4,玄枢精缔核心,1,1,True,gtceu:canner|gtceu:arc_furnace|gtceu:lightning_processor|gtceu:assembler|gtceu:precision_assembler|gtceu:circuit_assembler,6384,0
+gtladditions:floating_light_deep_space_industrial_vessel_module_5,无尽扭曲核心,1,1,True,gtceu:ontokinetic,6,0
+gtladditions:fractal_manipulator,分形操纵机关,1,1,True,gtceu:fractal_reconstruction,9,0
+gtladditions:fuxi_bagua_heaven_forging_furnace,伏羲八卦锻天炉,1,1,True,gtceu:stellar_lgnition|gtceu:chaotic_alchemy|gtceu:molecular_deconstruction|gtceu:ultimate_material_forge,510,0
+gtladditions:garden_of_hermes,赫尔墨斯之圃,1,1,True,gtceu:greenhouse|gtceu:fishing_ground,66,0
+gtladditions:huge_steam_input_hatch,巨型蒸汽输入仓,1,0,False,,0,0
+gtladditions:hyperdimensional_energy_concentrator,超维聚能元件,1,1,True,gtceu:dummy,0,0
+gtladditions:inferno_cleft_smelting_vault,炽隙裂炼穹,1,1,True,gtceu:pyrolyse_oven|gtceu:cracker,66,0
+gtladditions:lucid_etchdreamer,光之蚀梦者,1,1,True,gtceu:photon_matrix_etch|gtceu:laser_engraver,289,0
+gtladditions:magnetorheological_convergence_core,磁流聚敛核心,1,1,True,,0,0
+gtladditions:me_block_conservation,嬗变总线,1,0,False,,0,0
+gtladditions:nebula_reaper,星云收割者,1,1,True,gtceu:miner_module|gtceu:drilling_module,2191,0
+gtladditions:planetary_ionisation_convergence_tower,行星电离汇流塔,1,1,True,gtceu:dummy,0,0
+gtladditions:primordial_evolution_nexus,太素衍化枢纽,1,1,True,gtceu:evolution_of_primordial,12,0
+gtladditions:quantum_syphon_matrix,量子虹吸矩阵,1,1,True,gtceu:voidflux_reaction,35,0
+gtladditions:recursive_reverse_forge,递归反演锻炉,1,1,True,gtceu:dimensionally_transcendent_plasma_forge|gtceu:stellar_forge,50,0
+gtladditions:reverse_time_boosting_engine,逆时助推引擎,1,1,True,,0,0
+gtladditions:skeleton_shift_rift_engine,骸变速隙机,1,1,True,gtceu:decay_hastener|gtceu:fusion_reactor|gtceu:super_particle_collider,65,0
+gtladditions:space_elevator_mkii,太空电梯MK2,1,1,True,gtceu:space_elevator,1,0
+gtladditions:spectral_analysis_hatch,物料谱解析仓,1,0,False,,0,0
+gtladditions:super_input_dual_hatch,超级输入总成,1,0,False,,0,0
+gtladditions:suprachronal_assembly_resonatic_circuit_assembly_module,超时空装配线磁共振电路组装模块,1,1,True,gtceu:circle_resonatic_assemble,12,0
+gtladditions:taixu_turbid_array,太虚浊化阵,1,1,True,gtceu:chaos_weave,1,0
+gtladditions:time_space_distorter,时空扭曲者,1,1,True,gtceu:qft|gtceu:distort,68,0
+gtladditions:titan_crip_earthbore,泰坦之握凿地机,1,1,True,gtceu:tectonic_fault_generator,1,0
+gtladditions:vientiane_transcription_node,万象转录节点,1,0,False,,0,0
+gtmthings:creative_energy_hatch,§r创造模式能源仓,1,0,False,,0,0
+gtmthings:creative_fluid_input_hatch,创造模式输入仓,1,0,False,,0,0
+gtmthings:creative_item_input_bus,创造模式输入总线,1,0,False,,0,0
+gtmthings:creative_laser_hatch,§r创造模式激光靶仓,1,0,False,,0,0
+gtmthings:ev_16a_wireless_energy_input_hatch,16安§5EV§r无线能源仓,1,0,False,,0,0
+gtmthings:ev_16a_wireless_energy_output_hatch,16安§5EV§r无线动力仓,1,0,False,,0,0
+gtmthings:ev_2a_wireless_energy_input_hatch,§5EV§r无线能源仓,1,0,False,,0,0
+gtmthings:ev_2a_wireless_energy_output_hatch,§5EV§r无线动力仓,1,0,False,,0,0
+gtmthings:ev_4a_wireless_energy_input_hatch,4安§5EV§r无线能源仓,1,0,False,,0,0
+gtmthings:ev_4a_wireless_energy_output_hatch,4安§5EV§r无线动力仓,1,0,False,,0,0
+gtmthings:ev_64a_wireless_energy_input_hatch,64安§5EV§r无线能源仓,1,0,False,,0,0
+gtmthings:ev_64a_wireless_energy_output_hatch,64安§5EV§r无线动力仓,1,0,False,,0,0
+gtmthings:ev_huge_dual_hatch,§5EV§r巨型输入总成,1,0,False,,0,0
+gtmthings:ev_huge_item_export_bus,§5EV§r巨型输出总线,1,0,False,,0,0
+gtmthings:ev_huge_item_import_bus,§5EV§r巨型输入总线,1,0,False,,0,0
+gtmthings:ev_huge_output_dual_hatch,§5EV§r巨型输出总成,1,0,False,,0,0
+gtmthings:hv_16a_wireless_energy_input_hatch,16安§6HV§r无线能源仓,1,0,False,,0,0
+gtmthings:hv_16a_wireless_energy_output_hatch,16安§6HV§r无线动力仓,1,0,False,,0,0
+gtmthings:hv_2a_wireless_energy_input_hatch,§6HV§r无线能源仓,1,0,False,,0,0
+gtmthings:hv_2a_wireless_energy_output_hatch,§6HV§r无线动力仓,1,0,False,,0,0
+gtmthings:hv_4a_wireless_energy_input_hatch,4安§6HV§r无线能源仓,1,0,False,,0,0
+gtmthings:hv_4a_wireless_energy_output_hatch,4安§6HV§r无线动力仓,1,0,False,,0,0
+gtmthings:hv_digital_miner,§6进阶数字型采矿机 II§r,1,0,False,gtmthings:digital_miner,0,0
+gtmthings:hv_huge_dual_hatch,§6HV§r巨型输入总成,1,0,False,,0,0
+gtmthings:hv_huge_item_export_bus,§6HV§r巨型输出总线,1,0,False,,0,0
+gtmthings:hv_huge_item_import_bus,§6HV§r巨型输入总线,1,0,False,,0,0
+gtmthings:hv_huge_output_dual_hatch,§6HV§r巨型输出总成,1,0,False,,0,0
+gtmthings:iv_1024a_wireless_laser_source_hatch,1024安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_1024a_wireless_laser_target_hatch,1024安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_1048576a_wireless_laser_source_hatch,1048576安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_1048576a_wireless_laser_target_hatch,1048576安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_16384a_wireless_laser_source_hatch,16384安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_16384a_wireless_laser_target_hatch,16384安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_16777216a_wireless_laser_source_hatch,16777216安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_16777216a_wireless_laser_target_hatch,16777216安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_16a_wireless_energy_input_hatch,16安§9IV§r无线能源仓,1,0,False,,0,0
+gtmthings:iv_16a_wireless_energy_output_hatch,16安§9IV§r无线动力仓,1,0,False,,0,0
+gtmthings:iv_256a_wireless_laser_source_hatch,256安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_256a_wireless_laser_target_hatch,256安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_262144a_wireless_laser_source_hatch,262144安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_262144a_wireless_laser_target_hatch,262144安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_2a_wireless_energy_input_hatch,§9IV§r无线能源仓,1,0,False,,0,0
+gtmthings:iv_2a_wireless_energy_output_hatch,§9IV§r无线动力仓,1,0,False,,0,0
+gtmthings:iv_4096a_wireless_laser_source_hatch,4096安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_4096a_wireless_laser_target_hatch,4096安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_4194304a_wireless_laser_source_hatch,4194304安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_4194304a_wireless_laser_target_hatch,4194304安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_4a_wireless_energy_input_hatch,4安§9IV§r无线能源仓,1,0,False,,0,0
+gtmthings:iv_4a_wireless_energy_output_hatch,4安§9IV§r无线动力仓,1,0,False,,0,0
+gtmthings:iv_64a_wireless_energy_input_hatch,64安§9IV§r无线能源仓,1,0,False,,0,0
+gtmthings:iv_64a_wireless_energy_output_hatch,64安§9IV§r无线动力仓,1,0,False,,0,0
+gtmthings:iv_65536a_wireless_laser_source_hatch,65536安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_65536a_wireless_laser_target_hatch,65536安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_67108863a_wireless_laser_source_hatch,67108863安§9IV§r无线激光源仓,1,0,False,,0,0
+gtmthings:iv_67108864a_wireless_laser_target_hatch,67108864安§9IV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:iv_huge_dual_hatch,§9IV§r巨型输入总成,1,0,False,,0,0
+gtmthings:iv_huge_item_export_bus,§9IV§r巨型输出总线,1,0,False,,0,0
+gtmthings:iv_huge_item_import_bus,§9IV§r巨型输入总线,1,0,False,,0,0
+gtmthings:iv_huge_output_dual_hatch,§9IV§r巨型输出总成,1,0,False,,0,0
+gtmthings:luv_1024a_wireless_laser_source_hatch,1024安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_1024a_wireless_laser_target_hatch,1024安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_1048576a_wireless_laser_source_hatch,1048576安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_1048576a_wireless_laser_target_hatch,1048576安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_16384a_wireless_laser_source_hatch,16384安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_16384a_wireless_laser_target_hatch,16384安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_16777216a_wireless_laser_source_hatch,16777216安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_16777216a_wireless_laser_target_hatch,16777216安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_16a_wireless_energy_input_hatch,16安§dLuV§r无线能源仓,1,0,False,,0,0
+gtmthings:luv_16a_wireless_energy_output_hatch,16安§dLuV§r无线动力仓,1,0,False,,0,0
+gtmthings:luv_256a_wireless_laser_source_hatch,256安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_256a_wireless_laser_target_hatch,256安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_262144a_wireless_laser_source_hatch,262144安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_262144a_wireless_laser_target_hatch,262144安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_2a_wireless_energy_input_hatch,§dLuV§r无线能源仓,1,0,False,,0,0
+gtmthings:luv_2a_wireless_energy_output_hatch,§dLuV§r无线动力仓,1,0,False,,0,0
+gtmthings:luv_4096a_wireless_laser_source_hatch,4096安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_4096a_wireless_laser_target_hatch,4096安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_4194304a_wireless_laser_source_hatch,4194304安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_4194304a_wireless_laser_target_hatch,4194304安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_4a_wireless_energy_input_hatch,4安§dLuV§r无线能源仓,1,0,False,,0,0
+gtmthings:luv_4a_wireless_energy_output_hatch,4安§dLuV§r无线动力仓,1,0,False,,0,0
+gtmthings:luv_64a_wireless_energy_input_hatch,64安§dLuV§r无线能源仓,1,0,False,,0,0
+gtmthings:luv_64a_wireless_energy_output_hatch,64安§dLuV§r无线动力仓,1,0,False,,0,0
+gtmthings:luv_65536a_wireless_laser_source_hatch,65536安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_65536a_wireless_laser_target_hatch,65536安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_67108863a_wireless_laser_source_hatch,67108863安§dLuV§r无线激光源仓,1,0,False,,0,0
+gtmthings:luv_67108864a_wireless_laser_target_hatch,67108864安§dLuV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:luv_huge_dual_hatch,§dLuV§r巨型输入总成,1,0,False,,0,0
+gtmthings:luv_huge_item_export_bus,§dLuV§r巨型输出总线,1,0,False,,0,0
+gtmthings:luv_huge_item_import_bus,§dLuV§r巨型输入总线,1,0,False,,0,0
+gtmthings:luv_huge_output_dual_hatch,§dLuV§r巨型输出总成,1,0,False,,0,0
+gtmthings:lv_16a_wireless_energy_input_hatch,16安§7LV§r无线能源仓,1,0,False,,0,0
+gtmthings:lv_16a_wireless_energy_output_hatch,16安§7LV§r无线动力仓,1,0,False,,0,0
+gtmthings:lv_2a_wireless_energy_input_hatch,§7LV§r无线能源仓,1,0,False,,0,0
+gtmthings:lv_2a_wireless_energy_output_hatch,§7LV§r无线动力仓,1,0,False,,0,0
+gtmthings:lv_4a_wireless_energy_input_hatch,4安§7LV§r无线能源仓,1,0,False,,0,0
+gtmthings:lv_4a_wireless_energy_output_hatch,4安§7LV§r无线动力仓,1,0,False,,0,0
+gtmthings:lv_digital_miner,数字型采矿机,1,0,False,gtmthings:digital_miner,0,0
+gtmthings:lv_huge_dual_hatch,§7LV§r巨型输入总成,1,0,False,,0,0
+gtmthings:lv_huge_item_export_bus,§7LV§r巨型输出总线,1,0,False,,0,0
+gtmthings:lv_huge_item_import_bus,§7LV§r巨型输入总线,1,0,False,,0,0
+gtmthings:lv_huge_output_dual_hatch,§7LV§r巨型输出总成,1,0,False,,0,0
+gtmthings:max_1024a_wireless_laser_source_hatch,1024安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_1024a_wireless_laser_target_hatch,1024安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_1048576a_wireless_laser_source_hatch,1048576安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_1048576a_wireless_laser_target_hatch,1048576安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_16384a_wireless_laser_source_hatch,16384安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_16384a_wireless_laser_target_hatch,16384安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_16777216a_wireless_laser_source_hatch,16777216安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_16777216a_wireless_laser_target_hatch,16777216安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_16a_wireless_energy_input_hatch,16安§c§lMAX§r无线能源仓,1,0,False,,0,0
+gtmthings:max_16a_wireless_energy_output_hatch,16安§c§lMAX§r无线动力仓,1,0,False,,0,0
+gtmthings:max_256a_wireless_laser_source_hatch,256安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_256a_wireless_laser_target_hatch,256安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_262144a_wireless_laser_source_hatch,262144安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_262144a_wireless_laser_target_hatch,262144安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_2a_wireless_energy_input_hatch,§c§lMAX§r无线能源仓,1,0,False,,0,0
+gtmthings:max_2a_wireless_energy_output_hatch,§c§lMAX§r无线动力仓,1,0,False,,0,0
+gtmthings:max_4096a_wireless_laser_source_hatch,4096安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_4096a_wireless_laser_target_hatch,4096安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_4194304a_wireless_laser_source_hatch,4194304安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_4194304a_wireless_laser_target_hatch,4194304安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_4a_wireless_energy_input_hatch,4安§c§lMAX§r无线能源仓,1,0,False,,0,0
+gtmthings:max_4a_wireless_energy_output_hatch,4安§c§lMAX§r无线动力仓,1,0,False,,0,0
+gtmthings:max_64a_wireless_energy_input_hatch,64安§c§lMAX§r无线能源仓,1,0,False,,0,0
+gtmthings:max_64a_wireless_energy_output_hatch,64安§c§lMAX§r无线动力仓,1,0,False,,0,0
+gtmthings:max_65536a_wireless_laser_source_hatch,65536安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_65536a_wireless_laser_target_hatch,65536安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_67108863a_wireless_laser_source_hatch,67108863安§c§lMAX§r无线激光源仓,1,0,False,,0,0
+gtmthings:max_67108864a_wireless_laser_target_hatch,67108864安§c§lMAX§r无线激光靶仓,1,0,False,,0,0
+gtmthings:max_huge_item_export_bus,§c§lMAX§r巨型输出总线,1,0,False,,0,0
+gtmthings:max_huge_item_import_bus,§c§lMAX§r巨型输入总线,1,0,False,,0,0
+gtmthings:me_export_buffer,ME输出总成,1,0,False,,0,0
+gtmthings:mv_16a_wireless_energy_input_hatch,16安§bMV§r无线能源仓,1,0,False,,0,0
+gtmthings:mv_16a_wireless_energy_output_hatch,16安§bMV§r无线动力仓,1,0,False,,0,0
+gtmthings:mv_2a_wireless_energy_input_hatch,§bMV§r无线能源仓,1,0,False,,0,0
+gtmthings:mv_2a_wireless_energy_output_hatch,§bMV§r无线动力仓,1,0,False,,0,0
+gtmthings:mv_4a_wireless_energy_input_hatch,4安§bMV§r无线能源仓,1,0,False,,0,0
+gtmthings:mv_4a_wireless_energy_output_hatch,4安§bMV§r无线动力仓,1,0,False,,0,0
+gtmthings:mv_digital_miner,§b进阶数字型采矿机§r,1,0,False,gtmthings:digital_miner,0,0
+gtmthings:mv_huge_dual_hatch,§bMV§r巨型输入总成,1,0,False,,0,0
+gtmthings:mv_huge_item_export_bus,§bMV§r巨型输出总线,1,0,False,,0,0
+gtmthings:mv_huge_item_import_bus,§bMV§r巨型输入总线,1,0,False,,0,0
+gtmthings:mv_huge_output_dual_hatch,§bMV§r巨型输出总成,1,0,False,,0,0
+gtmthings:opv_1024a_wireless_laser_source_hatch,1024安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_1024a_wireless_laser_target_hatch,1024安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_1048576a_wireless_laser_source_hatch,1048576安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_1048576a_wireless_laser_target_hatch,1048576安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_16384a_wireless_laser_source_hatch,16384安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_16384a_wireless_laser_target_hatch,16384安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_16777216a_wireless_laser_source_hatch,16777216安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_16777216a_wireless_laser_target_hatch,16777216安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_16a_wireless_energy_input_hatch,16安§9§lOpV§r无线能源仓,1,0,False,,0,0
+gtmthings:opv_16a_wireless_energy_output_hatch,16安§9§lOpV§r无线动力仓,1,0,False,,0,0
+gtmthings:opv_256a_wireless_laser_source_hatch,256安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_256a_wireless_laser_target_hatch,256安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_262144a_wireless_laser_source_hatch,262144安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_262144a_wireless_laser_target_hatch,262144安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_2a_wireless_energy_input_hatch,§9§lOpV§r无线能源仓,1,0,False,,0,0
+gtmthings:opv_2a_wireless_energy_output_hatch,§9§lOpV§r无线动力仓,1,0,False,,0,0
+gtmthings:opv_4096a_wireless_laser_source_hatch,4096安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_4096a_wireless_laser_target_hatch,4096安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_4194304a_wireless_laser_source_hatch,4194304安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_4194304a_wireless_laser_target_hatch,4194304安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_4a_wireless_energy_input_hatch,4安§9§lOpV§r无线能源仓,1,0,False,,0,0
+gtmthings:opv_4a_wireless_energy_output_hatch,4安§9§lOpV§r无线动力仓,1,0,False,,0,0
+gtmthings:opv_64a_wireless_energy_input_hatch,64安§9§lOpV§r无线能源仓,1,0,False,,0,0
+gtmthings:opv_64a_wireless_energy_output_hatch,64安§9§lOpV§r无线动力仓,1,0,False,,0,0
+gtmthings:opv_65536a_wireless_laser_source_hatch,65536安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_65536a_wireless_laser_target_hatch,65536安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_67108863a_wireless_laser_source_hatch,67108863安§9§lOpV§r无线激光源仓,1,0,False,,0,0
+gtmthings:opv_67108864a_wireless_laser_target_hatch,67108864安§9§lOpV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:opv_huge_dual_hatch,§9§lOpV§r巨型输入总成,1,0,False,,0,0
+gtmthings:opv_huge_item_export_bus,§9§lOpV§r巨型输出总线,1,0,False,,0,0
+gtmthings:opv_huge_item_import_bus,§9§lOpV§r巨型输入总线,1,0,False,,0,0
+gtmthings:opv_huge_output_dual_hatch,§9§lOpV§r巨型输出总成,1,0,False,,0,0
+gtmthings:uev_1024a_wireless_laser_source_hatch,1024安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_1024a_wireless_laser_target_hatch,1024安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_1048576a_wireless_laser_source_hatch,1048576安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_1048576a_wireless_laser_target_hatch,1048576安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_16384a_wireless_laser_source_hatch,16384安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_16384a_wireless_laser_target_hatch,16384安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_16777216a_wireless_laser_source_hatch,16777216安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_16777216a_wireless_laser_target_hatch,16777216安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_16a_wireless_energy_input_hatch,16安§aUEV§r无线能源仓,1,0,False,,0,0
+gtmthings:uev_16a_wireless_energy_output_hatch,16安§aUEV§r无线动力仓,1,0,False,,0,0
+gtmthings:uev_256a_wireless_laser_source_hatch,256安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_256a_wireless_laser_target_hatch,256安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_262144a_wireless_laser_source_hatch,262144安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_262144a_wireless_laser_target_hatch,262144安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_2a_wireless_energy_input_hatch,§aUEV§r无线能源仓,1,0,False,,0,0
+gtmthings:uev_2a_wireless_energy_output_hatch,§aUEV§r无线动力仓,1,0,False,,0,0
+gtmthings:uev_4096a_wireless_laser_source_hatch,4096安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_4096a_wireless_laser_target_hatch,4096安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_4194304a_wireless_laser_source_hatch,4194304安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_4194304a_wireless_laser_target_hatch,4194304安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_4a_wireless_energy_input_hatch,4安§aUEV§r无线能源仓,1,0,False,,0,0
+gtmthings:uev_4a_wireless_energy_output_hatch,4安§aUEV§r无线动力仓,1,0,False,,0,0
+gtmthings:uev_64a_wireless_energy_input_hatch,64安§aUEV§r无线能源仓,1,0,False,,0,0
+gtmthings:uev_64a_wireless_energy_output_hatch,64安§aUEV§r无线动力仓,1,0,False,,0,0
+gtmthings:uev_65536a_wireless_laser_source_hatch,65536安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_65536a_wireless_laser_target_hatch,65536安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_67108863a_wireless_laser_source_hatch,67108863安§aUEV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uev_67108864a_wireless_laser_target_hatch,67108864安§aUEV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uev_huge_dual_hatch,§aUEV§r巨型输入总成,1,0,False,,0,0
+gtmthings:uev_huge_item_export_bus,§aUEV§r巨型输出总线,1,0,False,,0,0
+gtmthings:uev_huge_item_import_bus,§aUEV§r巨型输入总线,1,0,False,,0,0
+gtmthings:uev_huge_output_dual_hatch,§aUEV§r巨型输出总成,1,0,False,,0,0
+gtmthings:uhv_1024a_wireless_laser_source_hatch,1024安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_1024a_wireless_laser_target_hatch,1024安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_1048576a_wireless_laser_source_hatch,1048576安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_1048576a_wireless_laser_target_hatch,1048576安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_16384a_wireless_laser_source_hatch,16384安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_16384a_wireless_laser_target_hatch,16384安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_16777216a_wireless_laser_source_hatch,16777216安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_16777216a_wireless_laser_target_hatch,16777216安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_16a_wireless_energy_input_hatch,16安§4UHV§r无线能源仓,1,0,False,,0,0
+gtmthings:uhv_16a_wireless_energy_output_hatch,16安§4UHV§r无线动力仓,1,0,False,,0,0
+gtmthings:uhv_256a_wireless_laser_source_hatch,256安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_256a_wireless_laser_target_hatch,256安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_262144a_wireless_laser_source_hatch,262144安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_262144a_wireless_laser_target_hatch,262144安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_2a_wireless_energy_input_hatch,§4UHV§r无线能源仓,1,0,False,,0,0
+gtmthings:uhv_2a_wireless_energy_output_hatch,§4UHV§r无线动力仓,1,0,False,,0,0
+gtmthings:uhv_4096a_wireless_laser_source_hatch,4096安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_4096a_wireless_laser_target_hatch,4096安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_4194304a_wireless_laser_source_hatch,4194304安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_4194304a_wireless_laser_target_hatch,4194304安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_4a_wireless_energy_input_hatch,4安§4UHV§r无线能源仓,1,0,False,,0,0
+gtmthings:uhv_4a_wireless_energy_output_hatch,4安§4UHV§r无线动力仓,1,0,False,,0,0
+gtmthings:uhv_64a_wireless_energy_input_hatch,64安§4UHV§r无线能源仓,1,0,False,,0,0
+gtmthings:uhv_64a_wireless_energy_output_hatch,64安§4UHV§r无线动力仓,1,0,False,,0,0
+gtmthings:uhv_65536a_wireless_laser_source_hatch,65536安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_65536a_wireless_laser_target_hatch,65536安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_67108863a_wireless_laser_source_hatch,67108863安§4UHV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uhv_67108864a_wireless_laser_target_hatch,67108864安§4UHV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uhv_huge_dual_hatch,§4UHV§r巨型输入总成,1,0,False,,0,0
+gtmthings:uhv_huge_item_export_bus,§4UHV§r巨型输出总线,1,0,False,,0,0
+gtmthings:uhv_huge_item_import_bus,§4UHV§r巨型输入总线,1,0,False,,0,0
+gtmthings:uhv_huge_output_dual_hatch,§4UHV§r巨型输出总成,1,0,False,,0,0
+gtmthings:uiv_1024a_wireless_laser_source_hatch,1024安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_1024a_wireless_laser_target_hatch,1024安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_1048576a_wireless_laser_source_hatch,1048576安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_1048576a_wireless_laser_target_hatch,1048576安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_16384a_wireless_laser_source_hatch,16384安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_16384a_wireless_laser_target_hatch,16384安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_16777216a_wireless_laser_source_hatch,16777216安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_16777216a_wireless_laser_target_hatch,16777216安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_16a_wireless_energy_input_hatch,16安§2UIV§r无线能源仓,1,0,False,,0,0
+gtmthings:uiv_16a_wireless_energy_output_hatch,16安§2UIV§r无线动力仓,1,0,False,,0,0
+gtmthings:uiv_256a_wireless_laser_source_hatch,256安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_256a_wireless_laser_target_hatch,256安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_262144a_wireless_laser_source_hatch,262144安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_262144a_wireless_laser_target_hatch,262144安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_2a_wireless_energy_input_hatch,§2UIV§r无线能源仓,1,0,False,,0,0
+gtmthings:uiv_2a_wireless_energy_output_hatch,§2UIV§r无线动力仓,1,0,False,,0,0
+gtmthings:uiv_4096a_wireless_laser_source_hatch,4096安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_4096a_wireless_laser_target_hatch,4096安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_4194304a_wireless_laser_source_hatch,4194304安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_4194304a_wireless_laser_target_hatch,4194304安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_4a_wireless_energy_input_hatch,4安§2UIV§r无线能源仓,1,0,False,,0,0
+gtmthings:uiv_4a_wireless_energy_output_hatch,4安§2UIV§r无线动力仓,1,0,False,,0,0
+gtmthings:uiv_64a_wireless_energy_input_hatch,64安§2UIV§r无线能源仓,1,0,False,,0,0
+gtmthings:uiv_64a_wireless_energy_output_hatch,64安§2UIV§r无线动力仓,1,0,False,,0,0
+gtmthings:uiv_65536a_wireless_laser_source_hatch,65536安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_65536a_wireless_laser_target_hatch,65536安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_67108863a_wireless_laser_source_hatch,67108863安§2UIV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uiv_67108864a_wireless_laser_target_hatch,67108864安§2UIV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uiv_huge_dual_hatch,§2UIV§r巨型输入总成,1,0,False,,0,0
+gtmthings:uiv_huge_item_export_bus,§2UIV§r巨型输出总线,1,0,False,,0,0
+gtmthings:uiv_huge_item_import_bus,§2UIV§r巨型输入总线,1,0,False,,0,0
+gtmthings:uiv_huge_output_dual_hatch,§2UIV§r巨型输出总成,1,0,False,,0,0
+gtmthings:ulv_huge_item_export_bus,§8ULV§r巨型输出总线,1,0,False,,0,0
+gtmthings:ulv_huge_item_import_bus,§8ULV§r巨型输入总线,1,0,False,,0,0
+gtmthings:uv_1024a_wireless_laser_source_hatch,1024安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_1024a_wireless_laser_target_hatch,1024安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_1048576a_wireless_laser_source_hatch,1048576安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_1048576a_wireless_laser_target_hatch,1048576安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_16384a_wireless_laser_source_hatch,16384安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_16384a_wireless_laser_target_hatch,16384安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_16777216a_wireless_laser_source_hatch,16777216安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_16777216a_wireless_laser_target_hatch,16777216安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_16a_wireless_energy_input_hatch,16安§3UV§r无线能源仓,1,0,False,,0,0
+gtmthings:uv_16a_wireless_energy_output_hatch,16安§3UV§r无线动力仓,1,0,False,,0,0
+gtmthings:uv_256a_wireless_laser_source_hatch,256安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_256a_wireless_laser_target_hatch,256安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_262144a_wireless_laser_source_hatch,262144安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_262144a_wireless_laser_target_hatch,262144安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_2a_wireless_energy_input_hatch,§3UV§r无线能源仓,1,0,False,,0,0
+gtmthings:uv_2a_wireless_energy_output_hatch,§3UV§r无线动力仓,1,0,False,,0,0
+gtmthings:uv_4096a_wireless_laser_source_hatch,4096安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_4096a_wireless_laser_target_hatch,4096安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_4194304a_wireless_laser_source_hatch,4194304安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_4194304a_wireless_laser_target_hatch,4194304安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_4a_wireless_energy_input_hatch,4安§3UV§r无线能源仓,1,0,False,,0,0
+gtmthings:uv_4a_wireless_energy_output_hatch,4安§3UV§r无线动力仓,1,0,False,,0,0
+gtmthings:uv_64a_wireless_energy_input_hatch,64安§3UV§r无线能源仓,1,0,False,,0,0
+gtmthings:uv_64a_wireless_energy_output_hatch,64安§3UV§r无线动力仓,1,0,False,,0,0
+gtmthings:uv_65536a_wireless_laser_source_hatch,65536安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_65536a_wireless_laser_target_hatch,65536安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_67108863a_wireless_laser_source_hatch,67108863安§3UV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uv_67108864a_wireless_laser_target_hatch,67108864安§3UV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uv_huge_dual_hatch,§3UV§r巨型输入总成,1,0,False,,0,0
+gtmthings:uv_huge_item_export_bus,§3UV§r巨型输出总线,1,0,False,,0,0
+gtmthings:uv_huge_item_import_bus,§3UV§r巨型输入总线,1,0,False,,0,0
+gtmthings:uv_huge_output_dual_hatch,§3UV§r巨型输出总成,1,0,False,,0,0
+gtmthings:uxv_1024a_wireless_laser_source_hatch,1024安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_1024a_wireless_laser_target_hatch,1024安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_1048576a_wireless_laser_source_hatch,1048576安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_1048576a_wireless_laser_target_hatch,1048576安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_16384a_wireless_laser_source_hatch,16384安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_16384a_wireless_laser_target_hatch,16384安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_16777216a_wireless_laser_source_hatch,16777216安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_16777216a_wireless_laser_target_hatch,16777216安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_16a_wireless_energy_input_hatch,16安§eUXV§r无线能源仓,1,0,False,,0,0
+gtmthings:uxv_16a_wireless_energy_output_hatch,16安§eUXV§r无线动力仓,1,0,False,,0,0
+gtmthings:uxv_256a_wireless_laser_source_hatch,256安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_256a_wireless_laser_target_hatch,256安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_262144a_wireless_laser_source_hatch,262144安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_262144a_wireless_laser_target_hatch,262144安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_2a_wireless_energy_input_hatch,§eUXV§r无线能源仓,1,0,False,,0,0
+gtmthings:uxv_2a_wireless_energy_output_hatch,§eUXV§r无线动力仓,1,0,False,,0,0
+gtmthings:uxv_4096a_wireless_laser_source_hatch,4096安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_4096a_wireless_laser_target_hatch,4096安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_4194304a_wireless_laser_source_hatch,4194304安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_4194304a_wireless_laser_target_hatch,4194304安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_4a_wireless_energy_input_hatch,4安§eUXV§r无线能源仓,1,0,False,,0,0
+gtmthings:uxv_4a_wireless_energy_output_hatch,4安§eUXV§r无线动力仓,1,0,False,,0,0
+gtmthings:uxv_64a_wireless_energy_input_hatch,64安§eUXV§r无线能源仓,1,0,False,,0,0
+gtmthings:uxv_64a_wireless_energy_output_hatch,64安§eUXV§r无线动力仓,1,0,False,,0,0
+gtmthings:uxv_65536a_wireless_laser_source_hatch,65536安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_65536a_wireless_laser_target_hatch,65536安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_67108863a_wireless_laser_source_hatch,67108863安§eUXV§r无线激光源仓,1,0,False,,0,0
+gtmthings:uxv_67108864a_wireless_laser_target_hatch,67108864安§eUXV§r无线激光靶仓,1,0,False,,0,0
+gtmthings:uxv_huge_dual_hatch,§eUXV§r巨型输入总成,1,0,False,,0,0
+gtmthings:uxv_huge_item_export_bus,§eUXV§r巨型输出总线,1,0,False,,0,0
+gtmthings:uxv_huge_item_import_bus,§eUXV§r巨型输入总线,1,0,False,,0,0
+gtmthings:uxv_huge_output_dual_hatch,§eUXV§r巨型输出总成,1,0,False,,0,0
+gtmthings:wireless_computation_receiver_hatch,无线算力数据靶仓,1,0,False,,0,0
+gtmthings:wireless_computation_transmitter_hatch,无线算力数据源仓,1,0,False,,0,0
+gtmthings:wireless_energy_interface,无线能源接口,1,0,False,,0,0
+gtmthings:wireless_energy_monitor,无线能源监视器,1,0,False,,0,0
+gtmthings:zpm_1024a_wireless_laser_source_hatch,1024安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_1024a_wireless_laser_target_hatch,1024安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_1048576a_wireless_laser_source_hatch,1048576安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_1048576a_wireless_laser_target_hatch,1048576安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_16384a_wireless_laser_source_hatch,16384安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_16384a_wireless_laser_target_hatch,16384安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_16777216a_wireless_laser_source_hatch,16777216安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_16777216a_wireless_laser_target_hatch,16777216安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_16a_wireless_energy_input_hatch,16安§cZPM§r无线能源仓,1,0,False,,0,0
+gtmthings:zpm_16a_wireless_energy_output_hatch,16安§cZPM§r无线动力仓,1,0,False,,0,0
+gtmthings:zpm_256a_wireless_laser_source_hatch,256安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_256a_wireless_laser_target_hatch,256安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_262144a_wireless_laser_source_hatch,262144安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_262144a_wireless_laser_target_hatch,262144安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_2a_wireless_energy_input_hatch,§cZPM§r无线能源仓,1,0,False,,0,0
+gtmthings:zpm_2a_wireless_energy_output_hatch,§cZPM§r无线动力仓,1,0,False,,0,0
+gtmthings:zpm_4096a_wireless_laser_source_hatch,4096安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_4096a_wireless_laser_target_hatch,4096安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_4194304a_wireless_laser_source_hatch,4194304安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_4194304a_wireless_laser_target_hatch,4194304安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_4a_wireless_energy_input_hatch,4安§cZPM§r无线能源仓,1,0,False,,0,0
+gtmthings:zpm_4a_wireless_energy_output_hatch,4安§cZPM§r无线动力仓,1,0,False,,0,0
+gtmthings:zpm_64a_wireless_energy_input_hatch,64安§cZPM§r无线能源仓,1,0,False,,0,0
+gtmthings:zpm_64a_wireless_energy_output_hatch,64安§cZPM§r无线动力仓,1,0,False,,0,0
+gtmthings:zpm_65536a_wireless_laser_source_hatch,65536安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_65536a_wireless_laser_target_hatch,65536安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_67108863a_wireless_laser_source_hatch,67108863安§cZPM§r无线激光源仓,1,0,False,,0,0
+gtmthings:zpm_67108864a_wireless_laser_target_hatch,67108864安§cZPM§r无线激光靶仓,1,0,False,,0,0
+gtmthings:zpm_huge_dual_hatch,§cZPM§r巨型输入总成,1,0,False,,0,0
+gtmthings:zpm_huge_item_export_bus,§cZPM§r巨型输出总线,1,0,False,,0,0
+gtmthings:zpm_huge_item_import_bus,§cZPM§r巨型输入总线,1,0,False,,0,0
+gtmthings:zpm_huge_output_dual_hatch,§cZPM§r巨型输出总成,1,0,False,,0,0

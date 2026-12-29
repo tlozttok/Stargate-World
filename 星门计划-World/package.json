@@ -1,0 +1,13 @@
+{
+  "name": "stargate-world",
+  "version": "0.1.0",
+  "private": true,
+  "description": "星门计划独立 World 模拟内核",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/world.test.js && node test/game.test.js",
+    "example": "node examples/iron-doors.js",
+    "example:direct": "node examples/direct-battery.js"
+  }
+}

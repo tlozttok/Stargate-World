@@ -1,0 +1,14 @@
+Compiled from "IntCircuitIngredientMixin.java"
+public class com.gtladd.gtladditions.mixin.gtceu.api.recipe.ingredient.IntCircuitIngredientMixin {
+  public com.gtladd.gtladditions.mixin.gtceu.api.recipe.ingredient.IntCircuitIngredientMixin();
+    Code:
+       0: aload_0
+       1: invokespecial #12                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public com.gregtechceu.gtceu.api.recipe.ingredient.IntCircuitIngredient copy();
+    Code:
+       0: aload_0
+       1: checkcast     #21                 // class com/gregtechceu/gtceu/api/recipe/ingredient/IntCircuitIngredient
+       4: areturn
+}

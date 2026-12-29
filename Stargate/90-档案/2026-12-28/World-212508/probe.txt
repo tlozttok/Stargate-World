@@ -1,0 +1,10 @@
+const {World}=require('./src/index.js');
+for(const reverse of [false,true]){
+let w=new World();
+const ids=[0,1,2].map(plotX=>w.addContainer(w.addSite({machineCapacity:2,plotX,plotZ:0}),{slots:4}).id);
+w.storages.get(ids[0]).add('item','minecraft:iron_ingot',10n);
+for(const i of (reverse?[1,0]:[0,1]))console.log('cost',w.addPipe(ids[i],ids[i+1]).cost);
+w=World.restore(JSON.parse(JSON.stringify(w.snapshot())));
+for(let tick=1;tick<=2;tick++){w.step();console.log({reverse,tick,counts:ids.map(id=>w.storages.get(id).total())})}
+}
+

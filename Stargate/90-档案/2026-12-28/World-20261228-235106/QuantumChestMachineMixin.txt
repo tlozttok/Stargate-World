@@ -1,0 +1,332 @@
+Compiled from "QuantumChestMachineMixin.java"
+public abstract class org.gtlcore.gtlcore.mixin.gtm.machine.QuantumChestMachineMixin extends com.gregtechceu.gtceu.api.machine.TieredMachine implements org.gtlcore.gtlcore.common.machine.trait.QuantumChestLongStorage {
+  private static final java.lang.String GTLCORE_LONG_AMOUNT_NBT;
+
+  private static final long GTLCORE_BASE_CAPACITY;
+
+  private static final int GTLCORE_STORAGE_SLOT;
+
+  private long gtlcore$storedAmount;
+
+  protected com.gregtechceu.gtceu.api.machine.trait.NotifiableItemStackHandler cache;
+
+  protected net.minecraft.world.item.ItemStack stored;
+
+  public org.gtlcore.gtlcore.mixin.gtm.machine.QuantumChestMachineMixin(com.gregtechceu.gtceu.api.machine.IMachineBlockEntity, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #43                 // Method com/gregtechceu/gtceu/api/machine/TieredMachine."<init>":(Lcom/gregtechceu/gtceu/api/machine/IMachineBlockEntity;I)V
+       6: aload_0
+       7: ldc2_w        #44                 // long -1l
+      10: putfield      #47                 // Field gtlcore$storedAmount:J
+      13: return
+
+  protected com.gregtechceu.gtceu.api.machine.trait.NotifiableItemStackHandler createCacheItemHandler(java.lang.Object...);
+    Code:
+       0: new           #56                 // class org/gtlcore/gtlcore/common/machine/trait/FixedQuantumChestHandler
+       3: dup
+       4: aload_0
+       5: checkcast     #58                 // class com/gregtechceu/gtceu/common/machine/storage/QuantumChestMachine
+       8: invokespecial #61                 // Method org/gtlcore/gtlcore/common/machine/trait/FixedQuantumChestHandler."<init>":(Lcom/gregtechceu/gtceu/common/machine/storage/QuantumChestMachine;)V
+      11: areturn
+
+  public void loadCustomPersistedData(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #68                 // Method com/gregtechceu/gtceu/api/machine/TieredMachine.loadCustomPersistedData:(Lnet/minecraft/nbt/CompoundTag;)V
+       5: aload_0
+       6: checkcast     #70                 // class org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor
+       9: astore_2
+      10: aload_1
+      11: ldc           #19                 // String GTLCoreLongStoredAmount
+      13: invokevirtual #76                 // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+      16: ifeq          36
+      19: aload_0
+      20: lconst_0
+      21: aload_1
+      22: ldc           #19                 // String GTLCoreLongStoredAmount
+      24: invokevirtual #80                 // Method net/minecraft/nbt/CompoundTag.m_128454_:(Ljava/lang/String;)J
+      27: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+      30: putfield      #47                 // Field gtlcore$storedAmount:J
+      33: goto          105
+      36: aload_0
+      37: getfield      #47                 // Field gtlcore$storedAmount:J
+      40: lconst_0
+      41: lcmp
+      42: ifge          105
+      45: lconst_0
+      46: aload_2
+      47: invokeinterface #90,  1           // InterfaceMethod org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor.gtlcore$getItemsStoredInside:()I
+      52: i2l
+      53: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+      56: lstore_3
+      57: lload_3
+      58: aload_0
+      59: getfield      #92                 // Field cache:Lcom/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler;
+      62: getfield      #98                 // Field com/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler.storage:Lcom/lowdragmc/lowdraglib/misc/ItemStackTransfer;
+      65: iconst_0
+      66: invokevirtual #104                // Method com/lowdragmc/lowdraglib/misc/ItemStackTransfer.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+      69: invokevirtual #109                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+      72: i2l
+      73: ladd
+      74: lstore_3
+      75: lload_3
+      76: lconst_0
+      77: lcmp
+      78: ifne          93
+      81: lconst_0
+      82: aload_2
+      83: invokeinterface #112,  1          // InterfaceMethod org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor.gtlcore$getStoredAmount:()I
+      88: i2l
+      89: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+      92: lstore_3
+      93: aload_0
+      94: aload_0
+      95: invokevirtual #116                // Method gtlcore$getStorageCapacity:()J
+      98: lload_3
+      99: invokestatic  #119                // Method java/lang/Math.min:(JJ)J
+     102: putfield      #47                 // Field gtlcore$storedAmount:J
+     105: aload_0
+     106: getfield      #92                 // Field cache:Lcom/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler;
+     109: getfield      #98                 // Field com/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler.storage:Lcom/lowdragmc/lowdraglib/misc/ItemStackTransfer;
+     112: iconst_0
+     113: invokevirtual #104                // Method com/lowdragmc/lowdraglib/misc/ItemStackTransfer.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+     116: astore_3
+     117: aload_3
+     118: invokevirtual #123                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+     121: ifeq          151
+     124: aload_0
+     125: getfield      #47                 // Field gtlcore$storedAmount:J
+     128: lconst_0
+     129: lcmp
+     130: ifle          151
+     133: aload_0
+     134: getfield      #125                // Field stored:Lnet/minecraft/world/item/ItemStack;
+     137: invokevirtual #123                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+     140: ifne          151
+     143: aload_0
+     144: getfield      #125                // Field stored:Lnet/minecraft/world/item/ItemStack;
+     147: invokevirtual #129                // Method net/minecraft/world/item/ItemStack.m_41777_:()Lnet/minecraft/world/item/ItemStack;
+     150: astore_3
+     151: aload_3
+     152: invokevirtual #123                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+     155: ifne          193
+     158: aload_3
+     159: invokevirtual #129                // Method net/minecraft/world/item/ItemStack.m_41777_:()Lnet/minecraft/world/item/ItemStack;
+     162: astore_3
+     163: aload_3
+     164: iconst_1
+     165: invokevirtual #133                // Method net/minecraft/world/item/ItemStack.m_41764_:(I)V
+     168: aload_0
+     169: getfield      #92                 // Field cache:Lcom/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler;
+     172: getfield      #98                 // Field com/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler.storage:Lcom/lowdragmc/lowdraglib/misc/ItemStackTransfer;
+     175: checkcast     #135                // class org/gtlcore/gtlcore/api/machine/trait/IDirectItemStackTransfer
+     178: iconst_0
+     179: aload_3
+     180: invokeinterface #139,  3          // InterfaceMethod org/gtlcore/gtlcore/api/machine/trait/IDirectItemStackTransfer.gtlcore$setStackWithoutNotify:(ILnet/minecraft/world/item/ItemStack;)V
+     185: aload_0
+     186: aload_3
+     187: invokevirtual #129                // Method net/minecraft/world/item/ItemStack.m_41777_:()Lnet/minecraft/world/item/ItemStack;
+     190: putfield      #125                // Field stored:Lnet/minecraft/world/item/ItemStack;
+     193: aload_0
+     194: getfield      #47                 // Field gtlcore$storedAmount:J
+     197: lconst_0
+     198: lcmp
+     199: ifne          228
+     202: aload_0
+     203: getfield      #92                 // Field cache:Lcom/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler;
+     206: getfield      #98                 // Field com/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler.storage:Lcom/lowdragmc/lowdraglib/misc/ItemStackTransfer;
+     209: checkcast     #135                // class org/gtlcore/gtlcore/api/machine/trait/IDirectItemStackTransfer
+     212: iconst_0
+     213: getstatic     #142                // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+     216: invokeinterface #139,  3          // InterfaceMethod org/gtlcore/gtlcore/api/machine/trait/IDirectItemStackTransfer.gtlcore$setStackWithoutNotify:(ILnet/minecraft/world/item/ItemStack;)V
+     221: aload_0
+     222: getstatic     #142                // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+     225: putfield      #125                // Field stored:Lnet/minecraft/world/item/ItemStack;
+     228: aload_0
+     229: invokevirtual #146                // Method gtlcore$mirrorLegacyAmount:()V
+     232: return
+
+  public void saveCustomPersistedData(net.minecraft.nbt.CompoundTag, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #156                // Method com/gregtechceu/gtceu/api/machine/TieredMachine.saveCustomPersistedData:(Lnet/minecraft/nbt/CompoundTag;Z)V
+       6: aload_1
+       7: ldc           #19                 // String GTLCoreLongStoredAmount
+       9: lconst_0
+      10: aload_0
+      11: getfield      #47                 // Field gtlcore$storedAmount:J
+      14: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+      17: invokevirtual #160                // Method net/minecraft/nbt/CompoundTag.m_128356_:(Ljava/lang/String;J)V
+      20: return
+
+  private void gtlcore$useLongAmountInGui(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<com.lowdragmc.lowdraglib.gui.widget.Widget>);
+    Code:
+       0: aload_1
+       1: invokevirtual #179                // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable.getReturnValue:()Ljava/lang/Object;
+       4: astore_3
+       5: aload_3
+       6: instanceof    #181                // class com/lowdragmc/lowdraglib/gui/widget/WidgetGroup
+       9: ifeq          20
+      12: aload_3
+      13: checkcast     #181                // class com/lowdragmc/lowdraglib/gui/widget/WidgetGroup
+      16: astore_2
+      17: goto          21
+      20: return
+      21: aload_2
+      22: ldc           #183                // class com/lowdragmc/lowdraglib/gui/widget/LabelWidget
+      24: invokevirtual #187                // Method com/lowdragmc/lowdraglib/gui/widget/WidgetGroup.getWidgetsByType:(Ljava/lang/Class;)Ljava/util/List;
+      27: astore_3
+      28: aload_3
+      29: invokeinterface #192,  1          // InterfaceMethod java/util/List.size:()I
+      34: iconst_1
+      35: if_icmple     57
+      38: aload_3
+      39: iconst_1
+      40: invokeinterface #196,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      45: checkcast     #183                // class com/lowdragmc/lowdraglib/gui/widget/LabelWidget
+      48: aload_0
+      49: invokedynamic #213,  0            // InvokeDynamic #0:get:(Lorg/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineMixin;)Ljava/util/function/Supplier;
+      54: invokevirtual #217                // Method com/lowdragmc/lowdraglib/gui/widget/LabelWidget.setTextSupplier:(Ljava/util/function/Supplier;)V
+      57: return
+
+  public net.minecraft.world.item.ItemStack gtlcore$getStoredStack();
+    Code:
+       0: aload_0
+       1: getfield      #92                 // Field cache:Lcom/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler;
+       4: getfield      #98                 // Field com/gregtechceu/gtceu/api/machine/trait/NotifiableItemStackHandler.storage:Lcom/lowdragmc/lowdraglib/misc/ItemStackTransfer;
+       7: iconst_0
+       8: invokevirtual #104                // Method com/lowdragmc/lowdraglib/misc/ItemStackTransfer.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+      11: astore_1
+      12: aload_1
+      13: invokevirtual #123                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+      16: ifne          28
+      19: aload_0
+      20: invokevirtual #227                // Method gtlcore$getStoredAmount:()J
+      23: lconst_0
+      24: lcmp
+      25: ifgt          32
+      28: getstatic     #142                // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+      31: areturn
+      32: aload_1
+      33: invokevirtual #129                // Method net/minecraft/world/item/ItemStack.m_41777_:()Lnet/minecraft/world/item/ItemStack;
+      36: astore_1
+      37: aload_1
+      38: iconst_1
+      39: invokevirtual #133                // Method net/minecraft/world/item/ItemStack.m_41764_:(I)V
+      42: aload_1
+      43: areturn
+
+  public long gtlcore$getStoredAmount();
+    Code:
+       0: lconst_0
+       1: aload_0
+       2: getfield      #47                 // Field gtlcore$storedAmount:J
+       5: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+       8: lreturn
+
+  public long gtlcore$getStorageCapacity();
+    Code:
+       0: aload_0
+       1: invokevirtual #230                // Method getTier:()I
+       4: istore_1
+       5: iload_1
+       6: bipush        14
+       8: if_icmplt     15
+      11: ldc2_w        #231                // long 9223372036854775807l
+      14: lreturn
+      15: ldc2_w        #23                 // long 4000000l
+      18: lconst_1
+      19: iconst_0
+      20: iload_1
+      21: iconst_1
+      22: isub
+      23: invokestatic  #235                // Method java/lang/Math.max:(II)I
+      26: lshl
+      27: lmul
+      28: lreturn
+
+  public void gtlcore$setStoredAmount(long);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokevirtual #116                // Method gtlcore$getStorageCapacity:()J
+       5: lconst_0
+       6: lload_1
+       7: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+      10: invokestatic  #119                // Method java/lang/Math.min:(JJ)J
+      13: putfield      #47                 // Field gtlcore$storedAmount:J
+      16: aload_0
+      17: invokevirtual #146                // Method gtlcore$mirrorLegacyAmount:()V
+      20: return
+
+  public void gtlcore$changeStoredAmount(long);
+    Code:
+       0: aload_0
+       1: invokevirtual #227                // Method gtlcore$getStoredAmount:()J
+       4: lstore_3
+       5: lload_1
+       6: lconst_0
+       7: lcmp
+       8: ifle          33
+      11: lload_3
+      12: aload_0
+      13: invokevirtual #116                // Method gtlcore$getStorageCapacity:()J
+      16: lload_1
+      17: lsub
+      18: lcmp
+      19: ifle          33
+      22: aload_0
+      23: aload_0
+      24: invokevirtual #116                // Method gtlcore$getStorageCapacity:()J
+      27: invokevirtual #241                // Method gtlcore$setStoredAmount:(J)V
+      30: goto          40
+      33: aload_0
+      34: lload_3
+      35: lload_1
+      36: ladd
+      37: invokevirtual #241                // Method gtlcore$setStoredAmount:(J)V
+      40: return
+
+  public void gtlcore$markStorageChanged();
+    Code:
+       0: aload_0
+       1: checkcast     #58                 // class com/gregtechceu/gtceu/common/machine/storage/QuantumChestMachine
+       4: astore_1
+       5: aload_1
+       6: invokevirtual #246                // Method com/gregtechceu/gtceu/common/machine/storage/QuantumChestMachine.markDirty:()V
+       9: aload_1
+      10: invokevirtual #249                // Method com/gregtechceu/gtceu/common/machine/storage/QuantumChestMachine.notifyBlockUpdate:()V
+      13: return
+
+  private void gtlcore$mirrorLegacyAmount();
+    Code:
+       0: aload_0
+       1: checkcast     #70                 // class org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor
+       4: astore_1
+       5: aload_1
+       6: iconst_0
+       7: invokeinterface #253,  2          // InterfaceMethod org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor.gtlcore$setItemsStoredInside:(I)V
+      12: aload_1
+      13: ldc2_w        #254                // long 2147483647l
+      16: aload_0
+      17: invokevirtual #227                // Method gtlcore$getStoredAmount:()J
+      20: invokestatic  #119                // Method java/lang/Math.min:(JJ)J
+      23: l2i
+      24: invokeinterface #257,  2          // InterfaceMethod org/gtlcore/gtlcore/mixin/gtm/machine/QuantumChestMachineAccessor.gtlcore$setStoredAmount:(I)V
+      29: return
+
+  private java.lang.String lambda$gtlcore$useLongAmountInGui$0();
+    Code:
+       0: lconst_0
+       1: aload_0
+       2: getfield      #47                 // Field gtlcore$storedAmount:J
+       5: invokestatic  #86                 // Method java/lang/Math.max:(JJ)J
+       8: invokestatic  #263                // Method com/gregtechceu/gtceu/utils/FormattingUtil.formatNumbers:(J)Ljava/lang/String;
+      11: areturn
+}

@@ -1,0 +1,11 @@
+**/save/
+**/node_modules/
+**/.env*
+*.sqlite*
+*.jar
+*.zip
+*.log
+*.key
+*.pem
+/data/
+/work/

@@ -1,0 +1,4085 @@
+{
+  "schema": 1,
+  "snapshot": "snapshot-12110347055781877730",
+  "pack": null,
+  "mods": {
+    "ad_astra": "1.15.20",
+    "ad_astra_rocketed": "1.0.5",
+    "ae2": "15.4.10",
+    "ae2ct": "1.20.1-1.1.1",
+    "ae2wtlib": "15.3.3-forge",
+    "aef": "1.0",
+    "architectury": "9.2.14",
+    "avaritia": "1.3.8.3",
+    "botarium": "2.3.4",
+    "buildinggadgets2": "1.0.8",
+    "chloride": "1.8.1",
+    "cloth_config": "11.1.136",
+    "configuration": "2.2.0",
+    "constructionwand": "1.20.1-2.11",
+    "curios": "5.14.1+1.20.1",
+    "embeddium": "0.3.31+mc1.20.1",
+    "embeddium_extra": "0.5.4.4+mc1.20.1-build.131",
+    "expatternprovider": "1.20-1.4.19-forge",
+    "fastbench": "8.0.4",
+    "fastfurnace": "8.0.2",
+    "fastleafdecay": "32",
+    "fastsuite": "5.1.2",
+    "ferritecore": "6.0.1",
+    "forge": "47.4.16",
+    "framedblocks": "9.4.3",
+    "ftbbackups2": "1.0.23",
+    "ftbchunks": "2001.3.8",
+    "ftbessentials": "2001.2.4",
+    "ftblibrary": "2001.2.13",
+    "ftbquests": "2001.4.22",
+    "ftbteams": "2001.3.2",
+    "ftbultimine": "2001.1.8",
+    "ftbxmodcompat": "2.1.3",
+    "glodium": "1.20-1.5-forge",
+    "gpumemleakfix": "1.20.1-1.8",
+    "gtceu": "1.4.4",
+    "gtladditions": "3.3-fix16",
+    "gtlcore": "1.2.3.4",
+    "gtlindustrial": "1.1.0",
+    "gtlstaged": "0.2.0",
+    "gtmthings": "1.3.5.b",
+    "gtveinhud": "1.1.0",
+    "guideme": "20.1.15",
+    "imblocker": "5.6.2.1",
+    "invtweaks": "1.2.2",
+    "jade": "11.13.3+forge",
+    "jecharacters": "4.6.9",
+    "jei": "15.49.0.200",
+    "jeiintegration": "10.0.0",
+    "jeresources": "1.4.0.247",
+    "kotlinforforge": "4.12.0",
+    "kubejs": "2001.6.5-build.26",
+    "laserio": "1.5.1",
+    "ldlib": "1.0.33.b",
+    "libx": "1.20.1-5.0.14",
+    "mae2": "1.6.1",
+    "merequester": "1.20.1-1.1.5",
+    "minecraft": "1.20.1",
+    "modernfix": "5.27.72+mc1.20.1",
+    "modernui": "3.12.0.1",
+    "mousetweaks": "2.25.1",
+    "oculus": "1.8.0",
+    "packetfixer": "2.0.0",
+    "packmenu": "6.1.2",
+    "pipez": "1.20.1-1.2.26",
+    "placebo": "8.6.3",
+    "polylib": "2000.0.3-build.143",
+    "radium": "0.12.4+git.26c9d8e",
+    "resourcefulconfig": "2.1.3",
+    "resourcefullib": "2.1.29",
+    "rhino": "2001.2.3-build.10",
+    "rubidium": "0.7.1",
+    "shrink": "1.4.5",
+    "skyblockbuilder": "1.20.1-5.1.33",
+    "sophisticatedbackpacks": "3.24.65.2073",
+    "sophisticatedcore": "1.3.79.2250",
+    "sophisticatedstorage": "1.4.79.2078",
+    "toolbelt": "1.20.03",
+    "travelanchors": "1.20.1-5.0.1",
+    "usclb": "1.20.1-0.0.26",
+    "wildcard_pattern": "0.2.1-gtl",
+    "xaerolib": "1.7.1",
+    "xaerominimap": "26.4.2",
+    "xaeroworldmap": "1.44.2"
+  },
+  "tiers": [
+    "ULV",
+    "LV",
+    "MV",
+    "HV",
+    "EV",
+    "IV",
+    "LuV",
+    "ZPM",
+    "UV",
+    "UHV",
+    "UEV",
+    "UIV",
+    "UXV",
+    "OpV",
+    "MAX"
+  ],
+  "voltages": [
+    8,
+    32,
+    128,
+    512,
+    2048,
+    8192,
+    32768,
+    131072,
+    524288,
+    2097152,
+    8388608,
+    33554432,
+    134217728,
+    536870912,
+    2147483648
+  ],
+  "recipeVoltages": [
+    7,
+    30,
+    120,
+    480,
+    1920,
+    7680,
+    30720,
+    122880,
+    491520,
+    1966080,
+    7864320,
+    31457280,
+    125829120,
+    503316480,
+    2013265920
+  ],
+  "items": {
+    "gtceu:iron_dust": {
+      "stack": 64,
+      "name": "铁粉"
+    },
+    "gtceu:iron_plate": {
+      "stack": 64,
+      "name": "铁板"
+    },
+    "gtceu:lv_battery_buffer_4x": {
+      "stack": 64,
+      "name": "4x低压电池箱（LV）"
+    },
+    "minecraft:acacia_log": {
+      "stack": 64,
+      "name": "金合欢原木"
+    },
+    "minecraft:acacia_planks": {
+      "stack": 64,
+      "name": "金合欢木板"
+    },
+    "minecraft:acacia_wood": {
+      "stack": 64,
+      "name": "金合欢木"
+    },
+    "minecraft:iron_door": {
+      "stack": 64,
+      "name": "铁门"
+    },
+    "minecraft:iron_ingot": {
+      "stack": 64,
+      "name": "铁锭"
+    },
+    "minecraft:oak_log": {
+      "stack": 64,
+      "name": "橡木原木"
+    },
+    "minecraft:oak_planks": {
+      "stack": 64,
+      "name": "橡木木板"
+    },
+    "minecraft:oak_wood": {
+      "stack": 64,
+      "name": "橡木"
+    },
+    "minecraft:stripped_acacia_log": {
+      "stack": 64,
+      "name": "去皮金合欢原木"
+    },
+    "minecraft:stripped_acacia_wood": {
+      "stack": 64,
+      "name": "去皮金合欢木"
+    },
+    "minecraft:stripped_oak_log": {
+      "stack": 64,
+      "name": "去皮橡木原木"
+    },
+    "minecraft:stripped_oak_wood": {
+      "stack": 64,
+      "name": "去皮橡木"
+    },
+    "gtceu:lv_macerator": {
+      "stack": 64,
+      "name": "基础研磨机"
+    },
+    "gtceu:lv_bender": {
+      "stack": 64,
+      "name": "基础卷板机"
+    },
+    "gtceu:lv_assembler": {
+      "stack": 64,
+      "name": "基础组装机"
+    },
+    "gtceu:large_assembler": {
+      "stack": 64,
+      "name": "大型组装厂"
+    }
+  },
+  "itemTags": {
+    "forge:ingots/iron": [
+      "minecraft:iron_ingot"
+    ],
+    "forge:plates/iron": [
+      "gtceu:iron_plate"
+    ],
+    "minecraft:acacia_logs": [
+      "minecraft:acacia_log",
+      "minecraft:acacia_wood",
+      "minecraft:stripped_acacia_log",
+      "minecraft:stripped_acacia_wood"
+    ],
+    "minecraft:oak_logs": [
+      "minecraft:oak_log",
+      "minecraft:oak_wood",
+      "minecraft:stripped_oak_log",
+      "minecraft:stripped_oak_wood"
+    ]
+  },
+  "fluidTags": {},
+  "storageParts": [
+    {
+      "id": "gtmthings:lv_huge_dual_hatch",
+      "name": "LV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 1,
+      "itemSlots": 3,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:mv_huge_dual_hatch",
+      "name": "MV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 2,
+      "itemSlots": 5,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 2,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:hv_huge_dual_hatch",
+      "name": "HV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 3,
+      "itemSlots": 7,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 3,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:ev_huge_dual_hatch",
+      "name": "EV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 4,
+      "itemSlots": 9,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 4,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:iv_huge_dual_hatch",
+      "name": "IV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 5,
+      "itemSlots": 11,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 5,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:luv_huge_dual_hatch",
+      "name": "LuV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 6,
+      "itemSlots": 13,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 6,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:zpm_huge_dual_hatch",
+      "name": "ZPM巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 7,
+      "itemSlots": 15,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 7,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uv_huge_dual_hatch",
+      "name": "UV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 8,
+      "itemSlots": 17,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 8,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uhv_huge_dual_hatch",
+      "name": "UHV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 9,
+      "itemSlots": 19,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 9,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uev_huge_dual_hatch",
+      "name": "UEV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 10,
+      "itemSlots": 21,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 10,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uiv_huge_dual_hatch",
+      "name": "UIV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 11,
+      "itemSlots": 23,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 11,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uxv_huge_dual_hatch",
+      "name": "UXV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 12,
+      "itemSlots": 25,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 12,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:opv_huge_dual_hatch",
+      "name": "OpV巨型输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 13,
+      "itemSlots": 27,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 13,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:lv_dual_input_hatch",
+      "name": "LV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 1,
+      "itemSlots": 4,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 2,
+      "fluidCapacityPerCell": 32000
+    },
+    {
+      "id": "gtceu:mv_dual_input_hatch",
+      "name": "MV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 2,
+      "itemSlots": 9,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 3,
+      "fluidCapacityPerCell": 64000
+    },
+    {
+      "id": "gtceu:hv_dual_input_hatch",
+      "name": "HV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 3,
+      "itemSlots": 16,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 4,
+      "fluidCapacityPerCell": 128000
+    },
+    {
+      "id": "gtceu:ev_dual_input_hatch",
+      "name": "EV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 4,
+      "itemSlots": 25,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 5,
+      "fluidCapacityPerCell": 256000
+    },
+    {
+      "id": "gtceu:iv_dual_input_hatch",
+      "name": "IV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 5,
+      "itemSlots": 36,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 6,
+      "fluidCapacityPerCell": 512000
+    },
+    {
+      "id": "gtceu:luv_dual_input_hatch",
+      "name": "LuV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 6,
+      "itemSlots": 49,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 7,
+      "fluidCapacityPerCell": 1024000
+    },
+    {
+      "id": "gtceu:zpm_dual_input_hatch",
+      "name": "ZPM输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 7,
+      "itemSlots": 64,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 8,
+      "fluidCapacityPerCell": 2048000
+    },
+    {
+      "id": "gtceu:uv_dual_input_hatch",
+      "name": "UV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 8,
+      "itemSlots": 81,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 9,
+      "fluidCapacityPerCell": 4096000
+    },
+    {
+      "id": "gtceu:uhv_dual_input_hatch",
+      "name": "UHV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 9,
+      "itemSlots": 100,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 10,
+      "fluidCapacityPerCell": 8192000
+    },
+    {
+      "id": "gtceu:uev_dual_input_hatch",
+      "name": "UEV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 10,
+      "itemSlots": 121,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 11,
+      "fluidCapacityPerCell": 16384000
+    },
+    {
+      "id": "gtceu:uiv_dual_input_hatch",
+      "name": "UIV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 11,
+      "itemSlots": 144,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 12,
+      "fluidCapacityPerCell": 32768000
+    },
+    {
+      "id": "gtceu:uxv_dual_input_hatch",
+      "name": "UXV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 12,
+      "itemSlots": 169,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 13,
+      "fluidCapacityPerCell": 65536000
+    },
+    {
+      "id": "gtceu:opv_dual_input_hatch",
+      "name": "OpV输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 13,
+      "itemSlots": 196,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 14,
+      "fluidCapacityPerCell": 131072000
+    },
+    {
+      "id": "gtceu:max_dual_input_hatch",
+      "name": "MAX输入总成",
+      "kind": "dual_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 14,
+      "itemSlots": 225,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 15,
+      "fluidCapacityPerCell": 262144000
+    },
+    {
+      "id": "gtmthings:lv_huge_output_dual_hatch",
+      "name": "LV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 1,
+      "itemSlots": 3,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:mv_huge_output_dual_hatch",
+      "name": "MV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 2,
+      "itemSlots": 5,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 2,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:hv_huge_output_dual_hatch",
+      "name": "HV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 3,
+      "itemSlots": 7,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 3,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:ev_huge_output_dual_hatch",
+      "name": "EV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 4,
+      "itemSlots": 9,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 4,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:iv_huge_output_dual_hatch",
+      "name": "IV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 5,
+      "itemSlots": 11,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 5,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:luv_huge_output_dual_hatch",
+      "name": "LuV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 6,
+      "itemSlots": 13,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 6,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:zpm_huge_output_dual_hatch",
+      "name": "ZPM巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 7,
+      "itemSlots": 15,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 7,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uv_huge_output_dual_hatch",
+      "name": "UV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 8,
+      "itemSlots": 17,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 8,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uhv_huge_output_dual_hatch",
+      "name": "UHV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 9,
+      "itemSlots": 19,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 9,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uev_huge_output_dual_hatch",
+      "name": "UEV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 10,
+      "itemSlots": 21,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 10,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uiv_huge_output_dual_hatch",
+      "name": "UIV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 11,
+      "itemSlots": 23,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 11,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:uxv_huge_output_dual_hatch",
+      "name": "UXV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 12,
+      "itemSlots": 25,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 12,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtmthings:opv_huge_output_dual_hatch",
+      "name": "OpV巨型输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 13,
+      "itemSlots": 27,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": true,
+      "fluidCells": 13,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:lv_dual_output_hatch",
+      "name": "LV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 1,
+      "itemSlots": 4,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 2,
+      "fluidCapacityPerCell": 32000
+    },
+    {
+      "id": "gtceu:mv_dual_output_hatch",
+      "name": "MV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 2,
+      "itemSlots": 9,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 3,
+      "fluidCapacityPerCell": 64000
+    },
+    {
+      "id": "gtceu:hv_dual_output_hatch",
+      "name": "HV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 3,
+      "itemSlots": 16,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 4,
+      "fluidCapacityPerCell": 128000
+    },
+    {
+      "id": "gtceu:ev_dual_output_hatch",
+      "name": "EV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 4,
+      "itemSlots": 25,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 5,
+      "fluidCapacityPerCell": 256000
+    },
+    {
+      "id": "gtceu:iv_dual_output_hatch",
+      "name": "IV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 5,
+      "itemSlots": 36,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 6,
+      "fluidCapacityPerCell": 512000
+    },
+    {
+      "id": "gtceu:luv_dual_output_hatch",
+      "name": "LuV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 6,
+      "itemSlots": 49,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 7,
+      "fluidCapacityPerCell": 1024000
+    },
+    {
+      "id": "gtceu:zpm_dual_output_hatch",
+      "name": "ZPM输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 7,
+      "itemSlots": 64,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 8,
+      "fluidCapacityPerCell": 2048000
+    },
+    {
+      "id": "gtceu:uv_dual_output_hatch",
+      "name": "UV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 8,
+      "itemSlots": 81,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 9,
+      "fluidCapacityPerCell": 4096000
+    },
+    {
+      "id": "gtceu:uhv_dual_output_hatch",
+      "name": "UHV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 9,
+      "itemSlots": 100,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 10,
+      "fluidCapacityPerCell": 8192000
+    },
+    {
+      "id": "gtceu:uev_dual_output_hatch",
+      "name": "UEV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 10,
+      "itemSlots": 121,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 11,
+      "fluidCapacityPerCell": 16384000
+    },
+    {
+      "id": "gtceu:uiv_dual_output_hatch",
+      "name": "UIV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 11,
+      "itemSlots": 144,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 12,
+      "fluidCapacityPerCell": 32768000
+    },
+    {
+      "id": "gtceu:uxv_dual_output_hatch",
+      "name": "UXV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 12,
+      "itemSlots": 169,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 13,
+      "fluidCapacityPerCell": 65536000
+    },
+    {
+      "id": "gtceu:opv_dual_output_hatch",
+      "name": "OpV输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 13,
+      "itemSlots": 196,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 14,
+      "fluidCapacityPerCell": 131072000
+    },
+    {
+      "id": "gtceu:max_dual_output_hatch",
+      "name": "MAX输出总成",
+      "kind": "dual_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 14,
+      "itemSlots": 225,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 15,
+      "fluidCapacityPerCell": 262144000
+    },
+    {
+      "id": "gtceu:lv_huge_input_hatch",
+      "name": "LV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 1,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:mv_huge_input_hatch",
+      "name": "MV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 2,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 2,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:hv_huge_input_hatch",
+      "name": "HV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 3,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 3,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:ev_huge_input_hatch",
+      "name": "EV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 4,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 4,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:iv_huge_input_hatch",
+      "name": "IV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 5,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 5,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:luv_huge_input_hatch",
+      "name": "LuV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 6,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 6,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:zpm_huge_input_hatch",
+      "name": "ZPM巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 7,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 7,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uv_huge_input_hatch",
+      "name": "UV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 8,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 8,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uhv_huge_input_hatch",
+      "name": "UHV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 9,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 9,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uev_huge_input_hatch",
+      "name": "UEV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 10,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 10,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uiv_huge_input_hatch",
+      "name": "UIV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 11,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 11,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uxv_huge_input_hatch",
+      "name": "UXV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 12,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 12,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:opv_huge_input_hatch",
+      "name": "OpV巨型输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "huge",
+      "role": "input",
+      "tier": 13,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 13,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:ulv_input_hatch",
+      "name": "ULV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 0,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 8000
+    },
+    {
+      "id": "gtceu:lv_input_hatch",
+      "name": "LV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 1,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 16000
+    },
+    {
+      "id": "gtceu:mv_input_hatch",
+      "name": "MV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 2,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 32000
+    },
+    {
+      "id": "gtceu:hv_input_hatch",
+      "name": "HV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 3,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 64000
+    },
+    {
+      "id": "gtceu:ev_input_hatch",
+      "name": "EV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 4,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 128000
+    },
+    {
+      "id": "gtceu:iv_input_hatch",
+      "name": "IV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 5,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 256000
+    },
+    {
+      "id": "gtceu:luv_input_hatch",
+      "name": "LuV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 6,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 512000
+    },
+    {
+      "id": "gtceu:zpm_input_hatch",
+      "name": "ZPM输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 7,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 1024000
+    },
+    {
+      "id": "gtceu:uv_input_hatch",
+      "name": "UV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 8,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 2048000
+    },
+    {
+      "id": "gtceu:uhv_input_hatch",
+      "name": "UHV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 9,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 4096000
+    },
+    {
+      "id": "gtceu:uev_input_hatch",
+      "name": "UEV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 10,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 8192000
+    },
+    {
+      "id": "gtceu:uiv_input_hatch",
+      "name": "UIV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 11,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 16384000
+    },
+    {
+      "id": "gtceu:uxv_input_hatch",
+      "name": "UXV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 12,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 32768000
+    },
+    {
+      "id": "gtceu:opv_input_hatch",
+      "name": "OpV输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 13,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 65536000
+    },
+    {
+      "id": "gtceu:max_input_hatch",
+      "name": "MAX输入仓",
+      "kind": "fluid_input_hatch",
+      "variant": "normal",
+      "role": "input",
+      "tier": 14,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 131072000
+    },
+    {
+      "id": "gtceu:lv_huge_output_hatch",
+      "name": "LV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 1,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:mv_huge_output_hatch",
+      "name": "MV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 2,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 2,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:hv_huge_output_hatch",
+      "name": "HV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 3,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 3,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:ev_huge_output_hatch",
+      "name": "EV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 4,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 4,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:iv_huge_output_hatch",
+      "name": "IV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 5,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 5,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:luv_huge_output_hatch",
+      "name": "LuV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 6,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 6,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:zpm_huge_output_hatch",
+      "name": "ZPM巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 7,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 7,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uv_huge_output_hatch",
+      "name": "UV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 8,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 8,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uhv_huge_output_hatch",
+      "name": "UHV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 9,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 9,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uev_huge_output_hatch",
+      "name": "UEV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 10,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 10,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uiv_huge_output_hatch",
+      "name": "UIV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 11,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 11,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:uxv_huge_output_hatch",
+      "name": "UXV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 12,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 12,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:opv_huge_output_hatch",
+      "name": "OpV巨型输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "huge",
+      "role": "output",
+      "tier": 13,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 13,
+      "fluidCapacityPerCell": 2147483647
+    },
+    {
+      "id": "gtceu:ulv_output_hatch",
+      "name": "ULV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 0,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 8000
+    },
+    {
+      "id": "gtceu:lv_output_hatch",
+      "name": "LV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 1,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 16000
+    },
+    {
+      "id": "gtceu:mv_output_hatch",
+      "name": "MV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 2,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 32000
+    },
+    {
+      "id": "gtceu:hv_output_hatch",
+      "name": "HV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 3,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 64000
+    },
+    {
+      "id": "gtceu:ev_output_hatch",
+      "name": "EV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 4,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 128000
+    },
+    {
+      "id": "gtceu:iv_output_hatch",
+      "name": "IV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 5,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 256000
+    },
+    {
+      "id": "gtceu:luv_output_hatch",
+      "name": "LuV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 6,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 512000
+    },
+    {
+      "id": "gtceu:zpm_output_hatch",
+      "name": "ZPM输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 7,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 1024000
+    },
+    {
+      "id": "gtceu:uv_output_hatch",
+      "name": "UV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 8,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 2048000
+    },
+    {
+      "id": "gtceu:uhv_output_hatch",
+      "name": "UHV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 9,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 4096000
+    },
+    {
+      "id": "gtceu:uev_output_hatch",
+      "name": "UEV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 10,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 8192000
+    },
+    {
+      "id": "gtceu:uiv_output_hatch",
+      "name": "UIV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 11,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 16384000
+    },
+    {
+      "id": "gtceu:uxv_output_hatch",
+      "name": "UXV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 12,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 32768000
+    },
+    {
+      "id": "gtceu:opv_output_hatch",
+      "name": "OpV输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 13,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 65536000
+    },
+    {
+      "id": "gtceu:max_output_hatch",
+      "name": "MAX输出仓",
+      "kind": "fluid_output_hatch",
+      "variant": "normal",
+      "role": "output",
+      "tier": 14,
+      "itemSlots": 0,
+      "itemMode": null,
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 1,
+      "fluidCapacityPerCell": 131072000
+    },
+    {
+      "id": "gtmthings:ulv_huge_item_import_bus",
+      "name": "ULV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 0,
+      "itemSlots": 1,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:lv_huge_item_import_bus",
+      "name": "LV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 1,
+      "itemSlots": 3,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:mv_huge_item_import_bus",
+      "name": "MV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 2,
+      "itemSlots": 5,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:hv_huge_item_import_bus",
+      "name": "HV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 3,
+      "itemSlots": 7,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:ev_huge_item_import_bus",
+      "name": "EV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 4,
+      "itemSlots": 9,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:iv_huge_item_import_bus",
+      "name": "IV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 5,
+      "itemSlots": 11,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:luv_huge_item_import_bus",
+      "name": "LuV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 6,
+      "itemSlots": 13,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:zpm_huge_item_import_bus",
+      "name": "ZPM巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 7,
+      "itemSlots": 15,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uv_huge_item_import_bus",
+      "name": "UV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 8,
+      "itemSlots": 17,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uhv_huge_item_import_bus",
+      "name": "UHV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 9,
+      "itemSlots": 19,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uev_huge_item_import_bus",
+      "name": "UEV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 10,
+      "itemSlots": 21,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uiv_huge_item_import_bus",
+      "name": "UIV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 11,
+      "itemSlots": 23,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uxv_huge_item_import_bus",
+      "name": "UXV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 12,
+      "itemSlots": 25,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:opv_huge_item_import_bus",
+      "name": "OpV巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 13,
+      "itemSlots": 27,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:max_huge_item_import_bus",
+      "name": "MAX巨型输入总线",
+      "kind": "item_input_bus",
+      "variant": "huge",
+      "role": "input",
+      "tier": 14,
+      "itemSlots": 29,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:ulv_input_bus",
+      "name": "ULV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 0,
+      "itemSlots": 1,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:lv_input_bus",
+      "name": "LV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 1,
+      "itemSlots": 4,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:mv_input_bus",
+      "name": "MV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 2,
+      "itemSlots": 9,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:hv_input_bus",
+      "name": "HV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 3,
+      "itemSlots": 16,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:ev_input_bus",
+      "name": "EV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 4,
+      "itemSlots": 25,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:iv_input_bus",
+      "name": "IV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 5,
+      "itemSlots": 36,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:luv_input_bus",
+      "name": "LuV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 6,
+      "itemSlots": 49,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:zpm_input_bus",
+      "name": "ZPM输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 7,
+      "itemSlots": 64,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uv_input_bus",
+      "name": "UV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 8,
+      "itemSlots": 81,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uhv_input_bus",
+      "name": "UHV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 9,
+      "itemSlots": 100,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uev_input_bus",
+      "name": "UEV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 10,
+      "itemSlots": 121,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uiv_input_bus",
+      "name": "UIV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 11,
+      "itemSlots": 144,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uxv_input_bus",
+      "name": "UXV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 12,
+      "itemSlots": 169,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:opv_input_bus",
+      "name": "OpV输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 13,
+      "itemSlots": 196,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:max_input_bus",
+      "name": "MAX输入总线",
+      "kind": "item_input_bus",
+      "variant": "normal",
+      "role": "input",
+      "tier": 14,
+      "itemSlots": 225,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:ulv_huge_item_export_bus",
+      "name": "ULV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 0,
+      "itemSlots": 1,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:lv_huge_item_export_bus",
+      "name": "LV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 1,
+      "itemSlots": 3,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:mv_huge_item_export_bus",
+      "name": "MV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 2,
+      "itemSlots": 5,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:hv_huge_item_export_bus",
+      "name": "HV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 3,
+      "itemSlots": 7,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:ev_huge_item_export_bus",
+      "name": "EV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 4,
+      "itemSlots": 9,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:iv_huge_item_export_bus",
+      "name": "IV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 5,
+      "itemSlots": 11,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:luv_huge_item_export_bus",
+      "name": "LuV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 6,
+      "itemSlots": 13,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:zpm_huge_item_export_bus",
+      "name": "ZPM巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 7,
+      "itemSlots": 15,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uv_huge_item_export_bus",
+      "name": "UV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 8,
+      "itemSlots": 17,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uhv_huge_item_export_bus",
+      "name": "UHV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 9,
+      "itemSlots": 19,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uev_huge_item_export_bus",
+      "name": "UEV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 10,
+      "itemSlots": 21,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uiv_huge_item_export_bus",
+      "name": "UIV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 11,
+      "itemSlots": 23,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:uxv_huge_item_export_bus",
+      "name": "UXV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 12,
+      "itemSlots": 25,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:opv_huge_item_export_bus",
+      "name": "OpV巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 13,
+      "itemSlots": 27,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtmthings:max_huge_item_export_bus",
+      "name": "MAX巨型输出总线",
+      "kind": "item_output_bus",
+      "variant": "huge",
+      "role": "output",
+      "tier": 14,
+      "itemSlots": 29,
+      "itemMode": "huge",
+      "itemStackLimit": 2147483647,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:ulv_output_bus",
+      "name": "ULV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 0,
+      "itemSlots": 1,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:lv_output_bus",
+      "name": "LV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 1,
+      "itemSlots": 4,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:mv_output_bus",
+      "name": "MV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 2,
+      "itemSlots": 9,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:hv_output_bus",
+      "name": "HV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 3,
+      "itemSlots": 16,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:ev_output_bus",
+      "name": "EV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 4,
+      "itemSlots": 25,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:iv_output_bus",
+      "name": "IV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 5,
+      "itemSlots": 36,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:luv_output_bus",
+      "name": "LuV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 6,
+      "itemSlots": 49,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:zpm_output_bus",
+      "name": "ZPM输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 7,
+      "itemSlots": 64,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uv_output_bus",
+      "name": "UV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 8,
+      "itemSlots": 81,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uhv_output_bus",
+      "name": "UHV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 9,
+      "itemSlots": 100,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uev_output_bus",
+      "name": "UEV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 10,
+      "itemSlots": 121,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uiv_output_bus",
+      "name": "UIV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 11,
+      "itemSlots": 144,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:uxv_output_bus",
+      "name": "UXV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 12,
+      "itemSlots": 169,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:opv_output_bus",
+      "name": "OpV输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 13,
+      "itemSlots": 196,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    },
+    {
+      "id": "gtceu:max_output_bus",
+      "name": "MAX输出总线",
+      "kind": "item_output_bus",
+      "variant": "normal",
+      "role": "output",
+      "tier": 14,
+      "itemSlots": 225,
+      "itemMode": "normal",
+      "itemStackLimit": null,
+      "itemStackLimitProvisional": false,
+      "fluidCells": 0,
+      "fluidCapacityPerCell": 0
+    }
+  ],
+  "batteryBuffers": [
+    {
+      "id": "gtceu:ulv_battery_buffer_4x",
+      "name": "4x超低压电池箱（ULV）",
+      "tier": 0,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:ulv_battery_buffer_8x",
+      "name": "8x超低压电池箱（ULV）",
+      "tier": 0,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:ulv_battery_buffer_16x",
+      "name": "16x超低压电池箱（ULV）",
+      "tier": 0,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:lv_battery_buffer_4x",
+      "name": "4x低压电池箱（LV）",
+      "tier": 1,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:lv_battery_buffer_8x",
+      "name": "8x低压电池箱（LV）",
+      "tier": 1,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:lv_battery_buffer_16x",
+      "name": "16x低压电池箱（LV）",
+      "tier": 1,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:mv_battery_buffer_4x",
+      "name": "4x中压电池箱（MV）",
+      "tier": 2,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:mv_battery_buffer_8x",
+      "name": "8x中压电池箱（MV）",
+      "tier": 2,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:mv_battery_buffer_16x",
+      "name": "16x中压电池箱（MV）",
+      "tier": 2,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:hv_battery_buffer_4x",
+      "name": "4x高压电池箱（HV）",
+      "tier": 3,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:hv_battery_buffer_8x",
+      "name": "8x高压电池箱（HV）",
+      "tier": 3,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:hv_battery_buffer_16x",
+      "name": "16x高压电池箱（HV）",
+      "tier": 3,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:ev_battery_buffer_4x",
+      "name": "4x超高压电池箱（EV）",
+      "tier": 4,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:ev_battery_buffer_8x",
+      "name": "8x超高压电池箱（EV）",
+      "tier": 4,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:ev_battery_buffer_16x",
+      "name": "16x超高压电池箱（EV）",
+      "tier": 4,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:iv_battery_buffer_4x",
+      "name": "4x强导压电池箱（IV）",
+      "tier": 5,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:iv_battery_buffer_8x",
+      "name": "8x强导压电池箱（IV）",
+      "tier": 5,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:iv_battery_buffer_16x",
+      "name": "16x强导压电池箱（IV）",
+      "tier": 5,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:luv_battery_buffer_4x",
+      "name": "4x剧差压电池箱（LuV）",
+      "tier": 6,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:luv_battery_buffer_8x",
+      "name": "8x剧差压电池箱（LuV）",
+      "tier": 6,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:luv_battery_buffer_16x",
+      "name": "16x剧差压电池箱（LuV）",
+      "tier": 6,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:zpm_battery_buffer_4x",
+      "name": "4x零点压电池箱（ZPM）",
+      "tier": 7,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:zpm_battery_buffer_8x",
+      "name": "8x零点压电池箱（ZPM）",
+      "tier": 7,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:zpm_battery_buffer_16x",
+      "name": "16x零点压电池箱（ZPM）",
+      "tier": 7,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:uv_battery_buffer_4x",
+      "name": "4x极限压电池箱（UV）",
+      "tier": 8,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:uv_battery_buffer_8x",
+      "name": "8x极限压电池箱（UV）",
+      "tier": 8,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:uv_battery_buffer_16x",
+      "name": "16x极限压电池箱（UV）",
+      "tier": 8,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:uhv_battery_buffer_4x",
+      "name": "4x极高压电池箱（UHV）",
+      "tier": 9,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:uhv_battery_buffer_8x",
+      "name": "8x极高压电池箱（UHV）",
+      "tier": 9,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:uhv_battery_buffer_16x",
+      "name": "16x极高压电池箱（UHV）",
+      "tier": 9,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:uev_battery_buffer_4x",
+      "name": "4x极超压电池箱（UEV）",
+      "tier": 10,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:uev_battery_buffer_8x",
+      "name": "8x极超压电池箱（UEV）",
+      "tier": 10,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:uev_battery_buffer_16x",
+      "name": "16x极超压电池箱（UEV）",
+      "tier": 10,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:uiv_battery_buffer_4x",
+      "name": "4x极巨压电池箱（UIV）",
+      "tier": 11,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:uiv_battery_buffer_8x",
+      "name": "8x极巨压电池箱（UIV）",
+      "tier": 11,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:uiv_battery_buffer_16x",
+      "name": "16x极巨压电池箱（UIV）",
+      "tier": 11,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:uxv_battery_buffer_4x",
+      "name": "4x极顶压电池箱（UXV）",
+      "tier": 12,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:uxv_battery_buffer_8x",
+      "name": "8x极顶压电池箱（UXV）",
+      "tier": 12,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:uxv_battery_buffer_16x",
+      "name": "16x极顶压电池箱（UXV）",
+      "tier": 12,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:opv_battery_buffer_4x",
+      "name": "4x过载压电池箱（OpV）",
+      "tier": 13,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:opv_battery_buffer_8x",
+      "name": "8x过载压电池箱（OpV）",
+      "tier": 13,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:opv_battery_buffer_16x",
+      "name": "16x过载压电池箱（OpV）",
+      "tier": 13,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    },
+    {
+      "id": "gtceu:max_battery_buffer_4x",
+      "name": "4x上限压电池箱（MAX）",
+      "tier": 14,
+      "slots": 4,
+      "inputAmps": 8,
+      "outputAmps": 4
+    },
+    {
+      "id": "gtceu:max_battery_buffer_8x",
+      "name": "8x上限压电池箱（MAX）",
+      "tier": 14,
+      "slots": 8,
+      "inputAmps": 16,
+      "outputAmps": 8
+    },
+    {
+      "id": "gtceu:max_battery_buffer_16x",
+      "name": "16x上限压电池箱（MAX）",
+      "tier": 14,
+      "slots": 16,
+      "inputAmps": 32,
+      "outputAmps": 16
+    }
+  ],
+  "batteries": [
+    {
+      "id": "gtceu:tantalum_capacitor",
+      "name": "钽电容",
+      "tier": 0,
+      "capacity": "1000"
+    },
+    {
+      "id": "gtceu:lv_sodium_battery",
+      "name": "小型钠电池",
+      "tier": 1,
+      "capacity": "80000"
+    },
+    {
+      "id": "gtceu:lv_cadmium_battery",
+      "name": "小型镉电池",
+      "tier": 1,
+      "capacity": "100000"
+    },
+    {
+      "id": "gtceu:lv_lithium_battery",
+      "name": "小型锂电池",
+      "tier": 1,
+      "capacity": "120000"
+    },
+    {
+      "id": "gtceu:mv_sodium_battery",
+      "name": "中型钠电池",
+      "tier": 2,
+      "capacity": "360000"
+    },
+    {
+      "id": "gtceu:mv_cadmium_battery",
+      "name": "中型镉电池",
+      "tier": 2,
+      "capacity": "400000"
+    },
+    {
+      "id": "gtceu:mv_lithium_battery",
+      "name": "中型锂电池",
+      "tier": 2,
+      "capacity": "420000"
+    },
+    {
+      "id": "gtceu:hv_sodium_battery",
+      "name": "大型钠电池",
+      "tier": 3,
+      "capacity": "1200000"
+    },
+    {
+      "id": "gtceu:hv_cadmium_battery",
+      "name": "大型镉电池",
+      "tier": 3,
+      "capacity": "1600000"
+    },
+    {
+      "id": "gtceu:hv_lithium_battery",
+      "name": "大型锂电池",
+      "tier": 3,
+      "capacity": "1800000"
+    },
+    {
+      "id": "gtceu:energy_crystal",
+      "name": "能量水晶",
+      "tier": 3,
+      "capacity": "6400000"
+    },
+    {
+      "id": "gtceu:ev_vanadium_battery",
+      "name": "小型钒电池",
+      "tier": 4,
+      "capacity": "10240000"
+    },
+    {
+      "id": "gtceu:lapotron_crystal",
+      "name": "兰波顿水晶",
+      "tier": 4,
+      "capacity": "25000000"
+    },
+    {
+      "id": "gtceu:iv_vanadium_battery",
+      "name": "中型钒电池",
+      "tier": 5,
+      "capacity": "40960000"
+    },
+    {
+      "id": "gtceu:lapotronic_energy_orb",
+      "name": "兰波顿能量球",
+      "tier": 5,
+      "capacity": "250000000"
+    },
+    {
+      "id": "gtceu:luv_vanadium_battery",
+      "name": "大型钒电池",
+      "tier": 6,
+      "capacity": "163840000"
+    },
+    {
+      "id": "gtceu:lapotronic_energy_orb_cluster",
+      "name": "兰波顿能量球簇",
+      "tier": 6,
+      "capacity": "1000000000"
+    },
+    {
+      "id": "gtceu:zpm_naquadria_battery",
+      "name": "中型超能硅岩电池",
+      "tier": 7,
+      "capacity": "655360000"
+    },
+    {
+      "id": "gtceu:energy_module",
+      "name": "能量模块",
+      "tier": 7,
+      "capacity": "4000000000"
+    },
+    {
+      "id": "gtceu:zero_point_module",
+      "name": "零点模块",
+      "tier": 7,
+      "capacity": "2000000000000"
+    },
+    {
+      "id": "gtceu:uv_naquadria_battery",
+      "name": "大型超能硅岩电池",
+      "tier": 8,
+      "capacity": "2621440000"
+    },
+    {
+      "id": "gtceu:energy_cluster",
+      "name": "能量簇",
+      "tier": 8,
+      "capacity": "20000000000"
+    },
+    {
+      "id": "gtceu:max_battery",
+      "name": "终极电池",
+      "tier": 9,
+      "capacity": "9223372036854775807"
+    },
+    {
+      "id": "gtlcore:really_max_battery",
+      "name": "真·终极电池",
+      "tier": 10,
+      "capacity": "9223372036854775807"
+    },
+    {
+      "id": "gtlcore:transcendent_max_battery",
+      "name": "超·终极电池",
+      "tier": 11,
+      "capacity": "9223372036854775807"
+    },
+    {
+      "id": "gtlcore:extremely_max_battery",
+      "name": "极·终极电池",
+      "tier": 12,
+      "capacity": "9223372036854775807"
+    },
+    {
+      "id": "gtlcore:insanely_max_battery",
+      "name": "狂·终极电池",
+      "tier": 13,
+      "capacity": "9223372036854775807"
+    },
+    {
+      "id": "gtlcore:mega_max_battery",
+      "name": "兆·终极电池",
+      "tier": 14,
+      "capacity": "9223372036854775807"
+    }
+  ],
+  "transformers": [
+    {
+      "id": "gtceu:ulv_transformer_1a",
+      "name": "超低压变压器（ULV）",
+      "lowTier": 0,
+      "highTier": 1,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:ulv_transformer_2a",
+      "name": "超低压进阶变压器（ULV）",
+      "lowTier": 0,
+      "highTier": 1,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:ulv_transformer_4a",
+      "name": "超低压高流变压器（ULV）",
+      "lowTier": 0,
+      "highTier": 1,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:ulv_transformer_16a",
+      "name": "超低压高能变压器（ULV）",
+      "lowTier": 0,
+      "highTier": 1,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:lv_transformer_1a",
+      "name": "低压变压器（LV）",
+      "lowTier": 1,
+      "highTier": 2,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:lv_transformer_2a",
+      "name": "低压进阶变压器（LV）",
+      "lowTier": 1,
+      "highTier": 2,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:lv_transformer_4a",
+      "name": "低压高流变压器（LV）",
+      "lowTier": 1,
+      "highTier": 2,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:lv_transformer_16a",
+      "name": "低压高能变压器（LV）",
+      "lowTier": 1,
+      "highTier": 2,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:mv_transformer_1a",
+      "name": "中压变压器（MV）",
+      "lowTier": 2,
+      "highTier": 3,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:mv_transformer_2a",
+      "name": "中压进阶变压器（MV）",
+      "lowTier": 2,
+      "highTier": 3,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:mv_transformer_4a",
+      "name": "中压高流变压器（MV）",
+      "lowTier": 2,
+      "highTier": 3,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:mv_transformer_16a",
+      "name": "中压高能变压器（MV）",
+      "lowTier": 2,
+      "highTier": 3,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:hv_transformer_1a",
+      "name": "高压变压器（HV）",
+      "lowTier": 3,
+      "highTier": 4,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:hv_transformer_2a",
+      "name": "高压进阶变压器（HV）",
+      "lowTier": 3,
+      "highTier": 4,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:hv_transformer_4a",
+      "name": "高压高流变压器（HV）",
+      "lowTier": 3,
+      "highTier": 4,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:hv_transformer_16a",
+      "name": "高压高能变压器（HV）",
+      "lowTier": 3,
+      "highTier": 4,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:ev_transformer_1a",
+      "name": "超高压变压器（EV）",
+      "lowTier": 4,
+      "highTier": 5,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:ev_transformer_2a",
+      "name": "超高压进阶变压器（EV）",
+      "lowTier": 4,
+      "highTier": 5,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:ev_transformer_4a",
+      "name": "超高压高流变压器（EV）",
+      "lowTier": 4,
+      "highTier": 5,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:ev_transformer_16a",
+      "name": "超高压高能变压器（EV）",
+      "lowTier": 4,
+      "highTier": 5,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:iv_transformer_1a",
+      "name": "强导压变压器（IV）",
+      "lowTier": 5,
+      "highTier": 6,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:iv_transformer_2a",
+      "name": "强导压进阶变压器（IV）",
+      "lowTier": 5,
+      "highTier": 6,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:iv_transformer_4a",
+      "name": "强导压高流变压器（IV）",
+      "lowTier": 5,
+      "highTier": 6,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:iv_transformer_16a",
+      "name": "强导压高能变压器（IV）",
+      "lowTier": 5,
+      "highTier": 6,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:luv_transformer_1a",
+      "name": "剧差压变压器（LuV）",
+      "lowTier": 6,
+      "highTier": 7,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:luv_transformer_2a",
+      "name": "剧差压进阶变压器（LuV）",
+      "lowTier": 6,
+      "highTier": 7,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:luv_transformer_4a",
+      "name": "剧差压高流变压器（LuV）",
+      "lowTier": 6,
+      "highTier": 7,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:luv_transformer_16a",
+      "name": "剧差压高能变压器（LuV）",
+      "lowTier": 6,
+      "highTier": 7,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:zpm_transformer_1a",
+      "name": "零点压变压器（ZPM）",
+      "lowTier": 7,
+      "highTier": 8,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:zpm_transformer_2a",
+      "name": "零点压进阶变压器（ZPM）",
+      "lowTier": 7,
+      "highTier": 8,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:zpm_transformer_4a",
+      "name": "零点压高流变压器（ZPM）",
+      "lowTier": 7,
+      "highTier": 8,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:zpm_transformer_16a",
+      "name": "零点压高能变压器（ZPM）",
+      "lowTier": 7,
+      "highTier": 8,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:uv_transformer_1a",
+      "name": "极限压变压器（UV）",
+      "lowTier": 8,
+      "highTier": 9,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:uv_transformer_2a",
+      "name": "极限压进阶变压器（UV）",
+      "lowTier": 8,
+      "highTier": 9,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:uv_transformer_4a",
+      "name": "极限压高流变压器（UV）",
+      "lowTier": 8,
+      "highTier": 9,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:uv_transformer_16a",
+      "name": "极限压高能变压器（UV）",
+      "lowTier": 8,
+      "highTier": 9,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:uhv_transformer_1a",
+      "name": "极高压变压器（UHV）",
+      "lowTier": 9,
+      "highTier": 10,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:uhv_transformer_2a",
+      "name": "极高压进阶变压器（UHV）",
+      "lowTier": 9,
+      "highTier": 10,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:uhv_transformer_4a",
+      "name": "极高压高流变压器（UHV）",
+      "lowTier": 9,
+      "highTier": 10,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:uhv_transformer_16a",
+      "name": "极高压高能变压器（UHV）",
+      "lowTier": 9,
+      "highTier": 10,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:uev_transformer_1a",
+      "name": "极超压变压器（UEV）",
+      "lowTier": 10,
+      "highTier": 11,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:uev_transformer_2a",
+      "name": "极超压进阶变压器（UEV）",
+      "lowTier": 10,
+      "highTier": 11,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:uev_transformer_4a",
+      "name": "极超压高流变压器（UEV）",
+      "lowTier": 10,
+      "highTier": 11,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:uev_transformer_16a",
+      "name": "极超压高能变压器（UEV）",
+      "lowTier": 10,
+      "highTier": 11,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:uiv_transformer_1a",
+      "name": "极巨压变压器（UIV）",
+      "lowTier": 11,
+      "highTier": 12,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:uiv_transformer_2a",
+      "name": "极巨压进阶变压器（UIV）",
+      "lowTier": 11,
+      "highTier": 12,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:uiv_transformer_4a",
+      "name": "极巨压高流变压器（UIV）",
+      "lowTier": 11,
+      "highTier": 12,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:uiv_transformer_16a",
+      "name": "极巨压高能变压器（UIV）",
+      "lowTier": 11,
+      "highTier": 12,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:uxv_transformer_1a",
+      "name": "极顶压变压器（UXV）",
+      "lowTier": 12,
+      "highTier": 13,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:uxv_transformer_2a",
+      "name": "极顶压进阶变压器（UXV）",
+      "lowTier": 12,
+      "highTier": 13,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:uxv_transformer_4a",
+      "name": "极顶压高流变压器（UXV）",
+      "lowTier": 12,
+      "highTier": 13,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:uxv_transformer_16a",
+      "name": "极顶压高能变压器（UXV）",
+      "lowTier": 12,
+      "highTier": 13,
+      "highAmps": 16,
+      "lowAmps": 64
+    },
+    {
+      "id": "gtceu:opv_transformer_1a",
+      "name": "过载压变压器（OpV）",
+      "lowTier": 13,
+      "highTier": 14,
+      "highAmps": 1,
+      "lowAmps": 4
+    },
+    {
+      "id": "gtceu:opv_transformer_2a",
+      "name": "过载压进阶变压器（OpV）",
+      "lowTier": 13,
+      "highTier": 14,
+      "highAmps": 2,
+      "lowAmps": 8
+    },
+    {
+      "id": "gtceu:opv_transformer_4a",
+      "name": "过载压高流变压器（OpV）",
+      "lowTier": 13,
+      "highTier": 14,
+      "highAmps": 4,
+      "lowAmps": 16
+    },
+    {
+      "id": "gtceu:opv_transformer_16a",
+      "name": "过载压高能变压器（OpV）",
+      "lowTier": 13,
+      "highTier": 14,
+      "highAmps": 16,
+      "lowAmps": 64
+    }
+  ],
+  "machines": {
+    "gtceu:lv_macerator": {
+      "id": "gtceu:lv_macerator",
+      "name": "基础研磨机",
+      "tier": 1,
+      "multiblock": false,
+      "types": [
+        "gtceu:macerator"
+      ],
+      "tooltip": [
+        "基础研磨机§r",
+        "§7粉碎矿石",
+        "§a输入电压：§f32 EU/t（§7LV§f）",
+        "§c能量缓存：§r2,048 EU（3.2 A·s LV）",
+        "§9§oGregTech"
+      ],
+      "electric": true
+    },
+    "gtceu:lv_bender": {
+      "id": "gtceu:lv_bender",
+      "name": "基础卷板机",
+      "tier": 1,
+      "multiblock": false,
+      "types": [
+        "gtceu:bender"
+      ],
+      "tooltip": [
+        "基础卷板机§r",
+        "§7吁，他不行！我们要的是BENDER！！！",
+        "§a输入电压：§f32 EU/t（§7LV§f）",
+        "§c能量缓存：§r2,048 EU（3.2 A·s LV）",
+        "§9§oGregTech"
+      ],
+      "electric": true
+    },
+    "gtceu:lv_assembler": {
+      "id": "gtceu:lv_assembler",
+      "name": "基础组装机",
+      "tier": 1,
+      "multiblock": false,
+      "types": [
+        "gtceu:assembler"
+      ],
+      "tooltip": [
+        "基础组装机§r",
+        "§7复仇者，集结！",
+        "§c区域内必须不含§7一氧化碳中毒",
+        "§a输入电压：§f32 EU/t（§7LV§f）",
+        "§c能量缓存：§r2,048 EU（3.2 A·s LV）",
+        "§9流体容量：§f8,000 mB",
+        "§9§oGregTech"
+      ],
+      "electric": true
+    },
+    "gtceu:large_assembler": {
+      "id": "gtceu:large_assembler",
+      "name": "大型组装厂",
+      "tier": 0,
+      "multiblock": true,
+      "types": [
+        "gtceu:assembler"
+      ],
+      "tooltip": [
+        "大型组装厂",
+        "耗能倍数：0.8",
+        "耗时倍数：0.6",
+        "通过并行控制仓让机器同时处理多个相同配方。",
+        "可用配方类型：组装机",
+        "由GregTech Leisure修改",
+        "§9§oGregTech"
+      ],
+      "electric": false
+    }
+  },
+  "recipes": {
+    "gtceu:macerator/macerate_iron_ingot": {
+      "id": "gtceu:macerator/macerate_iron_ingot",
+      "type": "gtceu:macerator",
+      "duration": 56,
+      "recipeTier": 0,
+      "inputs": [
+        {
+          "kind": "item",
+          "count": 1,
+          "tag": "forge:ingots/iron",
+          "consumes": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "item",
+          "count": 1,
+          "item": "gtceu:iron_dust",
+          "chance": 10000,
+          "maxChance": 10000,
+          "tierChanceBoost": 0,
+          "guaranteed": true
+        }
+      ],
+      "euPerTick": 2,
+      "euOutPerTick": 0,
+      "otherTickInputs": {},
+      "otherTickOutputs": {},
+      "conditions": [],
+      "chanceLogic": {
+        "inputs": {},
+        "outputs": {},
+        "tickInputs": {},
+        "tickOutputs": {}
+      },
+      "nbt": "{euTier:0b}",
+      "raw": {
+        "class": "com.gregtechceu.gtceu.api.recipe.GTRecipe",
+        "serializer": "gtceu:gt_recipe_serializer",
+        "kind": "gt",
+        "type": "gtceu:macerator",
+        "duration": 56,
+        "fuel": false,
+        "inputs": {
+          "item": [
+            {
+              "value": {
+                "type": "gtceu:long",
+                "actualAmount": 1,
+                "ingredient": {
+                  "tag": "forge:ingots/iron"
+                }
+              },
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "outputs": {
+          "item": [
+            {
+              "value": {
+                "type": "gtceu:long",
+                "actualAmount": 1,
+                "ingredient": {
+                  "item": "gtceu:iron_dust"
+                }
+              },
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "tickInputs": {
+          "eu": [
+            {
+              "value": 2,
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "tickOutputs": {},
+        "chanceLogic": {
+          "inputs": {},
+          "outputs": {},
+          "tickInputs": {},
+          "tickOutputs": {}
+        },
+        "conditions": [],
+        "nbt": "{euTier:0b}",
+        "parallels": 1,
+        "ocTier": 0,
+        "actions": 0
+      }
+    },
+    "gtceu:bender/bend_iron_to_plate": {
+      "id": "gtceu:bender/bend_iron_to_plate",
+      "type": "gtceu:bender",
+      "duration": 56,
+      "recipeTier": 1,
+      "inputs": [
+        {
+          "kind": "circuit",
+          "configuration": 1
+        },
+        {
+          "kind": "item",
+          "count": 1,
+          "tag": "forge:ingots/iron",
+          "consumes": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "item",
+          "count": 1,
+          "item": "gtceu:iron_plate",
+          "chance": 10000,
+          "maxChance": 10000,
+          "tierChanceBoost": 0,
+          "guaranteed": true
+        }
+      ],
+      "euPerTick": 24,
+      "euOutPerTick": 0,
+      "otherTickInputs": {},
+      "otherTickOutputs": {},
+      "conditions": [],
+      "chanceLogic": {
+        "inputs": {},
+        "outputs": {},
+        "tickInputs": {},
+        "tickOutputs": {}
+      },
+      "nbt": "{euTier:1b}",
+      "raw": {
+        "class": "com.gregtechceu.gtceu.api.recipe.GTRecipe",
+        "serializer": "gtceu:gt_recipe_serializer",
+        "kind": "gt",
+        "type": "gtceu:bender",
+        "duration": 56,
+        "fuel": false,
+        "inputs": {
+          "item": [
+            {
+              "value": {
+                "type": "gtceu:circuit",
+                "configuration": 1
+              },
+              "chance": 0,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            },
+            {
+              "value": {
+                "type": "gtceu:long",
+                "actualAmount": 1,
+                "ingredient": {
+                  "tag": "forge:ingots/iron"
+                }
+              },
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "outputs": {
+          "item": [
+            {
+              "value": {
+                "type": "gtceu:long",
+                "actualAmount": 1,
+                "ingredient": {
+                  "item": "gtceu:iron_plate"
+                }
+              },
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "tickInputs": {
+          "eu": [
+            {
+              "value": 24,
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "tickOutputs": {},
+        "chanceLogic": {
+          "inputs": {},
+          "outputs": {},
+          "tickInputs": {},
+          "tickOutputs": {}
+        },
+        "conditions": [],
+        "nbt": "{euTier:1b}",
+        "parallels": 1,
+        "ocTier": 0,
+        "actions": 0
+      }
+    },
+    "gtceu:assembler/iron_door": {
+      "id": "gtceu:assembler/iron_door",
+      "type": "gtceu:assembler",
+      "duration": 100,
+      "recipeTier": 1,
+      "inputs": [
+        {
+          "kind": "item",
+          "count": 6,
+          "tag": "forge:plates/iron",
+          "consumes": true
+        },
+        {
+          "kind": "circuit",
+          "configuration": 6
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "item",
+          "count": 3,
+          "item": "minecraft:iron_door",
+          "chance": 10000,
+          "maxChance": 10000,
+          "tierChanceBoost": 0,
+          "guaranteed": true
+        }
+      ],
+      "euPerTick": 16,
+      "euOutPerTick": 0,
+      "otherTickInputs": {},
+      "otherTickOutputs": {},
+      "conditions": [],
+      "chanceLogic": {
+        "inputs": {},
+        "outputs": {},
+        "tickInputs": {},
+        "tickOutputs": {}
+      },
+      "nbt": "{euTier:1b}",
+      "raw": {
+        "class": "com.gregtechceu.gtceu.api.recipe.GTRecipe",
+        "serializer": "gtceu:gt_recipe_serializer",
+        "kind": "gt",
+        "type": "gtceu:assembler",
+        "duration": 100,
+        "fuel": false,
+        "inputs": {
+          "item": [
+            {
+              "value": {
+                "type": "gtceu:long",
+                "actualAmount": 6,
+                "ingredient": {
+                  "tag": "forge:plates/iron"
+                }
+              },
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            },
+            {
+              "value": {
+                "type": "gtceu:circuit",
+                "configuration": 6
+              },
+              "chance": 0,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "outputs": {
+          "item": [
+            {
+              "value": {
+                "type": "gtceu:long",
+                "actualAmount": 3,
+                "ingredient": {
+                  "item": "minecraft:iron_door"
+                }
+              },
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "tickInputs": {
+          "eu": [
+            {
+              "value": 16,
+              "chance": 10000,
+              "maxChance": 10000,
+              "tierChanceBoost": 0
+            }
+          ]
+        },
+        "tickOutputs": {},
+        "chanceLogic": {
+          "inputs": {},
+          "outputs": {},
+          "tickInputs": {},
+          "tickOutputs": {}
+        },
+        "conditions": [],
+        "nbt": "{euTier:1b}",
+        "parallels": 1,
+        "ocTier": 0,
+        "actions": 0
+      }
+    }
+  },
+  "handcrafts": {
+    "minecraft:oak_planks": {
+      "id": "minecraft:oak_planks",
+      "type": "minecraft:crafting",
+      "serializer": "minecraft:crafting_shapeless",
+      "inputs": [
+        {
+          "kind": "item",
+          "count": 1,
+          "tag": "minecraft:oak_logs"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "item",
+          "item": "minecraft:oak_planks",
+          "count": 4
+        }
+      ],
+      "strippedTools": [],
+      "raw": {
+        "class": "net.minecraft.world.item.crafting.ShapelessRecipe",
+        "serializer": "minecraft:crafting_shapeless",
+        "kind": "other",
+        "type": "minecraft:crafting",
+        "special": false,
+        "result": {
+          "item": "minecraft:oak_planks",
+          "count": 4
+        },
+        "ingredients": [
+          {
+            "tag": "minecraft:oak_logs"
+          }
+        ]
+      }
+    },
+    "gtceu:shaped/acacia_planks_saw": {
+      "id": "gtceu:shaped/acacia_planks_saw",
+      "type": "minecraft:crafting",
+      "serializer": "minecraft:crafting_shaped",
+      "inputs": [
+        {
+          "kind": "item",
+          "count": 1,
+          "tag": "minecraft:acacia_logs"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "item",
+          "item": "minecraft:acacia_planks",
+          "count": 6
+        }
+      ],
+      "strippedTools": [
+        "forge:tools/saws"
+      ],
+      "raw": {
+        "class": "net.minecraft.world.item.crafting.ShapedRecipe",
+        "serializer": "minecraft:crafting_shaped",
+        "kind": "other",
+        "type": "minecraft:crafting",
+        "special": false,
+        "result": {
+          "item": "minecraft:acacia_planks",
+          "count": 6
+        },
+        "ingredients": [
+          {
+            "tag": "forge:tools/saws"
+          },
+          {
+            "tag": "minecraft:acacia_logs"
+          }
+        ],
+        "width": 1,
+        "height": 2
+      }
+    }
+  }
+}
