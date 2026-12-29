@@ -9,3 +9,11 @@
 *.pem
 /data/
 /work/
+!dev/snapshot-12110347055781877730.zip
+**/__pycache__/
+*.pyc
+/exporter/build/
+/exporter/trial-*/
+/analyzer/work/
+/analyzer/产业分析器.html
+/analyzer/游玩助手.html
