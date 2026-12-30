@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 1440 840" width="1440" height="840" role="img" aria-labelledby="s4title s4desc" font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title id="s4title">星门计划 · 经济运行图 · 一份收购，怎样带动两条生产线？</title>
+<desc id="s4desc">以购买一台 LV 蒸汽轮机为例。各方只根据当时可见的条件决策。中央只发轮机需求。甲可以自己制管、询价或暂缓。乙是否报价由乙决定。两份交易分别履约。货到、验收、应付和实付各有记录，付款时点依各自条款。未见报价时可等待、调整未签条件或寻找别的供给。仅凭沉默无法推断动机。</desc>
+<defs>
+<marker id="s4076654" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#076654"/></marker>
+<marker id="s4285779" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#285779"/></marker>
+<marker id="s4915410" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#915410"/></marker>
+<marker id="s49B3F29" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#9B3F29"/></marker>
+<marker id="s4162F2C" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#162F2C"/></marker>
+<marker id="s4566861" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#566861"/></marker>
+<marker id="s4425753" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#425753"/></marker>
+<marker id="s4FFFEF9" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#FFFEF9"/></marker>
+<marker id="s4153F38" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#153F38"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="840" rx="0" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="31" width="63" height="64" rx="6" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<text x="75.5" y="74" font-size="30" font-weight="700" fill="#FFFEF9" text-anchor="middle">04</text>
+<text x="130" y="52" font-size="19" font-weight="700" fill="#076654" text-anchor="start">星门计划   /   经济运行图</text>
+<text x="129" y="94" font-size="34" font-weight="700" fill="#162F2C" text-anchor="start">一份收购，怎样带动两条生产线？</text>
+<text x="1395" y="81" font-size="18" font-weight="600" fill="#076654" text-anchor="end">推演   ·   以中央收购一台 LV 蒸汽轮机为例</text>
+<path d="M44 119H1396" fill="none" stroke="#9FAC9F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="156" width="316" height="267" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="45" y="157" width="314" height="73" rx="9" fill="#E5EEF4" stroke="none" stroke-width="1.8"/>
+<path transform="translate(64 177) scale(1)" d="M2 10 16 3l14 7H2ZM5 25h22M2 29h28M7 14v7m6-7v7m6-7v7m6-7v7" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="202" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">中央  ·  买方</text>
+<text x="64" y="268" font-size="21" font-weight="700" fill="#285779" text-anchor="start">公布收购条件</text>
+<text x="64" y="303" font-size="20" font-weight="500" fill="#425753" text-anchor="start">给出标的、数量和交期</text>
+<path d="M64 324h276" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="361" font-size="20" font-weight="500" fill="#425753" text-anchor="start">只发布最终需求</text>
+<text x="64" y="395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">不指定承包人或上游工艺</text>
+<rect x="562" y="156" width="316" height="267" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="563" y="157" width="314" height="73" rx="9" fill="#E1EFE5" stroke="none" stroke-width="1.8"/>
+<path transform="translate(582 177) scale(1)" d="M3 28V14l8-5v6l8-6v6h3l1-11h5l1 24H3ZM8 21h2m4 0h2m4 0h2" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="628" y="202" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">甲  ·  轮机生产者</text>
+<text x="582" y="268" font-size="21" font-weight="700" fill="#076654" text-anchor="start">估算能否按期交货</text>
+<text x="582" y="303" font-size="20" font-weight="500" fill="#425753" text-anchor="start">查库存、知识、现金与产能</text>
+<path d="M582 324h276" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="361" font-size="20" font-weight="500" fill="#425753" text-anchor="start">每台轮机需要两根管</text>
+<text x="582" y="395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">可自制、询购或暂缓接单</text>
+<rect x="1080" y="156" width="316" height="267" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="1081" y="157" width="314" height="73" rx="9" fill="#F7E9CF" stroke="none" stroke-width="1.8"/>
+<path transform="translate(1100 177) scale(1)" d="M5 5h14q8 0 8 8v12h-8V15q0-2-2-2H5ZM2 3h4v12H2ZM17 25h12v4H17Z" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1146" y="202" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">乙  ·  管材供应者</text>
+<text x="1100" y="268" font-size="21" font-weight="700" fill="#915410" text-anchor="start">独立判断是否值得做</text>
+<text x="1100" y="303" font-size="20" font-weight="500" fill="#425753" text-anchor="start">查青铜、工具、电和机时</text>
+<path d="M1100 324h276" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1100" y="361" font-size="20" font-weight="500" fill="#425753" text-anchor="start">可卖现货、安排生产</text>
+<text x="1100" y="395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">也可为此扩产或放弃</text>
+<g data-route="13">
+<path d="M360 197H560" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="415" y="160" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="182" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">公开收购</text>
+<path d="M878 197H1078" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="923.5" y="160" width="111" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="182" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">询购两根管</text>
+<path d="M562 263H362" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="415" y="226" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="248" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">轮机报价</text>
+<path d="M1080 263H880" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="933" y="226" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="248" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">管材报价</text>
+</g>
+<g data-route="2">
+<path d="M562 335H362" fill="none" stroke="#076654" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<rect x="415" y="298" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="320" font-size="19" font-weight="700" fill="#076654" text-anchor="middle">交付轮机</text>
+<path d="M1080 335H880" fill="none" stroke="#076654" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<rect x="933" y="298" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="320" font-size="19" font-weight="700" fill="#076654" text-anchor="middle">交付管材</text>
+<path d="M360 403H560" fill="none" stroke="#915410" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 5 2 5" marker-end="url(#s4915410)"/>
+<rect x="396" y="366" width="130" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="388" font-size="19" font-weight="700" fill="#915410" text-anchor="middle">依约付轮机款</text>
+<path d="M878 403H1078" fill="none" stroke="#915410" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 5 2 5" marker-end="url(#s4915410)"/>
+<rect x="923.5" y="366" width="111" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="388" font-size="19" font-weight="700" fill="#915410" text-anchor="middle">依约付管款</text>
+</g>
+<g data-route="2">
+<rect x="44" y="463" width="1352" height="115" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="65" y="478" width="154" height="34" rx="5" fill="#076654" stroke="none" stroke-width="1.8"/>
+<text x="142" y="502" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">双方接受条款后</text>
+<text x="66" y="551" font-size="21" font-weight="700" fill="#162F2C" text-anchor="start">两份订单分别履约</text>
+<path d="M286 483V557" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="321" y="501" font-size="20" font-weight="700" fill="#076654" text-anchor="start">实物</text>
+<text x="391" y="501" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">在途 → 到货 → 验收</text>
+<text x="321" y="550" font-size="20" font-weight="700" fill="#915410" text-anchor="start">账款</text>
+<text x="391" y="550" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">按约定核对应付和实付</text>
+<path d="M653 520H806" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<rect x="703" y="483" width="52" height="29" rx="4" fill="#FFFEF9" stroke="none" stroke-width="1.8"/>
+<text x="729" y="504" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">改变</text>
+<text x="831" y="502" font-size="22" font-weight="700" fill="#162F2C" text-anchor="start">库存、现金与剩余产能</text>
+<text x="831" y="550" font-size="21" font-weight="500" fill="#425753" text-anchor="start">各方据此决定下次报价、备货或扩产</text>
+<path d="M461 422V461" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#s4285779)"/>
+<text x="480" y="450" font-size="17" font-weight="700" fill="#285779" text-anchor="start">约定买轮机</text>
+<path d="M979 422V461" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#s4285779)"/>
+<text x="998" y="450" font-size="17" font-weight="700" fill="#285779" text-anchor="start">约定买管材</text>
+<path d="M1238 463V425" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<path d="M720 463V425" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<text x="738" y="450" font-size="17" font-weight="700" fill="#076654" text-anchor="start">反馈</text>
+<path d="M202 463V425" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<text x="220" y="450" font-size="17" font-weight="700" fill="#076654" text-anchor="start">反馈</text>
+<text x="1256" y="450" font-size="17" font-weight="700" fill="#076654" text-anchor="start">反馈</text>
+</g>
+<g data-route="3">
+<rect x="44" y="612" width="1352" height="122" rx="10" fill="#F6E4D9" stroke="#D6A994" stroke-width="1.8"/>
+<path transform="translate(67 633) scale(1.0625)" d="M29 16a13 13 0 1 1-26 0 13 13 0 0 1 26 0ZM16 8v9l6 3" stroke="#9B3F29" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="660" font-size="24" font-weight="700" fill="#9B3F29" text-anchor="start">如果没有报价</text>
+<text x="68" y="702" font-size="20" font-weight="600" fill="#9B3F29" text-anchor="start">市场可以持续空缺</text>
+<path d="M286 636V710" fill="none" stroke="#D5AB94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="318" y="659" font-size="22" font-weight="700" fill="#162F2C" text-anchor="start">中央可等待或调整未签条件</text>
+<text x="318" y="700" font-size="20" font-weight="500" fill="#425753" text-anchor="start">甲也可改找供应者，或重新估算自制成本</text>
+<path d="M785 636V710" fill="none" stroke="#D5AB94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="817" y="659" font-size="22" font-weight="700" fill="#162F2C" text-anchor="start">无人回应的原因要看当时记录</text>
+<text x="817" y="700" font-size="20" font-weight="500" fill="#425753" text-anchor="start">未看见需求、看见后放弃、无力供货，含义各不相同</text>
+</g>
+<path d="M44 761H1396" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="785" width="100" height="34" rx="5" fill="#285779" stroke="none" stroke-width="1.8"/>
+<text x="94" y="809" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">同局观察</text>
+<text x="163" y="810" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">玩家可亲自经营。ABM 研究沿同一时间线核对各方当时可见的信息、选择、动作与后果。</text>
+</svg>

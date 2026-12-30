@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 1440 840" width="1440" height="840" role="img" aria-labelledby="s1title s1desc" font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title id="s1title">星门计划 · 世界对象关系图 · 谁能操作机器，谁有权处置货物？</title>
+<desc id="s1desc">公司的成立条件和经济人参与市场的资格分开看。已认证的操作者可按开放范围启动机器。机器是否真正开工，取决于现场。操作者要能代表经济人，经济人还要有权支配本次动作涉及的私产或款项。经济人可以先交易。要成立公司，另按明文法律订约并申请登记。</desc>
+<defs>
+<marker id="s1076654" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#076654"/></marker>
+<marker id="s1285779" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#285779"/></marker>
+<marker id="s1915410" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#915410"/></marker>
+<marker id="s19B3F29" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#9B3F29"/></marker>
+<marker id="s1162F2C" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#162F2C"/></marker>
+<marker id="s1566861" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#566861"/></marker>
+<marker id="s1425753" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#425753"/></marker>
+<marker id="s1FFFEF9" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#FFFEF9"/></marker>
+<marker id="s1153F38" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#153F38"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="840" rx="0" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="31" width="63" height="64" rx="6" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<text x="75.5" y="74" font-size="30" font-weight="700" fill="#FFFEF9" text-anchor="middle">01</text>
+<text x="130" y="52" font-size="19" font-weight="700" fill="#076654" text-anchor="start">星门计划   /   世界对象关系图</text>
+<text x="129" y="94" font-size="34" font-weight="700" fill="#162F2C" text-anchor="start">谁能操作机器，谁有权处置货物？</text>
+<text x="1395" y="81" font-size="18" font-weight="600" fill="#076654" text-anchor="end">沿箭头读权利与操作关系   ·   虚线表示可选关系</text>
+<path d="M44 119H1396" fill="none" stroke="#9FAC9F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="123">
+<rect x="44" y="150" width="350" height="139" rx="10" fill="#E1EFE5" stroke="#91B8A7" stroke-width="1.8"/>
+<path transform="translate(66 169.99) scale(0.96875)" d="M16 16a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM4 28v-2c0-5 5-7 12-7s12 2 12 7v2H4Z" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="111" y="194.99" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">自然操作者</text>
+<text x="66" y="230.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">以自己的凭证认证</text>
+<text x="66" y="262.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">每次操作记到实际操作者</text>
+</g>
+<g data-route="23">
+<path d="M394 219H543" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="407" y="182" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="469" y="203" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">获授权后代表</text>
+<rect x="545" y="150" width="350" height="139" rx="10" fill="#E5EEF4" stroke="#A0B9C7" stroke-width="1.8"/>
+<path transform="translate(567 169.99) scale(0.96875)" d="M3 8h26v19H3ZM13 5h6v6h-6ZM12 18a2.6 2.6 0 1 0-5.2 0 2.6 2.6 0 0 0 5.2 0ZM6 24q3.4-5 7 0M18 16h7m-7 5h5" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="612" y="194.99" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">经济人</text>
+<text x="567" y="230.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">以该身份持有私产、买卖</text>
+<text x="567" y="262.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">代表关系可多对多</text>
+</g>
+<g data-route="3">
+<path d="M895 219H1044" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#s1915410)"/>
+<rect x="917" y="182" width="106" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="970" y="203" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">订约并申请</text>
+<rect x="1046" y="150" width="350" height="139" rx="10" fill="#F7E9CF" stroke="#D3B886" stroke-width="1.8"/>
+<path transform="translate(1068 170.99) scale(0.96875)" d="M4 29V9h10V4h14v25ZM14 9v20M8 15h2m-2 5h2m-2 5h2m9-15h4m-4 5h4m-4 5h4m-4 9v-4h4v4" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1113" y="195.99" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">公司  ·  可选</text>
+<text x="1068" y="230.99" font-size="20" font-weight="500" fill="#425753" text-anchor="start">依法成立，权责依法律和合同</text>
+<text x="1068" y="261.99" font-size="20" font-weight="500" fill="#425753" text-anchor="start">公司本身不登录、不操作</text>
+<path d="M1221 360V291" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1915410)"/>
+<rect x="1159" y="311" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1221" y="332" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">依法登记成立</text>
+</g>
+<g data-route="1">
+<path d="M219 289V358" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="157" y="311" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="219" y="332" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">申请公用操作</text>
+</g>
+<g data-route="2">
+<path d="M720 289V358" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="631" y="311" width="178" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="720" y="332" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">申请动用私产或交易</text>
+</g>
+<rect x="44" y="360" width="1352" height="108" rx="10" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<path transform="translate(69 386) scale(1.65625)" d="M2 10 16 3l14 7H2ZM5 25h22M2 29h28M7 14v7m6-7v7m6-7v7m6-7v7" stroke="#B3E2CE" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="407" font-size="26" font-weight="700" fill="#FFFEF9" text-anchor="start">中央</text>
+<text x="146" y="439" font-size="20" font-weight="500" fill="#D9ECE3" text-anchor="start">事前审核</text>
+<path d="M350 382V446M958 382V446" fill="none" stroke="#598176" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="12">
+<text x="388" y="407" font-size="23" font-weight="700" fill="#FFFEF9" text-anchor="start">核对具体对象与动作</text>
+<text x="388" y="439" font-size="20" font-weight="500" fill="#D9ECE3" text-anchor="start">认定公用范围，核验代表权、产权和有效合同</text>
+</g>
+<g data-route="3">
+<text x="994" y="407" font-size="23" font-weight="700" fill="#FFFEF9" text-anchor="start">依明文法律处理设立申请</text>
+<text x="994" y="439" font-size="20" font-weight="500" fill="#D9ECE3" text-anchor="start">人和 Agent 均可先读规则</text>
+</g>
+<g data-route="1">
+<path d="M219 468V535" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="139" y="489" width="160" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="219" y="510" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">放行已开放的动作</text>
+</g>
+<g data-route="2">
+<path d="M720 468V535" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="649" y="489" width="142" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="720" y="510" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">按权利操作私产</text>
+<path d="M1221 468V535" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="1150" y="489" width="142" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1221" y="510" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">按权限参与买卖</text>
+</g>
+<rect x="44" y="537" width="842" height="196" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(68 555) scale(1.125)" d="M3 28V14l8-5v6l8-6v6h3l1-11h5l1 24H3ZM8 21h2m4 0h2m4 0h2" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="582" font-size="25" font-weight="700" fill="#162F2C" text-anchor="start">World  ·  持续存在的工业世界</text>
+<text x="858" y="581" font-size="18" font-weight="600" fill="#076654" text-anchor="end">没有公司也能运转</text>
+<path d="M68 600H862" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="12">
+<text x="70" y="640" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">地皮</text>
+<text x="70" y="683" font-size="20" font-weight="500" fill="#425753" text-anchor="start">容纳机器</text>
+<text x="70" y="711" font-size="20" font-weight="500" fill="#425753" text-anchor="start">限制台数</text>
+<path d="M174 666H306" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="216" y="628" width="52" height="29" rx="4" fill="#FFFEF9" stroke="none" stroke-width="1.8"/>
+<text x="242" y="649" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">安置</text>
+<text x="328" y="640" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">机器与端口</text>
+<text x="328" y="683" font-size="20" font-weight="500" fill="#425753" text-anchor="start">供电和输入</text>
+<text x="328" y="711" font-size="20" font-weight="500" fill="#425753" text-anchor="start">影响加工状态</text>
+<path d="M481 666H634" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="504" y="628" width="106" height="29" rx="4" fill="#FFFEF9" stroke="none" stroke-width="1.8"/>
+<text x="557" y="649" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">取料与产出</text>
+<text x="655" y="640" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">实际货批</text>
+<text x="655" y="683" font-size="20" font-weight="500" fill="#425753" text-anchor="start">存量、去向</text>
+<text x="655" y="711" font-size="20" font-weight="500" fill="#425753" text-anchor="start">随实际搬运变化</text>
+</g>
+<g data-route="2">
+<rect x="1046" y="537" width="350" height="196" rx="10" fill="#E5EEF4" stroke="#A0B9C7" stroke-width="1.8"/>
+<path transform="translate(1068 569.49) scale(0.96875)" d="M5 15v13h22V15M5 5h22l3 8q-3 6-7 0-3 6-7 0-4 6-7 0-4 6-7 0l3-8ZM10 28v-8h6v8m4-8h3" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1113" y="594.49" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">市场</text>
+<text x="1068" y="630.49" font-size="21" font-weight="500" fill="#425753" text-anchor="start">买卖双方各自决定</text>
+<text x="1068" y="662.49" font-size="21" font-weight="500" fill="#425753" text-anchor="start">报价 → 接受条款 → 订单</text>
+<text x="1068" y="694.49" font-size="21" font-weight="500" fill="#425753" text-anchor="start">承诺交付时可能还没货</text>
+<path d="M1046 605H888" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#s1285779)"/>
+<rect x="922" y="568" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="966" y="589" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">约定交货</text>
+<path d="M886 692H1044" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="913" y="655" width="106" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="966" y="676" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">到货可验收</text>
+</g>
+<path d="M44 761H1396" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="785" width="64" height="34" rx="5" fill="#076654" stroke="none" stroke-width="1.8"/>
+<text x="76" y="809" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">举例</text>
+<text x="127" y="810" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">乙代表经济人取用私仓青铜。即使用的是公用挤出机，取料也要有权。成立公司是另一项选择。</text>
+</svg>

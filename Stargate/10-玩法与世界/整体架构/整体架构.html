@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>星门计划 · 整体架构</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;color:#162f2c;background:#e5e5da;--ink:#153f38;--paper:#f6f4eb;--green:#076654}
+html,body{height:100%;margin:0}
+body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;height:100dvh}
+button,a{font:inherit;cursor:pointer;white-space:nowrap;color:inherit}
+a{text-decoration:none}
+button{background:transparent;border:1px solid transparent;border-radius:6px;padding:7px 12px}
+button:focus-visible,a:focus-visible,main:focus-visible{outline:3px solid #ca7317;outline-offset:2px}
+header{display:grid;align-items:center;grid-template-columns:1fr auto 1fr;background:var(--ink);padding:0 clamp(12px,2.2vw,40px);color:#f7f7ed;gap:16px}
+h1{font-size:18px;letter-spacing:1px;white-space:nowrap;margin:0}
+h1 span{font-weight:500;color:#c7ddd3;font-size:15px;letter-spacing:0}
+nav,.tools,.paths,footer{display:flex;align-items:center}
+nav{height:60px;gap:2px}
+nav a{height:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 clamp(10px,1.45vw,28px);color:#deebe2;font-size:16px;border-top:4px solid transparent;border-bottom:4px solid transparent}
+nav a b{font-size:14px;opacity:.75;font-variant-numeric:tabular-nums}
+nav a:hover,.tools button:hover{background:#2b544d}
+nav a[aria-current]{background:#25574e;color:#fff;border-bottom-color:#f5c777;font-weight:700}
+.tools{justify-content:flex-end;gap:8px;font-size:14px}
+.tools button{border-color:#79968b}
+.tools button[aria-pressed=true]{background:#fcf8e9;color:var(--ink)}
+main{min-height:0;min-width:0;overflow:auto;padding:12px;outline-offset:-3px}
+section{height:100%;width:100%;max-width:100%;margin:auto}
+svg{width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+body.large section{width:max(135%,1440px);max-width:none;height:auto;aspect-ratio:12/7}
+[data-route]{transition:opacity 150ms ease}
+.dim{opacity:.17}
+footer{background:#fffef9;min-height:70px;box-shadow:0 -1px 0 #c9c9bc;padding:10px clamp(14px,2vw,38px);gap:23px}
+.paths{gap:6px;font-size:15px}
+.paths button{border-color:#b6c7bd;background:#fffef9}
+.paths button:hover{background:#eaf2ea}
+.paths button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+#detail{border-left:1px solid #c0c8bf;padding-left:22px;margin:0;font-size:15px;line-height:1.6}
+#detail strong{color:var(--green)}
+@media(max-width:1090px){
+h1 span{display:none}nav{height:51px}.tools button,.paths button{padding:7px 9px}
+nav a{font-size:15px;padding:0 11px}
+footer{gap:12px}.paths,#detail{font-size:14px}#detail{padding-left:12px}
+}
+@media(max-width:850px){
+header{grid-template-columns:1fr auto;padding-top:6px;gap:2px}
+h1{font-size:16px}h1 span{display:inline}.tools button{padding:4px 10px}
+nav{grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);height:42px}
+nav a{padding:0 2px;font-size:14px;gap:5px}
+footer{display:block;padding:9px 10px}
+.paths{overflow-x:auto;padding:3px 1px;gap:5px}
+.paths button{padding:7px 9px}
+#detail{border:0;padding:6px 3px 1px;line-height:1.45}
+main{padding:6px}
+}
+.digest{display:none}
+@media(max-width:660px) and (orientation:portrait){
+nav a b{display:none}nav a{font-size:14px}
+.paths button{padding:6px 7px;font-size:13px}
+#detail{font-size:13px}
+body:not(.large) section{height:auto}
+body:not(.large) svg{height:auto;cursor:zoom-in}
+body:not(.large) .digest{display:block;background:#fffef9;margin:8px 0 0;padding:12px 14px 3px;border-radius:7px}
+.digest h2{font-size:18px;line-height:1.45;margin:0 0 10px}
+.digest button{display:block;white-space:normal;text-align:left;width:100%;font-size:14px;line-height:1.6;border-radius:0;border-top:1px solid #d3dbd2;padding:9px 1px}
+.digest b{display:block;font-size:15px;color:var(--green)}
+.digest button[aria-pressed=true]{background:#e1efe5;padding-left:8px;box-shadow:inset 3px 0 #076654}
+.digest small{display:block;margin:0 0 9px;color:#52625b}
+}
+@media(max-width:365px){h1 span{display:none}.paths button{font-size:12px;padding:6px 5px}}
+@media(max-height:540px) and (orientation:landscape){
+header{display:flex;padding:0 10px;justify-content:space-between}nav{height:40px;display:flex}h1{display:none}.tools button{padding:3px 8px}
+footer{min-height:0;padding:3px 10px}#detail{display:none}.paths{justify-content:center}main{padding:5px}
+}
+@media(prefers-reduced-motion:reduce){[data-route]{transition:none}}
+@page{size:A4 landscape;margin:8mm}
+@media print{
+html,body{display:block;background:white;height:auto;width:auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+header,footer,.digest{display:none!important}
+main{display:block;overflow:visible;padding:0}
+body main section,body.large main section,body main section[hidden]{display:block!important;width:100%;height:auto;max-width:100%;break-inside:avoid;page-break-inside:avoid}
+section+section{break-before:page;page-break-before:always}
+svg{width:100%;height:auto}
+.dim{opacity:1!important;transition:none}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>星门计划 <span> / 整体架构</span></h1>
+<nav aria-label="选择架构图">
+<a data-n="1" href="#1"><b>01</b>世界对象</a>
+<a data-n="2" href="#2"><b>02</b>行为接口</a>
+<a data-n="3" href="#3"><b>03</b>工业依赖</a>
+<a data-n="4" href="#4"><b>04</b>经济运行</a>
+</nav>
+<div class="tools"><button id="zoom" aria-pressed="false" title="放大后可滚动看细节">放大</button><button id="print" title="横向打印四张完整架构图">打印四图</button></div>
+</header>
+<main tabindex="0" aria-label="架构图，按数字键 1 至 4 或左右方向键切换，Esc 复原">
+<section aria-label="世界对象关系图">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 1440 840" width="1440" height="840" role="img" aria-labelledby="s1title s1desc" font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title id="s1title">星门计划 · 世界对象关系图 · 谁能操作机器，谁有权处置货物？</title>
+<desc id="s1desc">公司的成立条件和经济人参与市场的资格分开看。已认证的操作者可按开放范围启动机器。机器是否真正开工，取决于现场。操作者要能代表经济人，经济人还要有权支配本次动作涉及的私产或款项。经济人可以先交易。要成立公司，另按明文法律订约并申请登记。</desc>
+<defs>
+<marker id="s1076654" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#076654"/></marker>
+<marker id="s1285779" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#285779"/></marker>
+<marker id="s1915410" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#915410"/></marker>
+<marker id="s19B3F29" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#9B3F29"/></marker>
+<marker id="s1162F2C" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#162F2C"/></marker>
+<marker id="s1566861" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#566861"/></marker>
+<marker id="s1425753" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#425753"/></marker>
+<marker id="s1FFFEF9" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#FFFEF9"/></marker>
+<marker id="s1153F38" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#153F38"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="840" rx="0" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="31" width="63" height="64" rx="6" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<text x="75.5" y="74" font-size="30" font-weight="700" fill="#FFFEF9" text-anchor="middle">01</text>
+<text x="130" y="52" font-size="19" font-weight="700" fill="#076654" text-anchor="start">星门计划   /   世界对象关系图</text>
+<text x="129" y="94" font-size="34" font-weight="700" fill="#162F2C" text-anchor="start">谁能操作机器，谁有权处置货物？</text>
+<text x="1395" y="81" font-size="18" font-weight="600" fill="#076654" text-anchor="end">沿箭头读权利与操作关系   ·   虚线表示可选关系</text>
+<path d="M44 119H1396" fill="none" stroke="#9FAC9F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="123">
+<rect x="44" y="150" width="350" height="139" rx="10" fill="#E1EFE5" stroke="#91B8A7" stroke-width="1.8"/>
+<path transform="translate(66 169.99) scale(0.96875)" d="M16 16a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM4 28v-2c0-5 5-7 12-7s12 2 12 7v2H4Z" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="111" y="194.99" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">自然操作者</text>
+<text x="66" y="230.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">以自己的凭证认证</text>
+<text x="66" y="262.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">每次操作记到实际操作者</text>
+</g>
+<g data-route="23">
+<path d="M394 219H543" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="407" y="182" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="469" y="203" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">获授权后代表</text>
+<rect x="545" y="150" width="350" height="139" rx="10" fill="#E5EEF4" stroke="#A0B9C7" stroke-width="1.8"/>
+<path transform="translate(567 169.99) scale(0.96875)" d="M3 8h26v19H3ZM13 5h6v6h-6ZM12 18a2.6 2.6 0 1 0-5.2 0 2.6 2.6 0 0 0 5.2 0ZM6 24q3.4-5 7 0M18 16h7m-7 5h5" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="612" y="194.99" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">经济人</text>
+<text x="567" y="230.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">以该身份持有私产、买卖</text>
+<text x="567" y="262.99" font-size="21" font-weight="500" fill="#425753" text-anchor="start">代表关系可多对多</text>
+</g>
+<g data-route="3">
+<path d="M895 219H1044" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#s1915410)"/>
+<rect x="917" y="182" width="106" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="970" y="203" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">订约并申请</text>
+<rect x="1046" y="150" width="350" height="139" rx="10" fill="#F7E9CF" stroke="#D3B886" stroke-width="1.8"/>
+<path transform="translate(1068 170.99) scale(0.96875)" d="M4 29V9h10V4h14v25ZM14 9v20M8 15h2m-2 5h2m-2 5h2m9-15h4m-4 5h4m-4 5h4m-4 9v-4h4v4" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1113" y="195.99" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">公司  ·  可选</text>
+<text x="1068" y="230.99" font-size="20" font-weight="500" fill="#425753" text-anchor="start">依法成立，权责依法律和合同</text>
+<text x="1068" y="261.99" font-size="20" font-weight="500" fill="#425753" text-anchor="start">公司本身不登录、不操作</text>
+<path d="M1221 360V291" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1915410)"/>
+<rect x="1159" y="311" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1221" y="332" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">依法登记成立</text>
+</g>
+<g data-route="1">
+<path d="M219 289V358" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="157" y="311" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="219" y="332" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">申请公用操作</text>
+</g>
+<g data-route="2">
+<path d="M720 289V358" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="631" y="311" width="178" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="720" y="332" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">申请动用私产或交易</text>
+</g>
+<rect x="44" y="360" width="1352" height="108" rx="10" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<path transform="translate(69 386) scale(1.65625)" d="M2 10 16 3l14 7H2ZM5 25h22M2 29h28M7 14v7m6-7v7m6-7v7m6-7v7" stroke="#B3E2CE" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="407" font-size="26" font-weight="700" fill="#FFFEF9" text-anchor="start">中央</text>
+<text x="146" y="439" font-size="20" font-weight="500" fill="#D9ECE3" text-anchor="start">事前审核</text>
+<path d="M350 382V446M958 382V446" fill="none" stroke="#598176" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="12">
+<text x="388" y="407" font-size="23" font-weight="700" fill="#FFFEF9" text-anchor="start">核对具体对象与动作</text>
+<text x="388" y="439" font-size="20" font-weight="500" fill="#D9ECE3" text-anchor="start">认定公用范围，核验代表权、产权和有效合同</text>
+</g>
+<g data-route="3">
+<text x="994" y="407" font-size="23" font-weight="700" fill="#FFFEF9" text-anchor="start">依明文法律处理设立申请</text>
+<text x="994" y="439" font-size="20" font-weight="500" fill="#D9ECE3" text-anchor="start">人和 Agent 均可先读规则</text>
+</g>
+<g data-route="1">
+<path d="M219 468V535" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="139" y="489" width="160" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="219" y="510" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">放行已开放的动作</text>
+</g>
+<g data-route="2">
+<path d="M720 468V535" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="649" y="489" width="142" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="720" y="510" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">按权利操作私产</text>
+<path d="M1221 468V535" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1285779)"/>
+<rect x="1150" y="489" width="142" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1221" y="510" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">按权限参与买卖</text>
+</g>
+<rect x="44" y="537" width="842" height="196" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(68 555) scale(1.125)" d="M3 28V14l8-5v6l8-6v6h3l1-11h5l1 24H3ZM8 21h2m4 0h2m4 0h2" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="582" font-size="25" font-weight="700" fill="#162F2C" text-anchor="start">World  ·  持续存在的工业世界</text>
+<text x="858" y="581" font-size="18" font-weight="600" fill="#076654" text-anchor="end">没有公司也能运转</text>
+<path d="M68 600H862" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="12">
+<text x="70" y="640" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">地皮</text>
+<text x="70" y="683" font-size="20" font-weight="500" fill="#425753" text-anchor="start">容纳机器</text>
+<text x="70" y="711" font-size="20" font-weight="500" fill="#425753" text-anchor="start">限制台数</text>
+<path d="M174 666H306" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="216" y="628" width="52" height="29" rx="4" fill="#FFFEF9" stroke="none" stroke-width="1.8"/>
+<text x="242" y="649" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">安置</text>
+<text x="328" y="640" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">机器与端口</text>
+<text x="328" y="683" font-size="20" font-weight="500" fill="#425753" text-anchor="start">供电和输入</text>
+<text x="328" y="711" font-size="20" font-weight="500" fill="#425753" text-anchor="start">影响加工状态</text>
+<path d="M481 666H634" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="504" y="628" width="106" height="29" rx="4" fill="#FFFEF9" stroke="none" stroke-width="1.8"/>
+<text x="557" y="649" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">取料与产出</text>
+<text x="655" y="640" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">实际货批</text>
+<text x="655" y="683" font-size="20" font-weight="500" fill="#425753" text-anchor="start">存量、去向</text>
+<text x="655" y="711" font-size="20" font-weight="500" fill="#425753" text-anchor="start">随实际搬运变化</text>
+</g>
+<g data-route="2">
+<rect x="1046" y="537" width="350" height="196" rx="10" fill="#E5EEF4" stroke="#A0B9C7" stroke-width="1.8"/>
+<path transform="translate(1068 569.49) scale(0.96875)" d="M5 15v13h22V15M5 5h22l3 8q-3 6-7 0-3 6-7 0-4 6-7 0-4 6-7 0l3-8ZM10 28v-8h6v8m4-8h3" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1113" y="594.49" font-size="26" font-weight="700" fill="#162F2C" text-anchor="start">市场</text>
+<text x="1068" y="630.49" font-size="21" font-weight="500" fill="#425753" text-anchor="start">买卖双方各自决定</text>
+<text x="1068" y="662.49" font-size="21" font-weight="500" fill="#425753" text-anchor="start">报价 → 接受条款 → 订单</text>
+<text x="1068" y="694.49" font-size="21" font-weight="500" fill="#425753" text-anchor="start">承诺交付时可能还没货</text>
+<path d="M1046 605H888" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#s1285779)"/>
+<rect x="922" y="568" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="966" y="589" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">约定交货</text>
+<path d="M886 692H1044" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s1076654)"/>
+<rect x="913" y="655" width="106" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="966" y="676" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">到货可验收</text>
+</g>
+<path d="M44 761H1396" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="785" width="64" height="34" rx="5" fill="#076654" stroke="none" stroke-width="1.8"/>
+<text x="76" y="809" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">举例</text>
+<text x="127" y="810" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">乙代表经济人取用私仓青铜。即使用的是公用挤出机，取料也要有权。成立公司是另一项选择。</text>
+</svg>
+</section>
+<section aria-label="行为接口图">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 1440 840" width="1440" height="840" role="img" aria-labelledby="s2title s2desc" font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title id="s2title">星门计划 · 行为接口图 · 同一台公用机，为什么能启动却不能取料？</title>
+<desc id="s2desc">一次请求能否通过审核，与设备能否运转分开看。确认开放启动后可以发出指令。即使获准，机器也可能因缺电无法开工。取料和投料都要有权。若私仓取料权不足，中央在搬运生效前拒绝。代表资格和相应权限通过审核后，报价进入市场。对方仍可不接受。</desc>
+<defs>
+<marker id="s2076654" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#076654"/></marker>
+<marker id="s2285779" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#285779"/></marker>
+<marker id="s2915410" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#915410"/></marker>
+<marker id="s29B3F29" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#9B3F29"/></marker>
+<marker id="s2162F2C" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#162F2C"/></marker>
+<marker id="s2566861" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#566861"/></marker>
+<marker id="s2425753" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#425753"/></marker>
+<marker id="s2FFFEF9" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#FFFEF9"/></marker>
+<marker id="s2153F38" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#153F38"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="840" rx="0" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="31" width="63" height="64" rx="6" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<text x="75.5" y="74" font-size="30" font-weight="700" fill="#FFFEF9" text-anchor="middle">02</text>
+<text x="130" y="52" font-size="19" font-weight="700" fill="#076654" text-anchor="start">星门计划   /   行为接口图</text>
+<text x="129" y="94" font-size="34" font-weight="700" fill="#162F2C" text-anchor="start">同一台公用机，为什么能启动却不能取料？</text>
+<text x="1395" y="81" font-size="18" font-weight="600" fill="#076654" text-anchor="end">同一授权范围，共用同一套动作、审核和回执</text>
+<path d="M44 119H1396" fill="none" stroke="#9FAC9F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="123">
+<rect x="44" y="150" width="320" height="133" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(66 168.625) scale(0.9375)" d="M16 16a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM4 28v-2c0-5 5-7 12-7s12 2 12 7v2H4Z" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="192.625" font-size="25" font-weight="700" fill="#162F2C" text-anchor="start">操作来源</text>
+<text x="66" y="227.625" font-size="20" font-weight="500" fill="#425753" text-anchor="start">玩家及其他操作者</text>
+<text x="66" y="258.625" font-size="20" font-weight="500" fill="#425753" text-anchor="start">代码 Agent、外接 AI</text>
+<path d="M204 283V325" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2076654)"/>
+<rect x="44" y="327" width="320" height="151" rx="10" fill="#153F38" stroke="#153F38" stroke-width="1.8"/>
+<path transform="translate(66 339.125) scale(0.9375)" d="M3 6h8v7H3ZM21 6h8v7h-8ZM12 22h8v7h-8ZM7 13v4h18v-4M16 17v5" stroke="#B9E2CE" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="363.125" font-size="25" font-weight="700" fill="#FFFEF9" text-anchor="start">同一行为接口</text>
+<text x="66" y="398.125" font-size="20" font-weight="500" fill="#E4F1E6" text-anchor="start">实际操作者凭证</text>
+<text x="66" y="429.125" font-size="20" font-weight="500" fill="#E4F1E6" text-anchor="start">动作、目标与涉及的对象</text>
+<text x="66" y="460.125" font-size="20" font-weight="500" fill="#E4F1E6" text-anchor="start">按需附经济人凭证</text>
+<path d="M204 478V523" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2076654)"/>
+<rect x="44" y="525" width="320" height="111" rx="10" fill="#E1EFE5" stroke="#91B8A7" stroke-width="1.8"/>
+<path transform="translate(66 548.76) scale(0.90625)" d="M16 3 28 8v7q0 8-12 14Q4 23 4 15V8L16 3ZM10 15l4 4 8-8" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="109" y="571.76" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">中央事前审核</text>
+<text x="66" y="606.76" font-size="20" font-weight="500" fill="#425753" text-anchor="start">核实身份，逐项查权利</text>
+<path d="M364 581H411V220" fill="none" stroke="#076654" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-route="1">
+<path d="M411 220H461" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2076654)"/>
+<rect x="463" y="150" width="407" height="140" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(485 171.76) scale(0.90625)" d="M3 5h26v21H3ZM6 29h5m10 0h5M4 12h24M8 8.5h1m4 0h1M8 16h10v6H8ZM23 16v5m-2-2h4" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="528" y="194.76" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">启动已明确公用的机器</text>
+<text x="485" y="230.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">只涉及开放的启动动作</text>
+<text x="485" y="262.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">核对公用范围，无需经济人</text>
+<path d="M870 220H1032" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2076654)"/>
+<rect x="908" y="180" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="952" y="201" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">开放启动</text>
+<rect x="1034" y="150" width="362" height="140" rx="10" fill="#E1EFE5" stroke="#91B8A7" stroke-width="1.8"/>
+<path transform="translate(1056 173.39499999999998) scale(0.875)" d="M13 3h6l1 4 3 1 4-1 3 5-3 3v3l2 3-3 5-4-1-3 1-1 4h-5l-1-4-3-2-4 1-3-5 3-3v-3l-2-3 3-5 4 2 3-1ZM21 16a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1098" y="195.39499999999998" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">World 接收启动指令</text>
+<text x="1056" y="230.39499999999998" font-size="20" font-weight="500" fill="#425753" text-anchor="start">按机器实际条件判断</text>
+<text x="1056" y="261.395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">缺电仍可能无法开工</text>
+</g>
+<g data-route="2">
+<path d="M411 392H461" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2285779)"/>
+<rect x="463" y="322" width="407" height="140" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(485 343.76) scale(0.90625)" d="M3 9 16 3l13 6v14l-13 7-13-7V9ZM3 9l13 6 13-6M16 15v15M9 6l13 6v5" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="528" y="366.76" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">将私仓青铜送入公用机</text>
+<text x="485" y="402.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">另验经济人凭证和代表权</text>
+<text x="485" y="434.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">核对取料权、投料权与合同</text>
+<path d="M870 392H1032" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2285779)"/>
+<rect x="899" y="353" width="106" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="952" y="374" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">两端均获准</text>
+<rect x="1034" y="322" width="362" height="140" rx="10" fill="#E5EEF4" stroke="#A0B9C7" stroke-width="1.8"/>
+<path transform="translate(1056 345.395) scale(0.875)" d="M3 9 16 3l13 6v14l-13 7-13-7V9ZM3 9l13 6 13-6M16 15v15M9 6l13 6v5" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1098" y="367.395" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">World 核对搬运条件</text>
+<text x="1056" y="402.395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">核对实际存量、目标余量</text>
+<text x="1056" y="433.395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">搬运发生才改变两端库存</text>
+</g>
+<g data-route="3">
+<path d="M411 564H461" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2915410)"/>
+<rect x="463" y="494" width="407" height="140" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(485 515.76) scale(0.90625)" d="M6 3h14l6 6v20H6V3ZM19 4v6h6M11 15h10m-10 5h10m-10 5h6" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="528" y="538.76" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">向买方报出管材价格</text>
+<text x="485" y="574.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">另验经济人凭证和代表权</text>
+<text x="485" y="606.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">核对报价权限与适用条款</text>
+<path d="M870 564H1032" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s2915410)"/>
+<rect x="908" y="524" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="952" y="545" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">获准报价</text>
+<rect x="1034" y="494" width="362" height="140" rx="10" fill="#F7E9CF" stroke="#D3B886" stroke-width="1.8"/>
+<path transform="translate(1056 517.395) scale(0.875)" d="M5 15v13h22V15M5 5h22l3 8q-3 6-7 0-3 6-7 0-4 6-7 0-4 6-7 0l3-8ZM10 28v-8h6v8m4-8h3" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1098" y="539.395" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">市场收到报价</text>
+<text x="1056" y="574.395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">买方可接受、还价或放弃</text>
+<text x="1056" y="605.395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">没有成交就没有这笔订单</text>
+</g>
+<g data-route="123">
+<path d="M204 636V663" fill="none" stroke="#9B3F29" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#s29B3F29)"/>
+<rect x="44" y="665" width="1352" height="70" rx="10" fill="#F6E4D9" stroke="#D6A994" stroke-width="1.8"/>
+<path transform="translate(68 684) scale(1)" d="M29 16a13 13 0 1 1-26 0 13 13 0 0 1 26 0ZM7 7l18 18" stroke="#9B3F29" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="708" font-size="24" font-weight="700" fill="#9B3F29" text-anchor="start">审核未通过</text>
+<text x="292" y="708" font-size="21" font-weight="700" fill="#9B3F29" text-anchor="start">拒绝并记录原因</text>
+<text x="548" y="708" font-size="20" font-weight="500" fill="#162F2C" text-anchor="start">例　私仓取料权不足，青铜留在原仓。可取得授权，或改用有权支配的库存。</text>
+</g>
+<path d="M44 761H1396" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="785" width="100" height="34" rx="5" fill="#076654" stroke="none" stroke-width="1.8"/>
+<text x="94" y="809" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">逐次留痕</text>
+<text x="163" y="810" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">查实际操作者、所代表的经济人（如有）、动作、审核结果和后果。换人接手不会自动转移产权。</text>
+</svg>
+</section>
+<section aria-label="工业机制依赖图">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 1440 840" width="1440" height="840" role="img" aria-labelledby="s3title s3desc" font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title id="s3title">星门计划 · 工业机制依赖图 · 机器能否持续生产，取决于什么？</title>
+<desc id="s3desc">沿箭头读依赖关系。每台机器的逐刻行为须另对照原作。青铜管可按资料走板材手工或用锭挤出。做轮机和铺管需要分别领料。接通端口后仍须看介质、过滤、流量和目的端余量。电量与可用功率也要分别核对。缺料、失电、输出受阻或维护变化后，检查原机如何改变进度、余料与内部状态。</desc>
+<defs>
+<marker id="s3076654" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#076654"/></marker>
+<marker id="s3285779" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#285779"/></marker>
+<marker id="s3915410" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#915410"/></marker>
+<marker id="s39B3F29" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#9B3F29"/></marker>
+<marker id="s3162F2C" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#162F2C"/></marker>
+<marker id="s3566861" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#566861"/></marker>
+<marker id="s3425753" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#425753"/></marker>
+<marker id="s3FFFEF9" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#FFFEF9"/></marker>
+<marker id="s3153F38" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#153F38"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="840" rx="0" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="31" width="63" height="64" rx="6" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<text x="75.5" y="74" font-size="30" font-weight="700" fill="#FFFEF9" text-anchor="middle">03</text>
+<text x="130" y="52" font-size="19" font-weight="700" fill="#076654" text-anchor="start">星门计划   /   工业机制依赖图</text>
+<text x="129" y="94" font-size="34" font-weight="700" fill="#162F2C" text-anchor="start">机器能否持续生产，取决于什么？</text>
+<text x="1395" y="81" font-size="18" font-weight="600" fill="#076654" text-anchor="end">读作条件依赖   ·   不规定各系统每刻的执行顺序</text>
+<path d="M44 119H1396" fill="none" stroke="#9FAC9F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-route="23">
+<rect x="44" y="146" width="368" height="115" rx="10" fill="#F7E9CF" stroke="#D3B886" stroke-width="1.8"/>
+<path transform="translate(66 157.89499999999998) scale(0.875)" d="M19 2 6 18h9l-2 12 13-17h-9l2-11Z" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="179.89499999999998" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">电力机器与供电</text>
+<text x="66" y="213.89499999999998" font-size="19" font-weight="500" fill="#425753" text-anchor="start">先用电池充电、运送、放电</text>
+<text x="66" y="243.89499999999998" font-size="19" font-weight="500" fill="#425753" text-anchor="start">符合条件可接无线电网，不铺线</text>
+<path d="M412 203H529" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3915410)"/>
+<rect x="418" y="166" width="106" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="471" y="187" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">电量与功率</text>
+</g>
+<g data-route="12">
+<rect x="44" y="289" width="368" height="121" rx="10" fill="#E1EFE5" stroke="#91B8A7" stroke-width="1.8"/>
+<path transform="translate(66 303.895) scale(0.875)" d="M3 6h8v7H3ZM21 6h8v7h-8ZM12 22h8v7h-8ZM7 13v4h18v-4M16 17v5" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="325.895" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">手搬或管道送料</text>
+<text x="66" y="359.895" font-size="19" font-weight="500" fill="#425753" text-anchor="start">白名单放行所列，黑名单拦截</text>
+<text x="66" y="389.895" font-size="19" font-weight="500" fill="#425753" text-anchor="start">管材限流，目的端须能接收</text>
+<path d="M412 349H529" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3076654)"/>
+<rect x="427" y="312" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="471" y="333" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">有效投入</text>
+</g>
+<rect x="531" y="146" width="408" height="264" rx="10" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<path transform="translate(556 166) scale(1.0625)" d="M3 5h26v21H3ZM6 29h5m10 0h5M4 12h24M8 8.5h1m4 0h1M8 16h10v6H8ZM23 16v5m-2-2h4" stroke="#B9E2CE" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="606" y="193" font-size="25" font-weight="700" fill="#FFFEF9" text-anchor="start">机器按原作规则加工</text>
+<path d="M555 211H914" fill="none" stroke="#669181" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="556" y="244" font-size="21" font-weight="500" fill="#E4F1E6" text-anchor="start">地皮　限台数，内部位置无关</text>
+<text x="556" y="279" font-size="21" font-weight="500" fill="#E4F1E6" text-anchor="start">成型　结构、仓室、环境</text>
+<text x="556" y="314" font-size="21" font-weight="500" fill="#E4F1E6" text-anchor="start">开工　材料、电路和工艺匹配</text>
+<text x="556" y="349" font-size="21" font-weight="500" fill="#E4F1E6" text-anchor="start">运行　耗能、并行、超频、维护</text>
+<text x="556" y="384" font-size="21" font-weight="500" fill="#E4F1E6" text-anchor="start">中断　逐机核对保留与恢复条件</text>
+<g data-route="23">
+<rect x="1062" y="146" width="334" height="115" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(1084 157.89499999999998) scale(0.875)" d="M3 9 16 3l13 6v14l-13 7-13-7V9ZM3 9l13 6 13-6M16 15v15M9 6l13 6v5" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1126" y="179.89499999999998" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">产物与仓储</text>
+<text x="1084" y="213.89499999999998" font-size="19" font-weight="500" fill="#425753" text-anchor="start">成品、副产物各有去处</text>
+<text x="1084" y="243.89499999999998" font-size="19" font-weight="500" fill="#425753" text-anchor="start">输出受阻时查原机反应</text>
+<path d="M939 178H1060" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3076654)"/>
+<rect x="974" y="141" width="52" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1000" y="162" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">产出</text>
+<path d="M1062 239H941" fill="none" stroke="#9B3F29" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#s39B3F29)"/>
+<rect x="974" y="203" width="52" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1000" y="224" font-size="18" font-weight="700" fill="#9B3F29" text-anchor="middle">受阻</text>
+</g>
+<g data-route="3">
+<rect x="1062" y="289" width="334" height="121" rx="10" fill="#E5EEF4" stroke="#A0B9C7" stroke-width="1.8"/>
+<path transform="translate(1084 303.895) scale(0.875)" d="M26 4l-5 6 2 3 6-5q2 10-9 10L9 29a4 4 0 0 1-6-5l12-12Q14 2 26 4Z" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1126" y="325.895" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">人工或受托程序</text>
+<text x="1084" y="359.895" font-size="19" font-weight="500" fill="#425753" text-anchor="start">经统一接口启停、维护</text>
+<text x="1084" y="389.895" font-size="19" font-weight="500" fill="#425753" text-anchor="start">读回工况，再决定下一步</text>
+<path d="M1062 323H941" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3285779)"/>
+<rect x="974" y="286" width="52" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1000" y="307" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">操作</text>
+<path d="M939 390H1060" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#s3285779)"/>
+<rect x="974" y="353" width="52" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1000" y="374" font-size="18" font-weight="700" fill="#285779" text-anchor="middle">读数</text>
+</g>
+<g data-route="12">
+<path d="M227 482V412" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3076654)"/>
+<rect x="165" y="433" width="124" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="227" y="454" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">接通匹配端口</text>
+<rect x="44" y="484" width="368" height="122" rx="10" fill="#E1EFE5" stroke="#91B8A7" stroke-width="1.8"/>
+<path transform="translate(66 499.395) scale(0.875)" d="M5 5h14q8 0 8 8v12h-8V15q0-2-2-2H5ZM2 3h4v12H2ZM17 25h12v4H17Z" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="521.395" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">铺成流体管线</text>
+<text x="66" y="555.395" font-size="19" font-weight="500" fill="#425753" text-anchor="start">跨地皮按距离耗用实物管材</text>
+<text x="66" y="585.395" font-size="19" font-weight="500" fill="#425753" text-anchor="start">拆管断开连接，回收规则待定</text>
+<path d="M531 545H414" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3076654)"/>
+<rect x="427" y="508" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="471" y="529" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">施工领用</text>
+</g>
+<g data-route="1">
+<rect x="44" y="633" width="368" height="104" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(66 654.395) scale(0.875)" d="M13 3h6l1 4 3 1 4-1 3 5-3 3v3l2 3-3 5-4-1-3 1-1 4h-5l-1-4-3-2-4 1-3-5 3-3v-3l-2-3 3-5 4 2 3-1ZM21 16a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="676.395" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">装入轮机本体</text>
+<text x="66" y="710.395" font-size="19" font-weight="500" fill="#425753" text-anchor="start">每台 LV 蒸汽轮机用两根管</text>
+<path d="M531 685H414" fill="none" stroke="#915410" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3915410)"/>
+<rect x="427" y="648" width="88" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="471" y="669" font-size="18" font-weight="700" fill="#915410" text-anchor="middle">配方领用</text>
+<rect x="531" y="503" width="408" height="216" rx="10" fill="#FFFEF9" stroke="#9FAC9F" stroke-width="1.8"/>
+<path transform="translate(553 546.76) scale(0.90625)" d="M3 9 16 3l13 6v14l-13 7-13-7V9ZM3 9l13 6 13-6M16 15v15M9 6l13 6v5" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="569.76" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">普通青铜流体管入库</text>
+<text x="553" y="605.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">两种制法均需先取得原料</text>
+<text x="553" y="637.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">一根实物只能领用一次</text>
+<text x="553" y="669.76" font-size="21" font-weight="500" fill="#425753" text-anchor="start">库内管材还没有连成管线</text>
+<rect x="1062" y="484" width="334" height="122" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(1084 499.395) scale(0.875)" d="M26 4l-5 6 2 3 6-5q2 10-9 10L9 29a4 4 0 0 1-6-5l12-12Q14 2 26 4Z" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1126" y="521.395" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">自备料委托中央手工</text>
+<text x="1084" y="555.395" font-size="19" font-weight="500" fill="#425753" text-anchor="start">每根用三块青铜板</text>
+<text x="1084" y="585.395" font-size="19" font-weight="500" fill="#425753" text-anchor="start">另需扳手与锤的工具槽</text>
+<rect x="1062" y="633" width="334" height="104" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<path transform="translate(1084 654.395) scale(0.875)" d="M3 5h26v21H3ZM6 29h5m10 0h5M4 12h24M8 8.5h1m4 0h1M8 16h10v6H8ZM23 16v5m-2-2h4" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1126" y="676.395" font-size="23" font-weight="700" fill="#162F2C" text-anchor="start">挤出机加工</text>
+<text x="1084" y="710.395" font-size="19" font-weight="500" fill="#425753" text-anchor="start">每根用三锭青铜，需模头和电</text>
+<path d="M1062 545H941" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3076654)"/>
+<rect x="974" y="508" width="52" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1000" y="529" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">成品</text>
+<path d="M1062 685H941" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s3076654)"/>
+<rect x="974" y="648" width="52" height="29" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="1000" y="669" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">成品</text>
+</g>
+<text x="531" y="454" font-size="20" font-weight="700" fill="#915410" text-anchor="start">资料例　从右向左看两种制法，再看库存的两种去向</text>
+<path d="M44 761H1396" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="785" width="82" height="34" rx="5" fill="#285779" stroke="none" stroke-width="1.8"/>
+<text x="85" y="809" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">专机例</text>
+<text x="145" y="810" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">控制中子活化器时，先读动能，再开关中子加速器，随后观察变化。受托程序也不能直接设定动能。</text>
+</svg>
+</section>
+<section aria-label="经济运行图">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 1440 840" width="1440" height="840" role="img" aria-labelledby="s4title s4desc" font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title id="s4title">星门计划 · 经济运行图 · 一份收购，怎样带动两条生产线？</title>
+<desc id="s4desc">以购买一台 LV 蒸汽轮机为例。各方只根据当时可见的条件决策。中央只发轮机需求。甲可以自己制管、询价或暂缓。乙是否报价由乙决定。两份交易分别履约。货到、验收、应付和实付各有记录，付款时点依各自条款。未见报价时可等待、调整未签条件或寻找别的供给。仅凭沉默无法推断动机。</desc>
+<defs>
+<marker id="s4076654" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#076654"/></marker>
+<marker id="s4285779" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#285779"/></marker>
+<marker id="s4915410" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#915410"/></marker>
+<marker id="s49B3F29" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#9B3F29"/></marker>
+<marker id="s4162F2C" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#162F2C"/></marker>
+<marker id="s4566861" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#566861"/></marker>
+<marker id="s4425753" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#425753"/></marker>
+<marker id="s4FFFEF9" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#FFFEF9"/></marker>
+<marker id="s4153F38" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M1 1 14 7.5 1 14 4 7.5Z" fill="#153F38"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="840" rx="0" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="31" width="63" height="64" rx="6" fill="#153F38" stroke="none" stroke-width="1.8"/>
+<text x="75.5" y="74" font-size="30" font-weight="700" fill="#FFFEF9" text-anchor="middle">04</text>
+<text x="130" y="52" font-size="19" font-weight="700" fill="#076654" text-anchor="start">星门计划   /   经济运行图</text>
+<text x="129" y="94" font-size="34" font-weight="700" fill="#162F2C" text-anchor="start">一份收购，怎样带动两条生产线？</text>
+<text x="1395" y="81" font-size="18" font-weight="600" fill="#076654" text-anchor="end">推演   ·   以中央收购一台 LV 蒸汽轮机为例</text>
+<path d="M44 119H1396" fill="none" stroke="#9FAC9F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="156" width="316" height="267" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="45" y="157" width="314" height="73" rx="9" fill="#E5EEF4" stroke="none" stroke-width="1.8"/>
+<path transform="translate(64 177) scale(1)" d="M2 10 16 3l14 7H2ZM5 25h22M2 29h28M7 14v7m6-7v7m6-7v7m6-7v7" stroke="#285779" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="202" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">中央  ·  买方</text>
+<text x="64" y="268" font-size="21" font-weight="700" fill="#285779" text-anchor="start">公布收购条件</text>
+<text x="64" y="303" font-size="20" font-weight="500" fill="#425753" text-anchor="start">给出标的、数量和交期</text>
+<path d="M64 324h276" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="361" font-size="20" font-weight="500" fill="#425753" text-anchor="start">只发布最终需求</text>
+<text x="64" y="395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">不指定承包人或上游工艺</text>
+<rect x="562" y="156" width="316" height="267" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="563" y="157" width="314" height="73" rx="9" fill="#E1EFE5" stroke="none" stroke-width="1.8"/>
+<path transform="translate(582 177) scale(1)" d="M3 28V14l8-5v6l8-6v6h3l1-11h5l1 24H3ZM8 21h2m4 0h2m4 0h2" stroke="#076654" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="628" y="202" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">甲  ·  轮机生产者</text>
+<text x="582" y="268" font-size="21" font-weight="700" fill="#076654" text-anchor="start">估算能否按期交货</text>
+<text x="582" y="303" font-size="20" font-weight="500" fill="#425753" text-anchor="start">查库存、知识、现金与产能</text>
+<path d="M582 324h276" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="361" font-size="20" font-weight="500" fill="#425753" text-anchor="start">每台轮机需要两根管</text>
+<text x="582" y="395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">可自制、询购或暂缓接单</text>
+<rect x="1080" y="156" width="316" height="267" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="1081" y="157" width="314" height="73" rx="9" fill="#F7E9CF" stroke="none" stroke-width="1.8"/>
+<path transform="translate(1100 177) scale(1)" d="M5 5h14q8 0 8 8v12h-8V15q0-2-2-2H5ZM2 3h4v12H2ZM17 25h12v4H17Z" stroke="#915410" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1146" y="202" font-size="24" font-weight="700" fill="#162F2C" text-anchor="start">乙  ·  管材供应者</text>
+<text x="1100" y="268" font-size="21" font-weight="700" fill="#915410" text-anchor="start">独立判断是否值得做</text>
+<text x="1100" y="303" font-size="20" font-weight="500" fill="#425753" text-anchor="start">查青铜、工具、电和机时</text>
+<path d="M1100 324h276" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1100" y="361" font-size="20" font-weight="500" fill="#425753" text-anchor="start">可卖现货、安排生产</text>
+<text x="1100" y="395" font-size="20" font-weight="500" fill="#425753" text-anchor="start">也可为此扩产或放弃</text>
+<g data-route="13">
+<path d="M360 197H560" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="415" y="160" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="182" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">公开收购</text>
+<path d="M878 197H1078" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="923.5" y="160" width="111" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="182" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">询购两根管</text>
+<path d="M562 263H362" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="415" y="226" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="248" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">轮机报价</text>
+<path d="M1080 263H880" fill="none" stroke="#285779" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#s4285779)"/>
+<rect x="933" y="226" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="248" font-size="19" font-weight="700" fill="#285779" text-anchor="middle">管材报价</text>
+</g>
+<g data-route="2">
+<path d="M562 335H362" fill="none" stroke="#076654" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<rect x="415" y="298" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="320" font-size="19" font-weight="700" fill="#076654" text-anchor="middle">交付轮机</text>
+<path d="M1080 335H880" fill="none" stroke="#076654" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<rect x="933" y="298" width="92" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="320" font-size="19" font-weight="700" fill="#076654" text-anchor="middle">交付管材</text>
+<path d="M360 403H560" fill="none" stroke="#915410" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 5 2 5" marker-end="url(#s4915410)"/>
+<rect x="396" y="366" width="130" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="461" y="388" font-size="19" font-weight="700" fill="#915410" text-anchor="middle">依约付轮机款</text>
+<path d="M878 403H1078" fill="none" stroke="#915410" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 5 2 5" marker-end="url(#s4915410)"/>
+<rect x="923.5" y="366" width="111" height="30" rx="4" fill="#F6F4EB" stroke="none" stroke-width="1.8"/>
+<text x="979" y="388" font-size="19" font-weight="700" fill="#915410" text-anchor="middle">依约付管款</text>
+</g>
+<g data-route="2">
+<rect x="44" y="463" width="1352" height="115" rx="10" fill="#FFFEF9" stroke="#C6CCC1" stroke-width="1.8"/>
+<rect x="65" y="478" width="154" height="34" rx="5" fill="#076654" stroke="none" stroke-width="1.8"/>
+<text x="142" y="502" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">双方接受条款后</text>
+<text x="66" y="551" font-size="21" font-weight="700" fill="#162F2C" text-anchor="start">两份订单分别履约</text>
+<path d="M286 483V557" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="321" y="501" font-size="20" font-weight="700" fill="#076654" text-anchor="start">实物</text>
+<text x="391" y="501" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">在途 → 到货 → 验收</text>
+<text x="321" y="550" font-size="20" font-weight="700" fill="#915410" text-anchor="start">账款</text>
+<text x="391" y="550" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">按约定核对应付和实付</text>
+<path d="M653 520H806" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<rect x="703" y="483" width="52" height="29" rx="4" fill="#FFFEF9" stroke="none" stroke-width="1.8"/>
+<text x="729" y="504" font-size="18" font-weight="700" fill="#076654" text-anchor="middle">改变</text>
+<text x="831" y="502" font-size="22" font-weight="700" fill="#162F2C" text-anchor="start">库存、现金与剩余产能</text>
+<text x="831" y="550" font-size="21" font-weight="500" fill="#425753" text-anchor="start">各方据此决定下次报价、备货或扩产</text>
+<path d="M461 422V461" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#s4285779)"/>
+<text x="480" y="450" font-size="17" font-weight="700" fill="#285779" text-anchor="start">约定买轮机</text>
+<path d="M979 422V461" fill="none" stroke="#285779" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#s4285779)"/>
+<text x="998" y="450" font-size="17" font-weight="700" fill="#285779" text-anchor="start">约定买管材</text>
+<path d="M1238 463V425" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<path d="M720 463V425" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<text x="738" y="450" font-size="17" font-weight="700" fill="#076654" text-anchor="start">反馈</text>
+<path d="M202 463V425" fill="none" stroke="#076654" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#s4076654)"/>
+<text x="220" y="450" font-size="17" font-weight="700" fill="#076654" text-anchor="start">反馈</text>
+<text x="1256" y="450" font-size="17" font-weight="700" fill="#076654" text-anchor="start">反馈</text>
+</g>
+<g data-route="3">
+<rect x="44" y="612" width="1352" height="122" rx="10" fill="#F6E4D9" stroke="#D6A994" stroke-width="1.8"/>
+<path transform="translate(67 633) scale(1.0625)" d="M29 16a13 13 0 1 1-26 0 13 13 0 0 1 26 0ZM16 8v9l6 3" stroke="#9B3F29" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="660" font-size="24" font-weight="700" fill="#9B3F29" text-anchor="start">如果没有报价</text>
+<text x="68" y="702" font-size="20" font-weight="600" fill="#9B3F29" text-anchor="start">市场可以持续空缺</text>
+<path d="M286 636V710" fill="none" stroke="#D5AB94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="318" y="659" font-size="22" font-weight="700" fill="#162F2C" text-anchor="start">中央可等待或调整未签条件</text>
+<text x="318" y="700" font-size="20" font-weight="500" fill="#425753" text-anchor="start">甲也可改找供应者，或重新估算自制成本</text>
+<path d="M785 636V710" fill="none" stroke="#D5AB94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="817" y="659" font-size="22" font-weight="700" fill="#162F2C" text-anchor="start">无人回应的原因要看当时记录</text>
+<text x="817" y="700" font-size="20" font-weight="500" fill="#425753" text-anchor="start">未看见需求、看见后放弃、无力供货，含义各不相同</text>
+</g>
+<path d="M44 761H1396" fill="none" stroke="#C6CCC1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="785" width="100" height="34" rx="5" fill="#285779" stroke="none" stroke-width="1.8"/>
+<text x="94" y="809" font-size="18" font-weight="700" fill="#FFFEF9" text-anchor="middle">同局观察</text>
+<text x="163" y="810" font-size="21" font-weight="600" fill="#162F2C" text-anchor="start">玩家可亲自经营。ABM 研究沿同一时间线核对各方当时可见的信息、选择、动作与后果。</text>
+</svg>
+</section>
+</main>
+<footer>
+<div class="paths" role="group" aria-label="突出图中路径"></div>
+<p id="detail" aria-live="polite"></p>
+</footer>
+<script>
+const diagrams=[["世界对象关系图","谁能操作机器，谁有权处置货物？","身份与权利","公司的成立条件和经济人参与市场的资格分开看。",[["公用操作","已认证的操作者可按开放范围启动机器。机器是否真正开工，取决于现场。"],["私产与交易","操作者要能代表经济人，经济人还要有权支配本次动作涉及的私产或款项。"],["依法成立公司","经济人可以先交易。要成立公司，另按明文法律订约并申请登记。"]]],["行为接口图","同一台公用机，为什么能启动却不能取料？","统一入口","一次请求能否通过审核，与设备能否运转分开看。",[["启动公用机","确认开放启动后可以发出指令。即使获准，机器也可能因缺电无法开工。"],["搬运私货","取料和投料都要有权。若私仓取料权不足，中央在搬运生效前拒绝。"],["提交报价","代表资格和相应权限通过审核后，报价进入市场。对方仍可不接受。"]]],["工业机制依赖图","机器能否持续生产，取决于什么？","生产条件","沿箭头读依赖关系。每台机器的逐刻行为须另对照原作。",[["管材从哪来","青铜管可按资料走板材手工或用锭挤出。做轮机和铺管需要分别领料。"],["送料与供电","接通端口后仍须看介质、过滤、流量和目的端余量。电量与可用功率也要分别核对。"],["停机与恢复","缺料、失电、输出受阻或维护变化后，检查原机如何改变进度、余料与内部状态。"]]],["经济运行图","一份收购，怎样带动两条生产线？","市场反馈","以购买一台 LV 蒸汽轮机为例。各方只根据当时可见的条件决策。",[["询价与选择","中央只发轮机需求。甲可以自己制管、询价或暂缓。乙是否报价由乙决定。"],["实物与货款","两份交易分别履约。货到、验收、应付和实付各有记录，付款时点依各自条款。"],["无人响应","未见报价时可等待、调整未签条件或寻找别的供给。仅凭沉默无法推断动机。"]]]];
+const pages=[...document.querySelectorAll('section')], menu=[...document.querySelectorAll('nav a')];
+const main=document.querySelector('main'), paths=document.querySelector('.paths'), detail=document.querySelector('#detail');
+const zoom=document.querySelector('#zoom'), printButton=document.querySelector('#print');
+let current=-1, enlarged=false;
+function magnify(enabled){
+  enlarged=enabled;
+  document.body.classList.toggle('large',enabled);
+  zoom.textContent=enabled?'适合窗口':'放大';
+  zoom.setAttribute('aria-pressed',String(enabled));
+  main.scrollTo(0,0);
+}
+function show(){
+  const match=location.hash.match(/^#([1-4])(?:-([1-3]))?$/);
+  const n=match?Number(match[1])-1:0, route=match&&match[2]||'0';
+  const [name,question,topic,note,choices]=diagrams[n];
+  if(n!==current){
+    current=n;
+    document.title=name+' · 星门计划';
+    pages.forEach((el,i)=>{el.hidden=i!==n;el.querySelectorAll('.dim').forEach(x=>x.classList.remove('dim'))});
+    menu.forEach((el,i)=>{if(i===n)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')});
+    paths.replaceChildren();
+    const digest=pages[n].querySelector('.digest')||document.createElement('div');
+    digest.className='digest';
+    const title=document.createElement('h2'), hint=document.createElement('small');
+    title.textContent=question;
+    hint.textContent='轻触图纸可放大，选择下方文字可追踪路径';
+    digest.replaceChildren(title,hint);
+    pages[n].append(digest);
+    pages[n].querySelector('svg').onclick=()=>{
+      if(window.matchMedia('(max-width:660px) and (orientation:portrait)').matches)magnify(!enlarged);
+    };
+    ['看全图',...choices.map(c=>c[0])].forEach((title,i)=>{
+      const btn=document.createElement('button');
+      btn.textContent=title;
+      btn.onclick=()=>{location.hash=String(n+1)+(i?'-'+i:'')};
+      paths.append(btn);
+      if(i){
+        const row=document.createElement('button'),heading=document.createElement('b');
+        heading.textContent=title;
+        row.append(heading,document.createTextNode(choices[i-1][1]));
+        row.onclick=btn.onclick;
+        digest.append(row);
+      }
+    });
+    main.scrollTo(0,0);
+  }
+  Array.from(paths.children).forEach((el,i)=>el.setAttribute('aria-pressed',String(i===Number(route))));
+  pages[n].querySelectorAll('.digest button').forEach((el,i)=>el.setAttribute('aria-pressed',String(i+1===Number(route))));
+  pages[n].querySelectorAll('[data-route]').forEach(el=>el.classList.toggle('dim',route!=='0'&&!el.dataset.route.includes(route)));
+  const lead=document.createElement('strong');
+  lead.textContent=route==='0'?topic+'　':'';
+  detail.replaceChildren(lead,document.createTextNode(route==='0'?note:choices[Number(route)-1][1]));
+}
+window.addEventListener('hashchange',show);
+zoom.onclick=()=>magnify(!enlarged);
+printButton.onclick=()=>window.print();
+document.addEventListener('keydown',event=>{
+  if(event.ctrlKey||event.altKey||event.metaKey||event.shiftKey)return;
+  const k=event.key;
+  if(/^[1-4]$/.test(k))location.hash=k;
+  else if(k==='Escape'){magnify(false);location.hash=String(current+1)}
+  else if(!enlarged&&(k==='ArrowLeft'||k==='ArrowRight')){
+    event.preventDefault();
+    const n=(current+(k==='ArrowRight'?1:3))%4;
+    location.hash=String(n+1);
+    if(event.target.closest('nav'))menu[n].focus();
+  }
+});
+show();
+</script>
+</body>
+</html>
